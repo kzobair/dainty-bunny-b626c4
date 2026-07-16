@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Lumina - Professional DWDM Network Simulator</title>
+    <meta name="description" content="Design, simulate, and optimize Dense Wavelength Division Multiplexing networks with an intuitive visual interface, physics-based simulation engine, and real-time network health monitoring.">
+    <meta name="keywords" content="DWDM simulator, optical network design, DWDM network planner, optical signal simulation, OSNR calculator, power budget calculator, fiber optic network tool, wavelength division multiplexing software, EDFA gain calculator, ROADM simulator, optical amplifier design, telecom network simulator, ITU-T G.694.1 tool, OTN trace monitor, SAPI DAPI validator, fiber cut simulation, network fault injection, optical protection switching, ASON simulator, SNCP ring analysis, channel loading calculator, spectral efficiency planner, dispersion compensation tool, transponder muxponder simulator">
+    <meta name="author" content="Lumina Systems">
+    
+    <style>
+        /* Base Styles & Light Theme Typography */
+        :root {
+            --primary-bg: #ffffff;
+            --secondary-bg: #f4f7f9;
+            --accent-color: #005bb5;
+            --accent-hover: #00438a;
+            --text-main: #202124;
+            --text-muted: #5f6368;
+            --border-color: #e0e0e0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #eaf2fb 0%, var(--primary-bg) 100%);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        header h2 {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            margin: 0 10px;
+            transition: background-color 0.3s, transform 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .cta-button:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Content Sections */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin: 60px 0 40px;
+            color: #1a1a1a;
+        }
+
+        .feature-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 0;
+            gap: 40px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .feature-section:nth-child(even) {
+            flex-direction: row-reverse;
+            background-color: var(--secondary-bg);
+            /* Expanding background for alternating sections */
+            box-shadow: 0 0 0 100vmax var(--secondary-bg);
+            clip-path: inset(0 -100vmax);
+        }
+
+        .feature-text {
+            flex: 1;
+        }
+
+        .feature-text h3 {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .feature-text ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+        }
+
+        .feature-image {
+            flex: 1.2;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+            
+            /* THIS BRIGHTENS THE DARK SCREENSHOTS */
+            filter: brightness(1.2) contrast(1.1); 
+        }
+
+        .feature-image img:hover {
+            opacity: 0.85;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #f0f4f8;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--secondary-bg);
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 40px;
+        }
+
+        /* --- LIGHTBOX MODAL STYLES --- */
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 9999; 
+            padding-top: 50px; 
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            overflow: auto; 
+            background-color: rgba(255,255,255,0.95); 
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            width: 90%;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            animation-name: zoom;
+            animation-duration: 0.3s;
+            /* Keep images brightened even when expanded */
+            filter: brightness(1.2) contrast(1.1);
+        }
+
+        @keyframes zoom {
+            from {transform:scale(0.9); opacity:0} 
+            to {transform:scale(1); opacity:1}
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: #333;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .close-modal:hover,
+        .close-modal:focus {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        #caption {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 900px;
+            text-align: center;
+            color: #333;
+            padding: 15px 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .feature-section, .feature-section:nth-child(even) {
+                flex-direction: column;
+            }
+            .modal-content {
+                width: 95%;
+            }
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Lumina</h1>
+            <h2>Professional DWDM Network Simulator</h2>
+            <p>Design, simulate, and optimize Dense Wavelength Division Multiplexing networks with an intuitive visual interface, physics-based simulation engine, and real-time network health monitoring.</p>
+            <p><em>From concept to commissioning — design optical networks with confidence.</em></p>
+            <a href="#pricing" class="cta-button">View Pricing</a>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <h2 class="section-title">Product Overview</h2>
+        <p style="text-align: center; font-size: 1.15rem; color: var(--text-muted); max-width: 900px; margin: 0 auto 60px;">
+            Lumina is a professional-grade DWDM (Dense Wavelength Division Multiplexing) network simulator built for telecom engineers, network planners, and optical networking students. It provides a visual drag-and-drop canvas where you design networks using real-world shelf-based equipment, then run physics-accurate simulations to validate power budgets, OSNR margins, and fault resilience — before deploying a single fiber.
+        </p>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Main Console View</h3>
+                <p>Monitor your entire network operation from a centralized command center. The Main Console View gives you a comprehensive workspace to access system metrics, manage topology configurations, and oversee high-level network status in a unified dashboard.</p>
+            </div>
+            <div class="feature-image">
+                <img src="01_main_canvas.jpeg" alt="The Main Console View displaying the unified workspace and command center." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Centralized command center and main operations console.</p>
+            </div>
+        </section>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Auto Network Provisioning</h3>
+                <p>Stop spending hours manually placing components. Lumina's auto-provisioning wizard generates complete, optimized DWDM networks from just a few parameters. Instantly configure the number of nodes, fiber spans, attenuation limits, and system capacity to deploy your topology in seconds.</p>
+            </div>
+            <div class="feature-image">
+                <img src="02_network_wizard.jpeg" alt="Network Wizard configuring nodes, spans, and lambdas for automatic generation." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Automated network design and provisioning.</p>
+            </div>
+        </section>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Physics-Based Simulation Engine</h3>
+                <p>Lumina's simulation engine processes signals through each card in sequence, modeling real physical effects:</p>
+                <ul>
+                    <li><strong>Optical Power:</strong> dBm at every node, accounting for fiber loss, connector/splice loss, EDFA gain, MUX/DEMUX insertion loss.</li>
+                    <li><strong>OSNR:</strong> Cumulative ASE noise tracking through every amplifier stage.</li>
+                    <li><strong>Per-Channel Analysis:</strong> OSNR per ITU-T C-band channel (C1-C44).</li>
+                </ul>
+            </div>
+            <div class="feature-image">
+                <img src="09_osnr_per_channel.jpeg" alt="Per-channel OSNR across the full C-band — color-coded for instant health assessment." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Per-channel OSNR across the full C-band.</p>
+            </div>
+        </section>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Fault Injection & Resilience Testing</h3>
+                <p>Test your network before you build it. Inject faults and see exactly how your design holds up:</p>
+                <ul>
+                    <li><strong>Fiber Cut:</strong> Complete signal loss on a span.</li>
+                    <li><strong>Amplifier Failure:</strong> EDFA gain reduced or eliminated.</li>
+                    <li><strong>Power Degradation:</strong> Additional loss on a span (aging, bending).</li>
+                    <li><strong>High BER:</strong> Increased bit errors from noise/dispersion.</li>
+                </ul>
+            </div>
+            <div class="feature-image">
+                <img src="11_fault_injection.jpeg" alt="Fault Injection panel — choose from 4 fault types, select a location, and analyze impact instantly." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Fault Injection panel in action.</p>
+            </div>
+        </section>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Power Budget Report</h3>
+                <p>Achieve waterfall analysis from TX to RX with margin calculations. VOA Recommendations provide automatic attenuation suggestions when margins are excessive.</p>
+            </div>
+            <div class="feature-image">
+                <img src="07_power_calculator.jpeg" alt="Dynamic power budget calculator and link pass margin charts." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">End-to-end power level analysis.</p>
+            </div>
+        </section>
+
+        <section class="feature-section">
+            <div class="feature-text">
+                <h3>Built-In Knowledge Base</h3>
+                <p>Learn while you design with 50 searchable reference articles covering component specifications, optical physics, resilience protocols, and standard guidelines.</p>
+            </div>
+            <div class="feature-image">
+                <img src="12_knowledge_base.jpeg" alt="Built-in Knowledge Base interface showing search functionality and article categories." loading="lazy">
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Built-in Knowledge Base with 50 articles.</p>
+            </div>
+        </section>
+
+        <h2 class="section-title">Standards Compliance</h2>
+        <table>
+            <tr>
+                <th>Standard</th>
+                <th>Coverage</th>
+            </tr>
+            <tr>
+                <td>ITU-T G.694.1</td>
+                <td>DWDM frequency grid (C-band, 100/50 GHz spacing)</td>
+            </tr>
+            <tr>
+                <td>ITU-T G.652D</td>
+                <td>Standard single-mode fiber parameters</td>
+            </tr>
+            <tr>
+                <td>ITU-T G.709</td>
+                <td>OTN frame structure, SAPI/DAPI trace bytes</td>
+            </tr>
+            <tr>
+                <td>ITU-T G.841</td>
+                <td>Protection switching (50ms compliance target)</td>
+            </tr>
+        </table>
+
+        <h2 class="section-title" id="pricing">Pricing & Contact</h2>
+        <div style="text-align: center; margin-bottom: 60px;">
+            <p style="font-size: 1.2rem; margin-bottom: 20px; color: var(--text-main);">Interested? Let's Talk.<br>Lumina is available with flexible licensing tailored to your needs.</p>
+            <p><strong>Call for Price</strong></p>
+            <a href="https://wa.me/8801717363514" class="cta-button">Contact on WhatsApp (+8801717363514)</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Lumina DWDM Simulator v3.0</strong></p>
+            <p>Designed for network engineers who demand accuracy.</p>
+            <p>Copyright 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="expandedImg">
+        <div id="caption"></div>
+    </div>
+
+    <script>
+        var modal = document.getElementById("imageModal");
+        var modalImg = document.getElementById("expandedImg");
+        var captionText = document.getElementById("caption");
+        var images = document.querySelectorAll('.feature-image img');
+        
+        images.forEach(function(img) {
+            img.onclick = function(){
+                modal.style.display = "block";
+                modalImg.src = this.src;
+                captionText.innerHTML = this.alt; 
+            }
+        });
+
+        var span = document.getElementsByClassName("close-modal")[0];
+
+        span.onclick = function() { 
+            modal.style.display = "none";
+        }
+        
+        modal.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+        
+        document.addEventListener('keydown', function(event){
+            if(event.key === "Escape"){
+                modal.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+</html>

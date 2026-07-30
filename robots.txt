@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dainty-bunny-b626c4.netlify.app/sitemap.xml

@@ -1,0 +1,39 @@
+{
+  "name": "Lumina DWDM Simulator",
+  "short_name": "Lumina",
+  "description": "Professional DWDM simulator software for visual optical network design, power budget calculation, per-channel OSNR analysis, and fault resilience testing.",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities", "education"],
+  "background_color": "#fbfcfa",
+  "theme_color": "#075f68",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/dwdm-simulator-main-console.jpeg",
+      "sizes": "1920x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Lumina DWDM Simulator main console with visual optical network workspace"
+    },
+    {
+      "src": "/dwdm-per-channel-osnr-analysis.jpeg",
+      "sizes": "1920x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Per-channel OSNR analysis across the full DWDM C-band"
+    }
+  ]
+}

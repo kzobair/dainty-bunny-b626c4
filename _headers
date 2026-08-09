@@ -1,3 +1,12 @@
+# Baseline security headers for every response.
+# Cache-Control is intentionally omitted here so the per-path rules below win.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), interest-cohort=()
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
@@ -7,7 +16,29 @@
 /favicon.svg
   Cache-Control: public, max-age=31536000, immutable
 
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=UTF-8
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/llms.txt
+  Content-Type: text/plain; charset=UTF-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/llms-full.txt
+  Content-Type: text/plain; charset=UTF-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/PRODUCT_BROCHURE.md
+  Content-Type: text/markdown; charset=UTF-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/robots.txt
+  Content-Type: text/plain; charset=UTF-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/sitemap.xml
+  Content-Type: application/xml; charset=UTF-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
 /
   Cache-Control: public, max-age=0, must-revalidate
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin

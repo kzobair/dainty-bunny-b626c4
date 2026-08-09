@@ -1,9 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://dainty-bunny-b626c4.netlify.app/</loc>
         <lastmod>2026-08-09</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg</image:loc>
+            <image:title>Lumina DWDM Simulator main console</image:title>
+            <image:caption>Lumina DWDM Simulator main console with visual optical network workspace</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/dwdm-network-provisioning-wizard.jpeg</image:loc>
+            <image:title>DWDM network provisioning wizard</image:title>
+            <image:caption>DWDM Network Wizard configuring nodes, fiber spans, and wavelength channels</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/dwdm-per-channel-osnr-analysis.jpeg</image:loc>
+            <image:title>Per-channel OSNR analysis</image:title>
+            <image:caption>Per-channel OSNR analysis across the full DWDM C-band</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/optical-network-fault-injection-testing.jpeg</image:loc>
+            <image:title>Optical fault injection testing</image:title>
+            <image:caption>Optical network fault injection panel for fiber cuts and amplifier failures</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/dwdm-optical-power-budget-calculator.jpeg</image:loc>
+            <image:title>DWDM optical power budget calculator</image:title>
+            <image:caption>DWDM power budget calculator with optical link margin analysis</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dainty-bunny-b626c4.netlify.app/dwdm-optical-networking-knowledge-base.jpeg</image:loc>
+            <image:title>Optical networking knowledge base</image:title>
+            <image:caption>Lumina optical networking knowledge base with searchable technical articles</image:caption>
+        </image:image>
+        <video:video>
+            <video:thumbnail_loc>https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg</video:thumbnail_loc>
+            <video:title>Lumina DWDM Simulator Product Tour</video:title>
+            <video:description>A guided tour of the Lumina DWDM Simulator showing visual optical topology design, automated network provisioning, per-channel OSNR analysis, optical power budget reporting, and fault injection testing.</video:description>
+            <video:content_loc>https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm</video:content_loc>
+            <video:duration>138</video:duration>
+            <video:publication_date>2026-08-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
     </url>
 </urlset>

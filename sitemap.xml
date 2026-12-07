@@ -4,46 +4,46 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://luminadwdmsim.net/</loc>
-        <lastmod>2026-08-09</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/dwdm-simulator-main-console.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-simulator-ring-network.jpg</image:loc>
             <image:title>Lumina DWDM Simulator main console</image:title>
-            <image:caption>Lumina DWDM Simulator main console with visual optical network workspace</image:caption>
+            <image:caption>Lumina canvas with a simulated five-site ROADM ring</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/dwdm-network-provisioning-wizard.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-network-design-wizard.jpg</image:loc>
             <image:title>DWDM network provisioning wizard</image:title>
             <image:caption>DWDM Network Wizard configuring nodes, fiber spans, and wavelength channels</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/dwdm-per-channel-osnr-analysis.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-optical-spectrum-analyzer.jpg</image:loc>
             <image:title>Per-channel OSNR analysis</image:title>
-            <image:caption>Per-channel OSNR analysis across the full DWDM C-band</image:caption>
+            <image:caption>Optical spectrum analyser with per-channel power and OSNR</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/optical-network-fault-injection-testing.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-fault-alarms-correlation.jpg</image:loc>
             <image:title>Optical fault injection testing</image:title>
-            <image:caption>Optical network fault injection panel for fiber cuts and amplifier failures</image:caption>
+            <image:caption>Fibre cut root alarm with correlated consequences</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/dwdm-optical-power-budget-calculator.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-power-budget-report.jpg</image:loc>
             <image:title>DWDM optical power budget calculator</image:title>
-            <image:caption>DWDM power budget calculator with optical link margin analysis</image:caption>
+            <image:caption>Power budget report along a DWDM route</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://luminadwdmsim.net/dwdm-optical-networking-knowledge-base.jpeg</image:loc>
+            <image:loc>https://luminadwdmsim.net/assets/screens/dwdm-knowledge-base.jpg</image:loc>
             <image:title>Optical networking knowledge base</image:title>
             <image:caption>Lumina optical networking knowledge base with searchable technical articles</image:caption>
         </image:image>
         <video:video>
-            <video:thumbnail_loc>https://luminadwdmsim.net/dwdm-simulator-main-console.jpeg</video:thumbnail_loc>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/screens/dwdm-simulator-ring-network.jpg</video:thumbnail_loc>
             <video:title>Lumina DWDM Simulator Product Tour</video:title>
-            <video:description>A guided tour of the Lumina DWDM Simulator showing visual optical topology design, automated network provisioning, per-channel OSNR analysis, optical power budget reporting, and fault injection testing.</video:description>
-            <video:content_loc>https://luminadwdmsim.net/assets/lumina-product-tour.webm</video:content_loc>
-            <video:duration>138</video:duration>
-            <video:publication_date>2026-08-09T00:00:00+00:00</video:publication_date>
+            <video:description>A one-minute tour of Lumina 1.1.0: designing a ROADM ring with the Network Wizard, services, the optical spectrum analyser, the power budget report, a fibre cut with 1+1 protection, correlated alarms and the knowledge base.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/lumina-product-tour-v1-1.webm</video:content_loc>
+            <video:duration>69</video:duration>
+            <video:publication_date>2026-12-07T00:00:00+00:00</video:publication_date>
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>

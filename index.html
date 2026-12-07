@@ -642,10 +642,11 @@
         .journey.is-on .journey-track::after { animation: sweep 2.8s 3.2s ease-in-out infinite; }
         @keyframes sweep { to { left: 100%; } }
         .journey-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; position: relative; }
-        .step { text-align: center; padding: 0 6px; opacity: .35; transform: translateY(10px); transition: opacity .6s, transform .6s; }
-        .journey.is-on .step { opacity: 1; transform: none; }
-        .journey.is-on .step:nth-child(2) { transition-delay: .7s; } .journey.is-on .step:nth-child(3) { transition-delay: 1.4s; }
-        .journey.is-on .step:nth-child(4) { transition-delay: 2.1s; } .journey.is-on .step:nth-child(5) { transition-delay: 2.8s; }
+        .step { text-align: center; padding: 0 6px; }
+        .journey.is-on .step-icon { animation: lightup .6s ease both; }
+        .journey.is-on .step:nth-child(2) .step-icon { animation-delay: .7s; } .journey.is-on .step:nth-child(3) .step-icon { animation-delay: 1.4s; }
+        .journey.is-on .step:nth-child(4) .step-icon { animation-delay: 2.1s; } .journey.is-on .step:nth-child(5) .step-icon { animation-delay: 2.8s; }
+        @keyframes lightup { 0% { transform: scale(1); } 50% { transform: scale(1.12); box-shadow: 0 0 0 8px rgba(59, 130, 246, .12), var(--shadow); } 100% { transform: scale(1); } }
         .step-icon { display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto 16px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); font: 700 1rem var(--mono); color: var(--primary); position: relative; }
         .step-icon::after { content: ""; position: absolute; inset: -5px; border-radius: 22px; border: 2px solid transparent; background: var(--spectrum) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; transition: opacity .6s; }
         .journey.is-on .step-icon::after { opacity: .9; }
@@ -781,8 +782,16 @@
         @keyframes fade { from { opacity: 0; } }
 
         /* reveal on scroll */
-        .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1); }
-        .js .reveal.is-visible { opacity: 1; transform: none; }
+        /* Scroll reveal is driven by the browser from the scroll position, so content is
+           never left hidden: browsers without scroll-driven animations simply show it,
+           and printing or full-page capture shows every section. */
+        @keyframes reveal-in { from { opacity: .25; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+        @supports (animation-timeline: view()) {
+            @media (prefers-reduced-motion: no-preference) {
+                .reveal { animation: reveal-in linear forwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+            }
+        }
+        @media print { .reveal { animation: none !important; opacity: 1 !important; transform: none !important; } }
 
         @media (max-width: 1080px) {
             .hero-grid, .intro-grid, .tab-panel, .specs-grid, .knowledge-intro { grid-template-columns: 1fr; }
@@ -978,7 +987,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Network Wizard · ring</span></div>
-                        <img src="assets/screens/dwdm-network-design-wizard.jpg" alt="Lumina Network Wizard designing a five-site ring of multi-degree ROADMs with a wavelength plan" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/dwdm-network-design-wizard.jpg" alt="Lumina Network Wizard designing a five-site ring of multi-degree ROADMs with a wavelength plan" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
                 <article class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
                     <div class="panel-text">
@@ -992,7 +1001,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Services</span></div>
-                        <img src="assets/screens/dwdm-services-protection.jpg" alt="Lumina Services panel listing protected wavelength services with OSNR margin" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/dwdm-services-protection.jpg" alt="Lumina Services panel listing protected wavelength services with OSNR margin" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
                 <article class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
                     <div class="panel-text">
@@ -1005,7 +1014,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Optical spectrum analyser</span></div>
-                        <img src="assets/screens/dwdm-optical-spectrum-analyzer.jpg" alt="Lumina optical spectrum analyser showing DWDM channels across the C-band with per-channel OSNR" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/dwdm-optical-spectrum-analyzer.jpg" alt="Lumina optical spectrum analyser showing DWDM channels across the C-band with per-channel OSNR" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
                 <article class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
                     <div class="panel-text">
@@ -1018,7 +1027,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Power Budget Report</span></div>
-                        <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report plotting channel power and OSNR along a DWDM route" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report plotting channel power and OSNR along a DWDM route" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
                 <article class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
                     <div class="panel-text">
@@ -1032,7 +1041,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Alarms and events</span></div>
-                        <img src="assets/screens/dwdm-fault-alarms-correlation.jpg" alt="Lumina alarms panel with a fibre cut root alarm and its correlated consequences" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/dwdm-fault-alarms-correlation.jpg" alt="Lumina alarms panel with a fibre cut root alarm and its correlated consequences" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
                 <article class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
                     <div class="panel-text">
@@ -1045,7 +1054,7 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Router · ping</span></div>
-                        <img src="assets/screens/ipodwdm-router-ping.jpg" alt="Lumina router dialog running ping across an IPoDWDM link" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                        <img src="assets/screens/ipodwdm-router-ping.jpg" alt="Lumina router dialog running ping across an IPoDWDM link" width="1440" height="900" fetchpriority="low"></figure>
                 </article>
             </div>
         </div>
@@ -1083,34 +1092,34 @@
                         <h3>Coherent pluggables and mode advisor</h3>
                         <p>Host checks for cage, power class and tuning range, then a list of every mode that would close on the route, so you can trade capacity for reach before ordering optics.</p>
                     </div>
-                    <img src="assets/screens/coherent-pluggable-mode-advisor.jpg" alt="Lumina mode advisor ranking coherent operational modes by margin" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/coherent-pluggable-mode-advisor.jpg" alt="Lumina mode advisor ranking coherent operational modes by margin" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Real shelves, real cards</h3>
                     <p>OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, colourless, directionless, contentionless), splitter and regenerator shelves with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA and lambda cards.</p>
-                    <img src="assets/screens/multi-degree-roadm-shelf.jpg" alt="Lumina multi-degree ROADM shelf editor showing degrees and add/drop" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/multi-degree-roadm-shelf.jpg" alt="Lumina multi-degree ROADM shelf editor showing degrees and add/drop" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Client side down to the faceplate</h3>
                     <p>Transponder and muxponder models with client ports, pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+, and OTN tributary-slot mapping that refuses what does not fit.</p>
-                    <img src="assets/screens/transponder-faceplate-client-ports.jpg" alt="Lumina client card faceplate with pluggable optics in client ports" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/transponder-faceplate-client-ports.jpg" alt="Lumina client card faceplate with pluggable optics in client ports" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Open line systems and alien wavelengths</h3>
                     <p>Group the line side into a line system with its own grid, filters and alien-launch window, and see which alien wavelengths are admitted or refused.</p>
-                    <img src="assets/screens/open-line-system-alien-wavelengths.jpg" alt="Lumina open line system panel with native and alien wavelengths" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/open-line-system-alien-wavelengths.jpg" alt="Lumina open line system panel with native and alien wavelengths" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Coherent telemetry</h3>
                     <p>Per-port counters for RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER and Q-margin, with threshold crossings and a degradation ramp.</p>
-                    <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
                 <article class="bento-card wide reveal">
                     <div class="bento-text">
                         <h3>Point-to-multipoint coherent</h3>
                         <p>One hub pluggable reaching several leaves over a splitter or ROADM, with digital subcarriers assigned per leaf and checked in both directions.</p>
                     </div>
-                    <img src="assets/screens/coherent-point-to-multipoint.jpg" alt="Lumina point-to-multipoint coherent service with a hub and four leaves" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                    <img src="assets/screens/coherent-point-to-multipoint.jpg" alt="Lumina point-to-multipoint coherent service with a hub and four leaves" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
             </div>
         </div>
@@ -1137,12 +1146,12 @@
     <section class="marquee-section" aria-label="More Lumina screens">
         <div class="marquee" id="marquee">
             <div class="marquee-track">
-                <img src="assets/screens/dwdm-simulator-ring-network.jpg" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
-                <img src="assets/screens/otn-trail-trace-sapi-dapi.jpg" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
-                <img src="assets/screens/dwdm-channel-loading-sweep.jpg" alt="Lumina channel loading sweep on the network" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
-                <img src="assets/screens/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 58 articles across 5 categories" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
-                <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
-                <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/dwdm-simulator-ring-network.jpg" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/otn-trail-trace-sapi-dapi.jpg" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/dwdm-channel-loading-sweep.jpg" alt="Lumina channel loading sweep on the network" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 58 articles across 5 categories" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry" width="1440" height="900" fetchpriority="low" class="zoomable">
             </div>
         </div>
     </section>
@@ -1624,22 +1633,12 @@
             };
             node.textContent = '0'; requestAnimationFrame(step);
         };
-        var reveals = document.querySelectorAll('.reveal');
-        if ('IntersectionObserver' in window && !reduceMotion) {
-            var ro = new IntersectionObserver(function (entries) {
-                entries.forEach(function (entry) {
-                    if (!entry.isIntersecting) return;
-                    var t = entry.target;
-                    var sibs = t.parentElement ? Array.prototype.indexOf.call(t.parentElement.children, t) : 0;
-                    t.style.transitionDelay = Math.min(sibs, 6) * 70 + 'ms';
-                    t.classList.add('is-visible');
-                    t.querySelectorAll('[data-count]').forEach(countUp);
-                    ro.unobserve(t);
-                });
-            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-            reveals.forEach(function (r) { ro.observe(r); });
-        } else {
-            reveals.forEach(function (r) { r.classList.add('is-visible'); });
+        // Counters show their final value in the HTML; they only count up once seen.
+        var stats = document.querySelector('.stats');
+        if (stats && 'IntersectionObserver' in window && !reduceMotion) {
+            new IntersectionObserver(function (es, o) {
+                if (es[0].isIntersecting) { stats.querySelectorAll('[data-count]').forEach(countUp); o.disconnect(); }
+            }, { threshold: 0.5 }).observe(stats);
         }
 
         /* ---------- wavelength journey ---------- */

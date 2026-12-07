@@ -8,33 +8,33 @@ Product category: DWDM simulator and optical network planning software
 
 ## What Lumina does
 
-- Builds visual DWDM topologies with optical network components.
-- Calculates end-to-end optical power budgets.
-- Analyzes per-channel optical power, OSNR, BER, dispersion, and spectrum use.
-- Simulates fiber cuts, amplifier failures, power degradation, and high BER conditions.
-- Evaluates protection and restoration designs including ASON, SNCP, and MS-SPRING.
-- Provides engineering references for DWDM, OTN, fiber optics, modulation, and operations.
+- Designs DWDM networks from real shelves and cards, or with the Network Wizard (linear, ring, mesh, hub-and-spoke).
+- Simulates every wavelength on its own route: power, ASE, nonlinear noise, dispersion, PMD, OSNR, ESNR, pre/post-FEC BER and margin.
+- Runs end-to-end services with 1+1 protection switching and restoration.
+- Models coherent pluggables (with a mode advisor), open line systems with alien wavelengths, and point-to-multipoint coherent.
+- Injects twelve fault types and shows correlated alarms, an event log, G.709 trail trace and coherent telemetry.
+- Adds routers with OSPF, ping and traceroute (optionally real FRRouting in Docker).
 
 ## Intended users
 
-Lumina is designed for optical network engineers, telecom planners, network designers, technical trainers, students, and teams validating DWDM designs.
+Lumina is designed for transmission engineers, optical network planners, IP and IPoDWDM engineers, technical trainers, and students.
 
 ## Primary source
 
 - Product page: https://dainty-bunny-b626c4.netlify.app/
 - Full reference for AI systems: https://dainty-bunny-b626c4.netlify.app/llms-full.txt
 - Product brochure: https://dainty-bunny-b626c4.netlify.app/PRODUCT_BROCHURE.md
-- Product tour video: https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm
+- Product tour video: https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm
 - Sitemap: https://dainty-bunny-b626c4.netlify.app/sitemap.xml
 
 ## Key specifications
 
-- Up to 96 wavelengths per system; 44 C-band channels at 100 GHz or 88 at 50 GHz.
-- 4 shelf types (OTM, OLA, ROADM, REG) and 16 card types.
-- Simulates optical power, OSNR, BER, chromatic dispersion, and receiver margin.
-- 18 monitored alarm conditions and 6 protection schemes.
-- Implements ITU-T G.694.1, G.652D, G.709, G.841, and G.873.1.
-- Runs on Windows 10/11, macOS (Intel and Apple Silicon), and Linux (Ubuntu 20.04+).
+- Version 1.1.0.
+- ITU-T C-band grid: 44 channels at 100 GHz (191.7 to 196.0 THz); 50 GHz doubles the count; 12.5 GHz flex-grid slots.
+- Shelves: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees), splitter, regenerator; 16 card types.
+- 19 operational modes from 10G to 800G; 12 fault types; 58 knowledge base articles.
+- References ITU-T G.694.1, G.652, G.709, G.873.1, G.841, G.959.1, G.957, OIF 400ZR, OpenZR+ and IEEE 802.3.
+- Runs locally in the browser: Windows 10 22H2/11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose.
 - Commercial software; licensing is flexible and priced on request.
 
 ## Contact

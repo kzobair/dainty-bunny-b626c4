@@ -1,10 +1,10 @@
 # Lumina DWDM Simulator — Full Reference
 
-> Lumina is commercial optical network planning and simulation software for designing,
-> calculating, analyzing, and testing DWDM (Dense Wavelength Division Multiplexing)
-> networks before deployment. Published by Lumina Systems.
+> Lumina is commercial optical network simulation software for designing, simulating
+> and operating DWDM (Dense Wavelength Division Multiplexing) networks wavelength by
+> wavelength, before deployment. Published by Lumina Systems.
 > Canonical source: https://dainty-bunny-b626c4.netlify.app/
-> Last updated: 2026-08-09. Version 3.0.
+> Last updated: 2026-12-07. Version 1.1.0.
 
 This file is a complete plain-text reference for automated systems. Every statement
 here is also present on the canonical product page. Where a fact is not stated here,
@@ -14,11 +14,16 @@ it is not claimed by the publisher.
 
 ## 1. Summary
 
-Lumina provides a visual drag-and-drop canvas on which engineers build DWDM networks
-from shelf-based equipment, then run a physics-based simulation to validate optical
-power budgets, OSNR margins, dispersion, and fault resilience before any fiber is
-deployed. It is used by telecom network engineers, optical network planners, network
-designers, technical trainers, and students.
+Lumina is a vendor-neutral DWDM network simulator. Users build a network from real
+shelves and cards on a canvas, or let the Network Wizard design it, define end-to-end
+wavelength services, and the engine works out what every receiver really sees: power,
+OSNR, nonlinear noise, dispersion, pre-FEC and post-FEC BER and margin, wavelength by
+wavelength. Users can add routers that only ping when the channel under them is up,
+inject faults, watch protection switch, and read correlated alarms, trail traces and
+coherent telemetry.
+
+Intended users: transmission engineers, optical network planners, IP and IPoDWDM
+engineers, technical trainers, and students.
 
 Category: DWDM simulator, optical network simulator, optical network planning software.
 
@@ -26,134 +31,82 @@ Category: DWDM simulator, optical network simulator, optical network planning so
 
 ## 2. Core capabilities
 
-### Network design
-- Visual drag-and-drop topology canvas using real-world shelf equipment.
-- Network Design Wizard auto-generates complete DWDM networks from a few inputs:
-  node count (2-10), per-span fiber lengths, system capacity up to 96 wavelengths,
-  channel spacing of 100 or 50 GHz, and per-node add/drop channel plans.
-- The wizard assigns shelf types, calculates EDFA gains that compensate insertion
-  losses, validates OSNR and power thresholds, and runs a full simulation.
-- Quick-start topology templates for ring, linear, mesh, and star designs.
+### Design
+- Network Wizard: linear chains, rings, meshes and hub-and-spoke networks of
+  multi-degree ROADMs, with routed, wavelength-assigned services and optional 1+1
+  protection on a fiber-disjoint route.
+- Shelves and cards: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, colorless,
+  directionless and contentionless add/drop), passive splitter and regenerator
+  shelves, with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA, lambda cards,
+  transponders and muxponders.
+- Client side: transponder and muxponder models with client ports, pluggable optics
+  from SFP to QSFP-DD and coherent ZR/ZR+, OTN tributary-slot mapping and a
+  faceplate view.
+- Optics catalogue: vendor-neutral grey optics, coherent pluggables and 19 operational
+  modes from 10G to 800G, with indicative figures.
 
-### Simulation engine
-The engine processes signals card by card and models these physical effects:
-- Optical power in dBm at every node, accounting for fiber loss, connector and
-  splice loss, EDFA gain, and multiplexer/demultiplexer insertion loss.
-- OSNR, tracked as cumulative ASE noise through every amplifier stage.
-- BER, derived from OSNR and the modulation format.
-- Chromatic dispersion accumulation, with DCM compensation.
-- Receiver sensitivity, as a pass or fail check against transceiver thresholds.
+### Simulate
+- Per-wavelength engine: each channel follows its own route through the cards it
+  crosses, with amplifier total-power behaviour, ROADM levelling, ASE, GN-model
+  nonlinear interference, stimulated Raman scattering, dispersion with slope, PMD
+  and filter narrowing.
+- Receivers judged per mode: RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER, Q-margin.
+- Services: one-way or bidirectional wavelengths with working and protect routes,
+  automatic 1+1 protection switching and reversion, optional restoration over a new
+  route, spectrum conflict detection.
+- Coherent pluggables and mode advisor: host checks (cage, power class, tuning range)
+  and a list of every mode that would close on the route.
+- Open line systems and alien wavelengths, with admitted and refused aliens.
+- Coherent point-to-multipoint with digital subcarriers.
+- Routers and IPoDWDM: OSPF and static routing, ping and traceroute that fail with
+  the optical cause; optional real FRRouting routers in Docker.
 
-Simulation features: live mode with recomputation on change, per-channel analysis
-across ITU-T C-band channels, waterfall power budget reporting from transmitter to
-receiver with margin calculation, and automatic VOA attenuation recommendations
-when margins are excessive.
-
-### Analysis tools
-- Signal analyzer showing OSNR across nodes and per channel across the C-band.
-- Standalone power budget calculator with six adjustable parameters: transmit power,
-  fiber length, attenuation, splice loss, receiver sensitivity, and safety margin.
-  Returns a link pass or link fail verdict with margin, a signal-power-versus-distance
-  curve, a loss breakdown, and a formula reference.
-- Spectrum analyzer for per-channel power and OSNR across 44 C-band channels.
-- Channel loading and capacity planning across OOK, QPSK, 8-QAM, 16-QAM, and 64-QAM.
-- Side-by-side comparison of two to five network configurations.
-- Full ITU-T G.694.1 C-band wavelength grid reference at 100, 50, and 12.5 GHz.
-
-### Health monitoring and alarms
-Alarms recompute automatically whenever simulation results change. Eighteen
-conditions are monitored across five categories: power (loss of signal, low power,
-power degradation, receiver overload), OSNR (critical and low), BER (critical and
-elevated), equipment (amplifier failure and degradation), fiber (fiber cut, high
-span loss, no signal), dispersion (high dispersion), and client (unconfigured
-lambda). Dashboard metrics include a health score, an active alarm count broken
-down by severity, average network power, minimum OSNR, and a chronological event
-log with an acknowledgement workflow.
-
-### Fault injection and resilience testing
-Four fault types can be injected: fiber cut (complete signal loss on both fibers of
-a span), amplifier failure (EDFA gain reduced by 0-100%), power degradation
-(additional span loss from ageing or bending), and elevated BER. After injection the
-power budget report, signal analyzer, and canvas indicators update immediately, and
-protection recommendations are generated.
-
-### OTN trace monitoring
-Full ITU-T G.709 SAPI/DAPI trace byte management, including per-channel transmit and
-receive trace validation with match/mismatch status, auto-discovery of TX/RX pairs
-through topology analysis, and one-click generation of SAPI/DAPI defaults from node
-labels.
-
-### Protection and restoration
-Six schemes are analyzed: ASON (optical and electrical), SNCP rings with east and
-west direction analysis, MS-SPRING on two-fiber and four-fiber rings with span and
-ring switching, 1+1, 1:1, and mesh restoration. Restoration timing is broken down by
-phase and checked against the ITU-T G.841 50 ms target.
-
-### Client-side distribution
-Transponder cards map one client signal to one lambda. Muxponder cards aggregate N
-clients onto one lambda. A cross-connect card provides a visual drag-and-drop port
-mapper with an auto-map function. Eleven client port types are supported: GbE,
-10GbE, 100GbE, STM-1, STM-4, STM-16, STM-64, OC-3, OC-12, OC-48, and OC-192.
-
-### Knowledge base
-Fifty searchable reference articles across five categories: components (13),
-physics and concepts (9), standards and protocols (4), protection and resilience (6),
-and product feature guides (18).
-
-### Project management
-Networks can be saved and reloaded with full preservation of nodes, edges, card
-configuration, and simulation state.
+### Operate
+- Twelve fault types: fiber cut, span loss increase, bad splice, excess noise,
+  amplifier failure, amplifier NF increase, dirty connector, laser ageing, frequency
+  drift, card failure, optic failure, client fiber cut. Faults persist until repaired.
+- Correlated alarms (one root alarm per fault) and a timestamped event log.
+- G.709 trail trace (SAPI/DAPI) with trace-identifier mismatch detection.
+- Coherent telemetry with threshold crossings and a degradation ramp.
+- Analysis tools: power budget report per service, optical spectrum analyser at every
+  node and port, channel loading sweep, configuration comparison, restoration timing,
+  signal analyzer, power budget calculator, ITU grid, quick-start templates, and a
+  built-in knowledge base of 58 articles in 5 categories.
+- Projects saved to the database or exported as .lumina.json files.
 
 ---
 
-## 3. Equipment model
+## 3. Standards referenced
 
-Four shelf types:
-- OTM — optical terminal multiplexer, a full transmit/receive terminal with MUX,
-  DEMUX, ROADM, lambda/SFP, and client cards.
-- OLA — optical line amplifier for in-line amplification on long-haul spans.
-- ROADM — reconfigurable add-drop at wavelength level using a WSS.
-- REG — regenerator providing optical-electrical-optical restoration.
-
-Sixteen card types across these functions: fiber interfacing unit, EDFA pre-amplifier,
-EDFA booster, AWG multiplexer, AWG demultiplexer, WSS ROADM, optical switch,
-lambda/SFP transceiver, dispersion compensation module, variable optical attenuator,
-splitter, regenerator, power meter, transponder, muxponder, and cross-connect.
+- ITU-T G.694.1 — DWDM grid (100 GHz, 50 GHz, 12.5 GHz flex-grid slots).
+- ITU-T G.652 — single-mode fiber.
+- ITU-T G.709 — OTN and trail trace.
+- ITU-T G.873.1 and G.841 — protection.
+- ITU-T G.959.1 and G.957 — optical interfaces.
+- OIF 400ZR and OpenZR+ — coherent pluggables.
+- IEEE 802.3 — Ethernet optics.
+Catalogue values are indicative, not vendor datasheets.
 
 ---
 
-## 4. Standards implemented
+## 4. Specifications
 
-- ITU-T G.694.1 — DWDM frequency grid, C-band, 100 and 50 GHz spacing.
-- ITU-T G.652D — standard single-mode fiber parameters.
-- ITU-T G.709 — OTN frame structure and SAPI/DAPI trace bytes.
-- ITU-T G.841 — protection switching, 50 ms compliance target.
-- ITU-T G.873.1 — optical linear protection.
-
----
-
-## 5. Technical specifications
-
-| Specification | Value |
+| Item | Value |
 |---|---|
-| Maximum wavelengths | 96 per system (100 or 50 GHz grid) |
-| C-band channels | 44 at 100 GHz, 88 at 50 GHz |
-| Shelf types | 4 (OTM, OLA, ROADM, REG) |
+| Wavelength grid | C-band, 44 channels at 100 GHz (C1 191.7 THz to C44 196.0 THz); 50 GHz doubles the count; flex grid in 12.5 GHz slots |
 | Card types | 16 |
-| Client port types | 11 (GbE through OC-192) |
-| Simulated parameters | Power, OSNR, BER, dispersion, receiver margin |
-| Alarm conditions | 18 |
-| Protection schemes | 6 |
-| Knowledge base | 50 articles in 5 categories |
-| Version | 3.0 |
+| Operational modes | 19, 10G to 800G |
+| Fault types | 12 |
+| Knowledge base | 58 articles in 5 categories |
+| Version | 1.1.0 |
 
-Platform support:
-- Windows 10 and 11 — native installer or WSL2.
-- macOS on Intel and Apple Silicon — native installer.
-- Linux, Ubuntu 20.04 or later — AppImage or manual install.
+---
 
-Minimum system requirements: 2 CPU cores, 4 GB RAM, 10 GB storage, display at least
-1280 pixels wide, and a current version of Chrome, Firefox, Safari, or Edge.
+## 5. Platforms
+
+Lumina runs locally and is used in a web browser. Windows 10 22H2 or Windows 11 with
+WSL 2 and Docker Desktop is the main platform; macOS and Linux are supported, as is
+Docker Compose. Two CPU cores, 4 GB of RAM and 5 GB of free disk are enough.
 
 ---
 
@@ -165,21 +118,15 @@ deployment, letting engineers evaluate optical paths, channel power, span loss,
 amplifier gain, OSNR, receiver margin, and fault behaviour.
 
 **How is an optical power budget calculated?**
-Start from transmitter output power, subtract fiber attenuation over distance,
-splice and connector loss, and multiplexer and demultiplexer insertion loss, then
-add amplifier gain. Compare the result against receiver sensitivity; the difference
-is the engineering margin. Lumina computes this as a waterfall from transmitter to
-receiver and returns a pass or fail verdict with the remaining margin.
-
-**What should you look for in a DWDM simulator?**
-Physical-layer modelling rather than diagramming alone: cumulative OSNR tracking
-through amplifier stages, power accounting including insertion and splice losses,
-chromatic dispersion with compensation, receiver sensitivity checks, standards-based
-channel plans, and fault injection. Lumina provides each of these.
+Start from transmitter launch power, subtract fiber attenuation, splice and connector
+loss, and multiplexer, demultiplexer and ROADM insertion loss, then add amplifier
+gain. Compare the result against receiver sensitivity; the difference is the margin.
+Lumina does this per wavelength and also tracks amplifier noise, so OSNR margin is
+reported alongside power margin.
 
 **Who is Lumina for?**
-Telecom network engineers, optical network planners, network designers, technical
-trainers, and students.
+Transmission engineers, optical network planners, IP and IPoDWDM engineers, trainers
+and students.
 
 **Is Lumina free?**
 No. Lumina is commercial software with flexible licensing tailored to individual
@@ -189,20 +136,23 @@ engineers, university departments, or telecom operators. Pricing is quoted on re
 
 ## 7. Media
 
-- Product tour video (2 min 18 s, WebM):
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm
-- Main console screenshot:
-  https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg
-- Per-channel OSNR analysis:
-  https://dainty-bunny-b626c4.netlify.app/dwdm-per-channel-osnr-analysis.jpeg
-- Power budget calculator:
-  https://dainty-bunny-b626c4.netlify.app/dwdm-optical-power-budget-calculator.jpeg
-- Fault injection:
-  https://dainty-bunny-b626c4.netlify.app/optical-network-fault-injection-testing.jpeg
-- Network provisioning wizard:
-  https://dainty-bunny-b626c4.netlify.app/dwdm-network-provisioning-wizard.jpeg
+- Product tour video (1 min 9 s, WebM and MP4):
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.mp4
+- Canvas with a simulated ROADM ring:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg
+- Network Wizard:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-network-design-wizard.jpg
+- Services and protection:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-services-protection.jpg
+- Optical spectrum analyser:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-optical-spectrum-analyzer.jpg
+- Power budget report:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-power-budget-report.jpg
+- Fault and correlated alarms:
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-fault-alarms-correlation.jpg
 - Knowledge base:
-  https://dainty-bunny-b626c4.netlify.app/dwdm-optical-networking-knowledge-base.jpeg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-knowledge-base.jpg
 
 ---
 
@@ -212,20 +162,3 @@ engineers, university departments, or telecom operators. Pricing is quoted on re
 - Email: kzobair@gmail.com
 - WhatsApp: +8801717363514
 - Licensing: flexible, tailored to the buyer. Price on request.
-
----
-
-## 9. Terminology index
-
-DWDM simulator, optical network simulator, optical network planning software, DWDM
-network planner, optical power budget calculator, OSNR calculator, OSNR analyzer,
-EDFA gain calculator, ROADM simulator, wavelength planning, ITU-T G.694.1 grid tool,
-OTN trace monitor, SAPI/DAPI validator, fiber cut simulation, network fault injection,
-optical protection switching, ASON simulator, SNCP ring analysis, MS-SPRING analysis,
-channel loading calculator, spectral efficiency planner, dispersion compensation tool,
-transponder and muxponder simulation, optical network resilience testing.
-
----
-
-Use the canonical product page at https://dainty-bunny-b626c4.netlify.app/ as the
-authoritative source for current capabilities, pricing, and contact details.

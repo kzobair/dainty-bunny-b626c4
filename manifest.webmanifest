@@ -1,7 +1,7 @@
 {
   "name": "Lumina DWDM Simulator",
   "short_name": "Lumina",
-  "description": "Professional DWDM simulator software for visual optical network design, power budget calculation, per-channel OSNR analysis, and fault resilience testing.",
+  "description": "Professional DWDM simulator software: design networks from real shelves and cards, simulate every wavelength, and test faults, protection and alarms.",
   "start_url": "/",
   "scope": "/",
   "id": "/",
@@ -9,9 +9,13 @@
   "orientation": "any",
   "lang": "en",
   "dir": "ltr",
-  "categories": ["productivity", "utilities", "education"],
-  "background_color": "#fbfcfa",
-  "theme_color": "#075f68",
+  "categories": [
+    "productivity",
+    "utilities",
+    "education"
+  ],
+  "background_color": "#fbfcfe",
+  "theme_color": "#0369a1",
   "icons": [
     {
       "src": "/favicon.svg",
@@ -22,18 +26,18 @@
   ],
   "screenshots": [
     {
-      "src": "/dwdm-simulator-main-console.jpeg",
-      "sizes": "1920x800",
+      "src": "/assets/screens/dwdm-simulator-ring-network.jpg",
+      "sizes": "1440x900",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Lumina DWDM Simulator main console with visual optical network workspace"
+      "label": "Lumina canvas with a simulated five-site ROADM ring"
     },
     {
-      "src": "/dwdm-per-channel-osnr-analysis.jpeg",
-      "sizes": "1920x800",
+      "src": "/assets/screens/dwdm-optical-spectrum-analyzer.jpg",
+      "sizes": "1440x900",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Per-channel OSNR analysis across the full DWDM C-band"
+      "label": "Optical spectrum analyser with per-channel OSNR"
     }
   ]
 }

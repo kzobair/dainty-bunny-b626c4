@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <title>DWDM Simulator Software for Optical Network Planning | Lumina</title>
-    <meta name="description" content="Lumina is professional DWDM simulator software for visual optical network design, power budget calculation, per-channel OSNR analysis, and fault testing.">
+    <meta name="description" content="Lumina is professional DWDM simulator software: design networks from real shelves and cards, simulate every wavelength (power, OSNR, nonlinear noise, BER, margin), and test faults, protection and alarms.">
     <meta name="author" content="Lumina Systems">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="theme-color" content="#075f68">
+    <meta name="theme-color" content="#0369a1">
     <link rel="canonical" href="https://dainty-bunny-b626c4.netlify.app/">
     <link rel="alternate" hreflang="en" href="https://dainty-bunny-b626c4.netlify.app/">
     <link rel="alternate" hreflang="x-default" href="https://dainty-bunny-b626c4.netlify.app/">
@@ -24,1511 +24,803 @@
     <meta property="og:title" content="DWDM Simulator Software for Optical Network Planning | Lumina">
     <meta property="og:description" content="Design and validate optical networks with visual topology planning, power budgets, per-channel OSNR analysis, and fault simulation.">
     <meta property="og:url" content="https://dainty-bunny-b626c4.netlify.app/">
-    <meta property="og:image" content="https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg">
-    <meta property="og:image:secure_url" content="https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg">
-    <meta property="og:image:width" content="1920">
-    <meta property="og:image:height" content="800">
+    <meta property="og:image" content="https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg">
+    <meta property="og:image:secure_url" content="https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg">
+    <meta property="og:image:width" content="1440">
+    <meta property="og:image:height" content="900">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:alt" content="Lumina DWDM Simulator visual network planning workspace">
-    <meta property="og:video" content="https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm">
-    <meta property="og:video:secure_url" content="https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm">
+    <meta property="og:image:alt" content="Lumina DWDM Simulator canvas with a simulated ROADM ring">
+    <meta property="og:video" content="https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm">
+    <meta property="og:video:secure_url" content="https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm">
     <meta property="og:video:type" content="video/webm">
-    <meta property="og:video:width" content="1920">
-    <meta property="og:video:height" content="800">
+    <meta property="og:video:width" content="1440">
+    <meta property="og:video:height" content="900">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="DWDM Simulator Software for Optical Network Planning | Lumina">
     <meta name="twitter:description" content="Visual DWDM network design with power budget, OSNR, channel, and fault analysis tools.">
-    <meta name="twitter:image" content="https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg">
-    <meta name="twitter:image:alt" content="Lumina DWDM Simulator visual network planning workspace">
+    <meta name="twitter:image" content="https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg">
+    <meta name="twitter:image:alt" content="Lumina DWDM Simulator canvas with a simulated ROADM ring">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.className += ' js';</script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Organization",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization",
-                "name": "Lumina Systems",
-                "alternateName": "Lumina DWDM Simulator",
-                "description": "Lumina Systems develops Lumina, a DWDM simulator and optical network planning application for designing, calculating, analyzing, and testing optical transport networks.",
-                "url": "https://dainty-bunny-b626c4.netlify.app/",
-                "email": "kzobair@gmail.com",
-                "logo": {
-                    "@type": "ImageObject",
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#logo",
-                    "url": "https://dainty-bunny-b626c4.netlify.app/favicon.svg",
-                    "contentUrl": "https://dainty-bunny-b626c4.netlify.app/favicon.svg",
-                    "caption": "Lumina Systems"
-                },
-                "image": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#logo"
-                },
-                "contactPoint": [
-                    {
-                        "@type": "ContactPoint",
-                        "contactType": "sales",
-                        "email": "kzobair@gmail.com",
-                        "telephone": "+8801717363514",
-                        "availableLanguage": [
-                            "en"
-                        ],
-                        "areaServed": "Worldwide"
-                    }
-                ]
-            },
-            {
-                "@type": "WebSite",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#website",
-                "url": "https://dainty-bunny-b626c4.netlify.app/",
-                "name": "Lumina DWDM Simulator",
-                "publisher": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                },
-                "inLanguage": "en"
-            },
-            {
-                "@type": "WebPage",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#webpage",
-                "url": "https://dainty-bunny-b626c4.netlify.app/",
-                "name": "DWDM Simulator Software for Optical Network Planning",
-                "description": "Lumina is professional DWDM simulator software for visual optical network design, power budget calculation, OSNR analysis, and fault resilience testing.",
-                "isPartOf": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#website"
-                },
-                "about": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
-                },
-                "mainEntity": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
-                },
-                "primaryImageOfPage": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#primaryimage"
-                },
-                "video": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video"
-                },
-                "datePublished": "2026-08-09",
-                "dateModified": "2026-08-09",
-                "inLanguage": "en"
-            },
-            {
-                "@type": "SoftwareApplication",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#software",
-                "name": "Lumina DWDM Simulator",
-                "applicationCategory": "BusinessApplication",
-                "applicationSubCategory": "Optical Network Planning Software",
-                "description": "A professional DWDM network simulator for visual topology design, power budget analysis, OSNR validation, per-channel analysis, and fault resilience testing.",
-                "url": "https://dainty-bunny-b626c4.netlify.app/",
-                "image": "https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg",
-                "screenshot": [
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg",
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-network-provisioning-wizard.jpeg",
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-per-channel-osnr-analysis.jpeg",
-                    "https://dainty-bunny-b626c4.netlify.app/optical-network-fault-injection-testing.jpeg",
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-optical-power-budget-calculator.jpeg",
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-optical-networking-knowledge-base.jpeg"
-                ],
-                "operatingSystem": "Windows 10, Windows 11, macOS, Linux (Ubuntu 20.04+)",
-                "softwareVersion": "3.0",
-                "inLanguage": "en",
-                "isAccessibleForFree": false,
-                "keywords": "DWDM simulator, optical network simulator, optical network planning software, power budget calculator, OSNR analyzer, wavelength planning, ROADM, EDFA, OTN, fiber optic network design",
-                "audience": {
-                    "@type": "Audience",
-                    "audienceType": "Optical network engineers, telecom planners, network designers, technical trainers, and students"
-                },
-                "author": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                },
-                "publisher": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                },
-                "video": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video"
-                },
-                "featureList": [
-                    "Visual DWDM network design",
-                    "Automated network provisioning wizard",
-                    "Physics-based optical power simulation",
-                    "Per-channel OSNR analysis across the C-band",
-                    "Optical power budget reporting",
-                    "Dispersion, BER, and spectrum evaluation",
-                    "Fault injection and resilience testing",
-                    "Protection and restoration modelling for ASON, SNCP, and MS-SPRING",
-                    "Built-in DWDM and OTN engineering knowledge base"
-                ],
-                "memoryRequirements": "4 GB",
-                "storageRequirements": "10 GB",
-                "processorRequirements": "2 CPU cores",
-                "softwareHelp": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#faq"
-                }
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is a DWDM simulator?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A DWDM simulator models a dense wavelength division multiplexing network before deployment. It helps engineers evaluate optical paths, channel power, span loss, amplifier gain, OSNR, receiver margin, and fault behavior."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What can Lumina analyze?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina analyzes optical power budgets, per-channel OSNR, amplifier behavior, span loss, receiver margin, wavelength routing, and network response to injected faults."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Who is Lumina designed for?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina is designed for telecom engineers, optical network planners, trainers, and students who need a visual environment for learning, planning, and validating DWDM networks."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does Lumina calculate power budgets and OSNR?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Lumina includes optical power budget reporting and per-channel OSNR analysis so users can inspect signal quality and engineering margin across a designed route."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How is an optical power budget calculated?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "An optical power budget starts from transmitter output power and subtracts every loss along the path — fiber attenuation over distance, splice and connector loss, and multiplexer and demultiplexer insertion loss — then adds amplifier gain. The result is compared against receiver sensitivity, and the difference is the engineering margin. Lumina performs this as a waterfall calculation from transmitter to receiver and returns a pass or fail verdict with the remaining margin."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How many DWDM channels does Lumina support?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina supports up to 96 wavelengths per system on the ITU-T G.694.1 grid, which is 44 C-band channels at 100 GHz spacing or 88 channels at 50 GHz spacing."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Which ITU-T standards does Lumina implement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina calculates according to ITU-T G.694.1 for the DWDM frequency grid, G.652D for standard single-mode fiber parameters, G.709 for OTN framing and SAPI/DAPI trace bytes, G.841 for protection switching against the 50 ms target, and G.873.1 for optical linear protection."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can Lumina simulate fiber cuts and amplifier failures?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Lumina injects four fault types — fiber cut, amplifier failure with adjustable severity, power degradation from ageing or bending, and elevated BER. The power budget report, signal analyzer, and topology view all update immediately so the impact on the design is visible before deployment."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What protection and restoration schemes can Lumina analyze?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina evaluates six schemes: ASON in optical and electrical forms, SNCP rings with east and west direction analysis, MS-SPRING on two-fiber and four-fiber rings, 1+1 and 1:1 linear protection, and mesh restoration. Restoration timing is broken down by phase and checked against the ITU-T G.841 target of 50 ms."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What optical equipment does Lumina model?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina uses a shelf and card architecture that mirrors real DWDM hardware. It provides four shelf types — OTM terminal, OLA line amplifier, ROADM, and regenerator — populated from sixteen card types covering fiber interface units, EDFA pre-amplifiers and boosters, AWG multiplexers and demultiplexers, WSS-based ROADMs, optical switches, transceivers, dispersion compensation, attenuators, splitters, regenerators, power meters, and client-side transponder, muxponder, and cross-connect cards."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What should you look for in a DWDM simulator?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A useful DWDM simulator should model the physical layer rather than only draw diagrams. Look for cumulative OSNR tracking through every amplifier stage, power accounting that includes insertion and splice losses, chromatic dispersion with compensation, receiver sensitivity checks, standards-based channel plans, and the ability to inject faults and observe the result. Lumina provides each of these alongside a visual design canvas."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does Lumina run on Windows, macOS, and Linux?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Lumina runs on Windows 10 and 11, on macOS for both Intel and Apple Silicon, and on Linux from Ubuntu 20.04 onward. The minimum requirements are two CPU cores, 4 GB of RAM, 10 GB of storage, and a display at least 1280 pixels wide."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is Lumina free, and how is it licensed?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lumina is commercial software rather than a free tool. Licensing is flexible and tailored to the buyer, whether an individual engineer, a university department, or a telecom operator, and pricing is quoted on request by email or WhatsApp."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can Lumina be used for teaching optical networking?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 50 reference articles across components, physics and concepts, standards and protocols, protection and resilience, and product guides, so concepts can be read and then immediately tested in simulation."
-                        }
-                    }
-                ]
-            },
-            {
-                "@type": "ItemList",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#knowledge-list",
-                "name": "DWDM Engineering Knowledge Base",
-                "numberOfItems": 8,
-                "itemListOrder": "https://schema.org/ItemListOrderAscending",
-                "itemListElement": [
-                    {
-                        "@type": "ListItem",
-                        "position": 1,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#osi-switched-networks",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#osi-switched-networks",
-                            "headline": "OSI Layers and Switched Networks",
-                            "description": "An introduction to the seven OSI layers, packet switching, and circuit switching.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 2,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#light-propagation",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#light-propagation",
-                            "headline": "How Light Travels Through Fiber",
-                            "description": "A guide to total internal reflection, attenuation, dispersion, polarization, and nonlinear optical effects.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 3,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#dense-wavelength-multiplexing",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#dense-wavelength-multiplexing",
-                            "headline": "Dense Wavelength Division Multiplexing",
-                            "description": "DWDM and CWDM channel spacing, optical amplification, dispersion compensation, and supervisory channels.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 4,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#fiber-transmission-media",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#fiber-transmission-media",
-                            "headline": "Fiber, Connectors, and Transceivers",
-                            "description": "Single-mode, multimode, and non-zero dispersion-shifted fiber with optical peripherals and transceivers.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 5,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#otn-roadm-ason",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#otn-roadm-ason",
-                            "headline": "OTN, FOADM, ROADM, and ASON",
-                            "description": "Optical transport framing, wavelength add-drop systems, and automated switched optical networks.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 6,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#optical-power-calculation",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#optical-power-calculation",
-                            "headline": "Optical Power Calculation",
-                            "description": "dBm and milliwatt conversion, insertion loss, amplifier gain, and DWDM channel power balancing.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 7,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#capacity-modulation-spectrum",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#capacity-modulation-spectrum",
-                            "headline": "Capacity, Modulation, and Spectrum",
-                            "description": "QPSK and QAM modulation, coherent detection, Fixed Grid, and Flexible Grid spectrum planning.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 8,
-                        "item": {
-                            "@type": "TechArticle",
-                            "@id": "https://dainty-bunny-b626c4.netlify.app/#optical-network-operations",
-                            "url": "https://dainty-bunny-b626c4.netlify.app/#optical-network-operations",
-                            "headline": "Maintain a Healthy Optical Network",
-                            "description": "Fiber loss optimization, optical reporting, environmental controls, OTDR testing, and optical power measurement.",
-                            "publisher": {
-                                "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                            }
-                        }
-                    }
-                ]
-            },
-            {
-                "@type": "VideoObject",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video",
-                "name": "Lumina DWDM Simulator Product Tour",
-                "description": "A guided tour of the Lumina DWDM Simulator showing visual optical topology design, automated network provisioning, per-channel OSNR analysis, optical power budget reporting, and fault injection testing.",
-                "contentUrl": "https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour.webm",
-                "thumbnailUrl": [
-                    "https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg"
-                ],
-                "uploadDate": "2026-08-09T00:00:00+00:00",
-                "duration": "PT2M18S",
-                "encodingFormat": "video/webm",
-                "width": 1920,
-                "height": 800,
-                "inLanguage": "en",
-                "isFamilyFriendly": true,
-                "publisher": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
-                },
-                "about": {
-                    "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
-                }
-            },
-            {
-                "@type": "ImageObject",
-                "@id": "https://dainty-bunny-b626c4.netlify.app/#primaryimage",
-                "url": "https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg",
-                "contentUrl": "https://dainty-bunny-b626c4.netlify.app/dwdm-simulator-main-console.jpeg",
-                "width": 1920,
-                "height": 800,
-                "encodingFormat": "image/jpeg",
-                "caption": "Lumina DWDM Simulator main console with visual optical network workspace",
-                "representativeOfPage": true
+      "@type": "Organization",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#organization",
+      "name": "Lumina Systems",
+      "alternateName": "Lumina DWDM Simulator",
+      "description": "Lumina Systems develops Lumina, a DWDM simulator and optical network planning application for designing, calculating, analyzing, and testing optical transport networks.",
+      "url": "https://dainty-bunny-b626c4.netlify.app/",
+      "email": "kzobair@gmail.com",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#logo",
+        "url": "https://dainty-bunny-b626c4.netlify.app/favicon.svg",
+        "contentUrl": "https://dainty-bunny-b626c4.netlify.app/favicon.svg",
+        "caption": "Lumina Systems"
+      },
+      "image": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#logo"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "kzobair@gmail.com",
+          "telephone": "+8801717363514",
+          "availableLanguage": [
+            "en"
+          ],
+          "areaServed": "Worldwide"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#website",
+      "url": "https://dainty-bunny-b626c4.netlify.app/",
+      "name": "Lumina DWDM Simulator",
+      "publisher": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#webpage",
+      "url": "https://dainty-bunny-b626c4.netlify.app/",
+      "name": "DWDM Simulator Software for Optical Network Planning",
+      "description": "Lumina is professional DWDM simulator software for designing optical networks from real shelves and cards, simulating every wavelength, and testing faults, protection and alarms.",
+      "isPartOf": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#website"
+      },
+      "about": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
+      },
+      "mainEntity": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#primaryimage"
+      },
+      "video": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video"
+      },
+      "datePublished": "2026-08-09",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#software",
+      "name": "Lumina DWDM Simulator",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Optical Network Planning Software",
+      "description": "A vendor-neutral DWDM network simulator: Network Wizard, real shelves and cards, a per-wavelength physics engine, services with 1+1 protection and restoration, coherent pluggables, fault injection, correlated alarms, trail trace, telemetry and routers.",
+      "url": "https://dainty-bunny-b626c4.netlify.app/",
+      "image": "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg",
+      "screenshot": [
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-network-design-wizard.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-services-protection.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-optical-spectrum-analyzer.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-power-budget-report.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-fault-alarms-correlation.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/coherent-pluggable-mode-advisor.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/ipodwdm-router-ping.jpg",
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-knowledge-base.jpg"
+      ],
+      "operatingSystem": "Windows 10 22H2 and Windows 11 (WSL 2), macOS, Linux",
+      "softwareVersion": "1.1.0",
+      "inLanguage": "en",
+      "isAccessibleForFree": false,
+      "keywords": "DWDM simulator, optical network simulator, optical network planning software, power budget calculator, OSNR analyzer, wavelength planning, ROADM, EDFA, OTN, fiber optic network design",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Optical network engineers, telecom planners, network designers, technical trainers, and students"
+      },
+      "author": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+      },
+      "video": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video"
+      },
+      "featureList": [
+        "Network Wizard for linear, ring, mesh and hub-and-spoke networks",
+        "Shelves and cards including multi-degree ROADMs with CDC add/drop",
+        "Transponders, muxponders and pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+",
+        "Per-wavelength engine with ASE, GN-model nonlinear noise, stimulated Raman scattering, dispersion and PMD",
+        "Receiver checks for OSNR, ESNR, pre-FEC and post-FEC BER and Q-margin",
+        "End-to-end services with 1+1 protection switching and restoration",
+        "Coherent pluggable mode advisor",
+        "Open line systems and alien wavelengths",
+        "Coherent point-to-multipoint",
+        "Router nodes with OSPF, ping and traceroute; optional real FRRouting in Docker",
+        "Twelve fault types",
+        "Correlated alarms and event log",
+        "G.709 trail trace with TIM detection",
+        "Coherent telemetry",
+        "Power budget report, optical spectrum analyser and channel loading sweep",
+        "Built-in knowledge base"
+      ],
+      "memoryRequirements": "4 GB",
+      "storageRequirements": "5 GB",
+      "processorRequirements": "2 CPU cores",
+      "softwareHelp": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#faq"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a DWDM simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A DWDM simulator models a dense wavelength division multiplexing network before deployment. It helps engineers evaluate optical paths, channel power, span loss, amplifier gain, OSNR, receiver margin, and fault behavior."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Lumina analyze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina analyzes every wavelength on its own route: power, OSNR, nonlinear noise, dispersion, PMD, pre-FEC and post-FEC BER and margin at each receiver. On top of that it shows power budgets per service, an optical spectrum analyser at every port, protection switching, correlated alarms, trail traces, coherent telemetry and IP reachability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Lumina designed for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina is designed for transmission engineers, optical network planners, IP and IPoDWDM engineers, trainers, and students who need a visual environment for learning, planning, and validating DWDM networks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lumina calculate power budgets and OSNR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The power budget report follows any service element by element from transmitter to receiver, and every receiver is judged on power, OSNR, ESNR and BER for its operational mode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is an optical power budget calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An optical power budget starts from transmitter launch power and subtracts every loss along the path (fiber attenuation over distance, splice and connector loss, multiplexer, demultiplexer and ROADM insertion loss) and adds amplifier gain. The result is compared against receiver sensitivity, and the difference is the engineering margin. Lumina does this per wavelength and also tracks the noise added by each amplifier, so OSNR margin is reported alongside power margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many DWDM channels does Lumina support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina uses the ITU-T G.694.1 C-band grid: 44 channels at 100 GHz spacing (C1 at 191.7 THz to C44 at 196.0 THz). 50 GHz spacing doubles the channel count, and flex grid uses 12.5 GHz slots."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ITU-T standards does Lumina implement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina references ITU-T G.694.1 for the DWDM grid, G.652 for single-mode fiber, G.709 for OTN and trail trace, G.873.1 and G.841 for protection, G.959.1 and G.957 for optical interfaces, OIF 400ZR and OpenZR+ for coherent pluggables, and IEEE 802.3 for Ethernet optics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Lumina simulate fiber cuts and amplifier failures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lumina injects twelve fault types: fiber cut, span loss increase, bad splice, excess noise, amplifier failure, amplifier noise figure increase, dirty connector, laser ageing, frequency drift, card failure, optic failure and client fiber cut. Faults stay active for every later simulation, ping and panel until you repair them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What protection and restoration schemes can Lumina analyze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Services can carry working and protect routes with automatic 1+1 protection switching and reversion, and optional restoration over a new route for failures that protection cannot cover. A restoration timing tool breaks the switching time down by phase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What optical equipment does Lumina model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina uses a shelf and card architecture that mirrors real DWDM hardware: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees with colorless, directionless and contentionless add/drop), passive splitter and regenerator shelves, populated with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA and lambda cards, plus transponders and muxponders with pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should you look for in a DWDM simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A useful DWDM simulator should model the physical layer rather than only draw diagrams. Look for per-wavelength propagation, cumulative ASE through every amplifier, nonlinear noise, dispersion and PMD, receiver checks per operational mode, standards-based channel plans, and the ability to inject faults and watch protection and alarms respond. Lumina provides each of these alongside a visual design canvas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lumina run on Windows, macOS, and Linux?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lumina runs locally and you use it in your browser. On Windows it runs in WSL 2 with Docker Desktop (Windows 10 22H2 or Windows 11); it also runs on macOS and Linux, or with Docker Compose. Two CPU cores, 4 GB of RAM and 5 GB of free disk are enough."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Lumina free, and how is it licensed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lumina is commercial software rather than a free tool. Licensing is flexible and tailored to the buyer, whether an individual engineer, a university department, or a telecom operator, and pricing is quoted on request by email or WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Lumina be used for teaching optical networking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 58 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, so concepts can be read and then immediately tested in simulation."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#knowledge-list",
+      "name": "DWDM Engineering Knowledge Base",
+      "numberOfItems": 8,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#osi-switched-networks",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#osi-switched-networks",
+            "headline": "OSI Layers and Switched Networks",
+            "description": "An introduction to the seven OSI layers, packet switching, and circuit switching.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
             }
-        ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#light-propagation",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#light-propagation",
+            "headline": "How Light Travels Through Fiber",
+            "description": "A guide to total internal reflection, attenuation, dispersion, polarization, and nonlinear optical effects.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#dense-wavelength-multiplexing",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#dense-wavelength-multiplexing",
+            "headline": "Dense Wavelength Division Multiplexing",
+            "description": "DWDM and CWDM channel spacing, optical amplification, dispersion compensation, and supervisory channels.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#fiber-transmission-media",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#fiber-transmission-media",
+            "headline": "Fiber, Connectors, and Transceivers",
+            "description": "Single-mode, multimode, and non-zero dispersion-shifted fiber with optical peripherals and transceivers.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#otn-roadm-ason",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#otn-roadm-ason",
+            "headline": "OTN, FOADM, ROADM, and ASON",
+            "description": "Optical transport framing, wavelength add-drop systems, and automated switched optical networks.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#optical-power-calculation",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#optical-power-calculation",
+            "headline": "Optical Power Calculation",
+            "description": "dBm and milliwatt conversion, insertion loss, amplifier gain, and DWDM channel power balancing.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#capacity-modulation-spectrum",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#capacity-modulation-spectrum",
+            "headline": "Capacity, Modulation, and Spectrum",
+            "description": "QPSK and QAM modulation, coherent detection, Fixed Grid, and Flexible Grid spectrum planning.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "TechArticle",
+            "@id": "https://dainty-bunny-b626c4.netlify.app/#optical-network-operations",
+            "url": "https://dainty-bunny-b626c4.netlify.app/#optical-network-operations",
+            "headline": "Maintain a Healthy Optical Network",
+            "description": "Fiber loss optimization, optical reporting, environmental controls, OTDR testing, and optical power measurement.",
+            "publisher": {
+              "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video",
+      "name": "Lumina DWDM Simulator Product Tour",
+      "description": "A one-minute tour of Lumina 1.1.0: designing a ROADM ring with the Network Wizard, simulating it, services, the optical spectrum analyser, the power budget report, a fibre cut with 1+1 protection, correlated alarms and the knowledge base.",
+      "contentUrl": "https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm",
+      "thumbnailUrl": [
+        "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg"
+      ],
+      "uploadDate": "2026-12-07T00:00:00+00:00",
+      "duration": "PT1M9S",
+      "encodingFormat": "video/webm",
+      "width": 1440,
+      "height": 900,
+      "inLanguage": "en",
+      "isFamilyFriendly": true,
+      "publisher": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#organization"
+      },
+      "about": {
+        "@id": "https://dainty-bunny-b626c4.netlify.app/#software"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://dainty-bunny-b626c4.netlify.app/#primaryimage",
+      "url": "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg",
+      "contentUrl": "https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg",
+      "width": 1440,
+      "height": 900,
+      "encodingFormat": "image/jpeg",
+      "caption": "Lumina DWDM Simulator canvas with a simulated five-site ROADM ring",
+      "representativeOfPage": true
     }
+  ]
+}
     </script>
-    
+
     <style>
-        /* Base Styles & Light Theme Typography */
         :root {
-            --primary-bg: #fbfcfa;
-            --secondary-bg: #f0f5f3;
-            --accent-color: #075f68;
-            --accent-hover: #03464d;
-            --signal-color: #d56f42;
-            --text-main: #172526;
-            --text-muted: #5b6a69;
-            --border-color: #d9e3df;
-            --shadow: 0 22px 60px rgba(23, 49, 48, 0.12);
+            --bg: #fbfcfe;
+            --bg-2: #f3f6fb;
+            --card: #ffffff;
+            --ink: #0b1b2e;
+            --ink-2: #33445c;
+            --muted: #5d6b82;
+            --line: #e3e9f2;
+            --primary: #0369a1;
+            --primary-2: #0284c7;
+            --ok: #059669;
+            --c1: #06b6d4; --c2: #3b82f6; --c3: #6366f1; --c4: #8b5cf6; --c5: #d946ef; --c6: #f59e0b;
+            --spectrum: linear-gradient(90deg, var(--c1), var(--c2) 25%, var(--c4) 55%, var(--c5) 78%, var(--c6));
+            --radius: 18px;
+            --shadow-sm: 0 1px 2px rgba(15, 35, 70, .06), 0 2px 8px rgba(15, 35, 70, .04);
+            --shadow: 0 2px 6px rgba(15, 35, 70, .05), 0 18px 48px -12px rgba(15, 35, 70, .16);
+            --shadow-lg: 0 30px 80px -20px rgba(30, 60, 120, .28);
+            --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            --display: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif;
+            --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
         }
-        
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 84px; }
         body {
-            font-family: "Trebuchet MS", "Avenir Next", sans-serif;
-            background-color: var(--primary-bg);
-            background-image: radial-gradient(circle at 12% 8%, rgba(7, 95, 104, 0.06), transparent 24rem);
-            color: var(--text-main);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-
-        .skip-link {
-            position: fixed;
-            z-index: 10000;
-            top: 12px;
-            left: 12px;
-            padding: 10px 14px;
-            border-radius: 10px;
-            background: var(--accent-color);
-            color: #ffffff;
-            font-weight: 800;
-            text-decoration: none;
-            transform: translateY(-160%);
-            transition: transform 0.2s ease;
-        }
-
-        .skip-link:focus { transform: translateY(0); }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Hero Section */
-        header {
-            position: relative;
-            overflow: hidden;
-            padding: 110px 20px 100px;
-            background: linear-gradient(135deg, #edf5f2 0%, #fbfcfa 62%);
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        header::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            background: repeating-linear-gradient(115deg, transparent 0 48px, rgba(7, 95, 104, 0.045) 49px 50px);
-            mask-image: linear-gradient(to right, transparent, #000 55%);
-        }
-
-        .hero-grid {
-            position: relative;
-            display: grid;
-            grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
-            align-items: center;
-            gap: 80px;
-        }
-
-        .hero-copy {
-            max-width: 760px;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            margin: 0 0 20px;
-            color: var(--accent-color);
-            font-size: 0.78rem;
-            font-weight: 800;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-        }
-
-        .eyebrow::before {
-            content: "";
-            width: 34px;
-            height: 2px;
-            background: var(--signal-color);
-        }
-
-        header h1 {
-            margin: 0 0 4px;
-            color: var(--text-main);
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(4rem, 8vw, 7.4rem);
-            line-height: 0.9;
-            letter-spacing: -0.07em;
-        }
-
-        .hero-brand,
-        .hero-product {
-            display: block;
-        }
-
-        .hero-product {
-            max-width: 700px;
-            margin-top: 18px;
-            color: var(--accent-color);
-            font-family: "Trebuchet MS", "Avenir Next", sans-serif;
-            font-size: clamp(1.25rem, 2.6vw, 2rem);
-            line-height: 1.15;
-            letter-spacing: -0.025em;
-        }
-
-        header h2 {
-            font-size: clamp(1.2rem, 2.5vw, 1.8rem);
-            color: var(--accent-color);
-            margin: 18px 0 22px;
-            font-weight: 600;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            color: var(--text-muted);
-            max-width: 680px;
-            margin: 0 0 22px;
-        }
-
-        .hero-note {
-            padding-left: 16px;
-            border-left: 2px solid var(--signal-color);
-            font-size: 1rem;
-        }
-
-        .optical-route {
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(7, 95, 104, 0.16);
-            border-radius: 28px;
-            background: rgba(255, 255, 255, 0.78);
-            box-shadow: var(--shadow);
-        }
-
-        .route-toolbar,
-        .route-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 14px 18px;
-            color: var(--text-muted);
-            font-size: 0.72rem;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .route-toolbar {
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .route-dots {
-            display: flex;
-            gap: 5px;
-        }
-
-        .route-dots i {
-            display: block;
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--border-color);
-        }
-
-        .route-dots i:first-child { background: var(--signal-color); }
-
-        .route-canvas {
-            position: relative;
-            min-height: 315px;
-            background-image:
-                linear-gradient(rgba(7, 95, 104, 0.045) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(7, 95, 104, 0.045) 1px, transparent 1px);
-            background-size: 32px 32px;
-        }
-
-        .route-canvas svg {
-            position: absolute;
-            inset: 12px 12px 0;
-            width: calc(100% - 24px);
-            height: calc(100% - 12px);
-        }
-
-        .route-base {
-            fill: none;
-            stroke: #b9cfcc;
-            stroke-width: 4;
-            stroke-linecap: round;
-        }
-
-        .route-flow {
-            fill: none;
-            stroke: var(--signal-color);
-            stroke-width: 8;
-            stroke-linecap: round;
-            stroke-dasharray: 2 610;
-            animation: route-flow 5.5s linear infinite;
-        }
-
-        .route-node-ring {
-            fill: rgba(7, 95, 104, 0.08);
-            stroke: rgba(7, 95, 104, 0.2);
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: node-pulse 5.5s ease-out infinite;
-        }
-
-        .route-node:nth-of-type(2) .route-node-ring { animation-delay: 1.5s; }
-        .route-node:nth-of-type(3) .route-node-ring { animation-delay: 2.8s; }
-        .route-node:nth-of-type(4) .route-node-ring { animation-delay: 4.1s; }
-
-        .route-node-core {
-            fill: #ffffff;
-            stroke: var(--accent-color);
-            stroke-width: 4;
-        }
-
-        .route-node text {
-            fill: var(--accent-color);
-            font-family: "Trebuchet MS", sans-serif;
-            font-size: 13px;
-            font-weight: 800;
-            letter-spacing: 1px;
-            text-anchor: middle;
-        }
-
-        .route-metric {
-            position: absolute;
-            padding: 8px 11px;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            background: rgba(251, 252, 250, 0.94);
-            box-shadow: 0 10px 24px rgba(23, 49, 48, 0.08);
-            animation: metric-reveal 5.5s ease-in-out infinite;
-        }
-
-        .route-metric span,
-        .route-metric strong {
-            display: block;
-        }
-
-        .route-metric span {
-            color: var(--text-muted);
-            font-size: 0.62rem;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .route-metric strong {
-            color: var(--accent-color);
-            font-size: 0.92rem;
-        }
-
-        .metric-power { top: 20%; left: 5%; }
-        .metric-osnr { top: 8%; left: 43%; animation-delay: 1.8s; }
-        .metric-margin { right: 4%; bottom: 10%; animation-delay: 3.7s; }
-
-        .route-footer {
-            border-top: 1px solid var(--border-color);
-            background: rgba(240, 245, 243, 0.68);
-        }
-
-        .route-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            color: var(--accent-color);
-        }
-
-        .route-status::before {
-            content: "";
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: #4d9874;
-            box-shadow: 0 0 0 4px rgba(77, 152, 116, 0.12);
-        }
-
-        @keyframes route-flow {
-            from { stroke-dashoffset: 0; }
-            to { stroke-dashoffset: -612; }
-        }
-
-        @keyframes node-pulse {
-            0%, 12%, 100% { transform: scale(1); opacity: 0.5; }
-            5% { transform: scale(1.45); opacity: 1; }
-        }
-
-        @keyframes metric-reveal {
-            0%, 12%, 100% { transform: translateY(5px); opacity: 0.35; }
-            5%, 9% { transform: translateY(0); opacity: 1; }
-        }
-
-        .cta-button {
-            display: inline-block;
-            background-color: var(--accent-color);
-            color: #ffffff;
-            padding: 14px 28px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 999px;
-            margin: 8px 10px 8px 0;
-            transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 8px 22px rgba(7, 95, 104, 0.18);
-        }
-
-        .cta-button:hover {
-            background-color: var(--accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(7, 95, 104, 0.24);
-        }
-
-        .cta-button.secondary {
-            background: transparent;
-            color: var(--accent-color);
-            border: 1px solid var(--accent-color);
-            box-shadow: none;
-        }
-
-        .cta-button.secondary:hover {
-            color: #ffffff;
-            background: var(--accent-hover);
-        }
-
-        .video-showcase {
-            width: min(1120px, calc(100% - 40px));
-            margin: 0 auto;
-            padding: 76px 0 32px;
-        }
-
-        .video-intro {
-            max-width: 920px;
-            margin: 0 auto 32px;
-            text-align: center;
-        }
-
-        .video-intro span {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 14px;
-            color: var(--signal-color);
-            font-weight: 800;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-        }
-
-        .video-intro span::before,
-        .video-intro span::after {
-            content: "";
-            width: 34px;
-            height: 1px;
-            background: currentColor;
-            opacity: 0.55;
-        }
-
-        .video-intro h2 {
-            margin: 0;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(2rem, 5vw, 4.2rem);
-            line-height: 1.05;
-            letter-spacing: -0.04em;
-            text-wrap: balance;
-        }
-
-        .video-frame {
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(7, 95, 104, 0.2);
-            border-radius: 24px;
-            background: #102b2d;
-            box-shadow: var(--shadow);
-        }
-
-        .video-frame::before {
-            content: "Product tour · Plays on scroll";
-            position: absolute;
-            z-index: 1;
-            top: 16px;
-            left: 16px;
-            padding: 8px 12px;
-            border-radius: 999px;
-            background: rgba(13, 34, 36, 0.78);
-            color: #ffffff;
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            pointer-events: none;
-        }
-
-        .video-frame video {
-            display: block;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            object-fit: cover;
-        }
-
-        /* Knowledge Base */
-        .knowledge-base {
-            position: relative;
-            overflow: hidden;
-            margin-top: 72px;
-            padding: 96px 20px 104px;
-            background: #102c2e;
-            color: #eef5f1;
-        }
-
-        .knowledge-base::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            background:
-                radial-gradient(circle at 92% 8%, rgba(213, 111, 66, 0.2), transparent 26rem),
-                linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-            background-size: auto, 52px 52px, 52px 52px;
-        }
-
-        .knowledge-shell {
-            position: relative;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .knowledge-intro {
-            display: grid;
-            grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
-            gap: 64px;
-            align-items: end;
-            margin-bottom: 42px;
-        }
-
-        .knowledge-kicker {
-            margin: 0 0 16px;
-            color: #e99a75;
-            font-size: 0.76rem;
-            font-weight: 800;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-        }
-
-        .knowledge-intro h2 {
-            max-width: 760px;
-            margin: 0;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(2.7rem, 6vw, 5.8rem);
-            line-height: 0.96;
-            letter-spacing: -0.055em;
-            text-wrap: balance;
-        }
-
-        .knowledge-intro-copy {
-            color: #b9cdca;
-            font-size: 1.02rem;
-        }
-
-        .knowledge-intro-copy strong {
-            color: #ffffff;
-        }
-
-        .knowledge-tools {
-            position: sticky;
-            top: 0;
-            z-index: 4;
-            display: grid;
-            grid-template-columns: minmax(260px, 0.7fr) minmax(0, 1.3fr);
-            gap: 16px;
-            padding: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 20px;
-            background: rgba(16, 44, 46, 0.94);
-            box-shadow: 0 18px 50px rgba(2, 15, 16, 0.25);
-            backdrop-filter: blur(14px);
-        }
-
-        .knowledge-search {
-            width: 100%;
-            box-sizing: border-box;
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            border-radius: 14px;
-            padding: 13px 16px;
-            background: rgba(255, 255, 255, 0.07);
-            color: #ffffff;
-            font: inherit;
-        }
-
-        .knowledge-search::placeholder { color: #9eb5b2; }
-
-        .knowledge-search:focus {
-            outline: 2px solid #e99a75;
-            outline-offset: 2px;
-        }
-
-        .knowledge-filters {
-            display: flex;
-            gap: 8px;
-            overflow-x: auto;
-            scrollbar-width: thin;
-            padding-bottom: 2px;
-        }
-
-        .knowledge-filter {
-            flex: 0 0 auto;
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            border-radius: 999px;
-            padding: 10px 14px;
-            background: transparent;
-            color: #c8d8d5;
-            font: inherit;
-            font-size: 0.78rem;
-            font-weight: 800;
-            cursor: pointer;
-            transition: background 0.2s, color 0.2s, border-color 0.2s;
-        }
-
-        .knowledge-filter:hover,
-        .knowledge-filter.is-active {
-            border-color: #e99a75;
-            background: #e99a75;
-            color: #172526;
-        }
-
-        .chapter-index {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 10px;
-            margin: 20px 0 0;
-        }
-
-        .chapter-index a {
-            display: flex;
-            align-items: center;
-            min-height: 44px;
-            padding: 9px 12px;
-            border-left: 2px solid rgba(233, 154, 117, 0.55);
-            color: #c8d8d5;
-            font-size: 0.76rem;
-            font-weight: 700;
-            line-height: 1.3;
-            text-decoration: none;
-            transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-        }
-
-        .chapter-index a:hover,
-        .chapter-index a:focus-visible {
-            border-color: #e99a75;
-            background: rgba(255, 255, 255, 0.06);
-            color: #ffffff;
-        }
-
-        .knowledge-grid {
-            display: grid;
-            grid-template-columns: repeat(12, minmax(0, 1fr));
-            gap: 22px;
-            margin-top: 28px;
-        }
-
-        .concept-card {
-            grid-column: 1 / -1;
-            display: flex;
-            flex-direction: column;
-            min-height: 100%;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.13);
-            border-radius: 26px;
-            background: #f5f4ed;
-            color: var(--text-main);
-            box-shadow: 0 22px 50px rgba(1, 16, 17, 0.2);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            scroll-margin-top: 24px;
-        }
-
-        .concept-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 28px 64px rgba(1, 16, 17, 0.3);
-        }
-
+            margin: 0; font-family: var(--font); color: var(--ink-2); background: var(--bg);
+            line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+        }
+        img { max-width: 100%; height: auto; display: block; }
+        a { color: var(--primary); }
+        h1, h2, h3 { color: var(--ink); font-family: var(--display); letter-spacing: -.02em; line-height: 1.15; margin: 0; }
+        code { font-family: var(--mono); font-size: .9em; background: var(--bg-2); padding: 1px 6px; border-radius: 6px; }
+        .container { width: min(1200px, 100% - 48px); margin-inline: auto; }
+        .skip-link { position: absolute; left: 16px; top: -60px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 1000; transition: top .2s; }
+        .skip-link:focus { top: 12px; }
+        :focus-visible { outline: 3px solid rgba(3, 105, 161, .45); outline-offset: 3px; border-radius: 8px; }
+
+        /* soft drifting light in the background */
+        .page-glow { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+            background: radial-gradient(circle at 1px 1px, rgba(51, 68, 92, .07) 1px, transparent 0) 0 0 / 28px 28px; }
+        .glow { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .5; animation: drift 26s ease-in-out infinite alternate; }
+        .glow-1 { width: 520px; height: 520px; background: #bae6fd; top: -140px; left: -120px; }
+        .glow-2 { width: 460px; height: 460px; background: #ddd6fe; top: 120px; right: -140px; animation-delay: -8s; }
+        .glow-3 { width: 380px; height: 380px; background: #fbcfe8; top: 680px; left: 30%; opacity: .32; animation-delay: -16s; }
+        @keyframes drift { to { transform: translate(60px, 40px) scale(1.12); } }
+
+        /* nav */
+        .site-nav { position: sticky; top: 0; z-index: 50; transition: background .3s, box-shadow .3s, border-color .3s; border-bottom: 1px solid transparent; }
+        .site-nav.is-scrolled { background: rgba(251, 252, 254, .82); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); border-color: var(--line); box-shadow: 0 6px 24px -18px rgba(15, 35, 70, .4); }
+        .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+        .brand-mark svg { width: 34px; height: 34px; display: block; }
+        .brand-name { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -.02em; }
+        .nav-links { display: flex; align-items: center; gap: 4px; }
+        .nav-links a { text-decoration: none; color: var(--ink-2); font-size: .95rem; font-weight: 500; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: var(--bg-2); color: var(--ink); }
+        .nav-links .nav-cta { background: var(--ink); color: #fff; margin-left: 8px; padding: 9px 16px; }
+        .nav-links .nav-cta:hover { background: var(--primary); color: #fff; }
+        .nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; position: relative; }
+        .nav-toggle span { position: absolute; left: 12px; right: 12px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .25s, top .25s; }
+        .nav-toggle span:first-child { top: 17px; } .nav-toggle span:last-child { top: 25px; }
+        .nav-toggle[aria-expanded="true"] span:first-child { top: 21px; transform: rotate(45deg); }
+        .nav-toggle[aria-expanded="true"] span:last-child { top: 21px; transform: rotate(-45deg); }
+
+        /* buttons */
+        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 14px; font-weight: 600; font-size: 1rem; text-decoration: none; transition: transform .2s, box-shadow .2s, background .2s, color .2s, border-color .2s; }
+        .btn svg { width: 18px; height: 18px; fill: currentColor; }
+        .btn-primary { color: #fff; background: linear-gradient(135deg, var(--primary-2), var(--primary) 60%, #4338ca); box-shadow: 0 10px 24px -10px rgba(3, 105, 161, .7); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 30px -12px rgba(3, 105, 161, .8); }
+        .btn-ghost { color: var(--ink); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+        .btn-ghost:hover { transform: translateY(-2px); border-color: #c9d6e6; }
+
+        /* hero */
+        header#hero { padding: 56px 0 40px; position: relative; }
+        .hero-grid { display: grid; grid-template-columns: 1.02fr 1fr; gap: 56px; align-items: center; }
+        .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: .82rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--primary); background: #fff; border: 1px solid var(--line); padding: 7px 14px 7px 10px; border-radius: 999px; box-shadow: var(--shadow-sm); margin: 0 0 22px; }
+        .eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--spectrum); box-shadow: 0 0 0 4px rgba(6, 182, 212, .15); }
+        h1 { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+        .hero-brand { font-size: clamp(3.4rem, 7vw, 5.6rem); font-weight: 800; letter-spacing: -.045em; line-height: .95;
+            background: linear-gradient(100deg, var(--ink) 0 38%, var(--c2) 52%, var(--c4) 62%, var(--ink) 76%) 0 0 / 260% 100%;
+            -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 7s ease-in-out infinite; }
+        @keyframes sheen { 0%, 25% { background-position: 100% 0; } 75%, 100% { background-position: 0 0; } }
+        .hero-product { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; color: var(--ink-2); letter-spacing: -.01em; }
+        .hero-sub { font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 700; margin-bottom: 18px; }
+        .spectrum-text { background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .hero-lede { font-size: 1.1rem; color: var(--muted); max-width: 580px; margin: 0 0 28px; }
+        .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+        .hero-note { margin: 22px 0 0; font-size: .95rem; color: var(--muted); font-style: italic; padding-left: 14px; border-left: 3px solid; border-image: var(--spectrum) 1; }
+
+        .hero-visual { position: relative; }
+        .viz-card { background: rgba(255, 255, 255, .9); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow-lg); overflow: hidden; backdrop-filter: blur(8px); }
+        .viz-toolbar { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); font-size: .8rem; }
+        .viz-dots { display: flex; gap: 6px; } .viz-dots i { width: 10px; height: 10px; border-radius: 50%; background: #e2e8f0; } .viz-dots i:first-child { background: #fda4af; } .viz-dots i:nth-child(2) { background: #fde68a; } .viz-dots i:nth-child(3) { background: #86efac; }
+        .viz-title { font-weight: 600; color: var(--ink); letter-spacing: .02em; }
+        .viz-status { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; color: var(--ok); font-weight: 600; }
+        .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 rgba(5, 150, 105, .5); animation: ping 2s infinite; }
+        @keyframes ping { 70% { box-shadow: 0 0 0 8px rgba(5, 150, 105, 0); } 100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); } }
+        .link-svg { width: 100%; height: auto; display: block; padding: 4px 6px 0; }
+        .link-svg .dev { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; }
+        .link-svg .amp path { fill: #fff; stroke: var(--primary); stroke-width: 2; stroke-linejoin: round; }
+        .link-svg .dev-label { font: 600 10px var(--font); fill: var(--muted); text-anchor: middle; letter-spacing: .06em; }
+        .link-svg .span-label { font: 500 9.5px var(--mono); fill: #94a3b8; text-anchor: middle; }
+        .link-svg .lane { fill: none; stroke-width: 2.2; stroke-linecap: round; opacity: .55; }
+        .link-svg .end { stroke-width: 2; fill: #fff; }
+        .link-svg .end-label { font: 600 9px var(--mono); fill: var(--muted); }
+        .link-svg .rx-glow { opacity: 0; }
+        .link-svg .rx-glow.on { animation: rxflash .7s ease-out; }
+        @keyframes rxflash { 0% { opacity: .9; } 100% { opacity: 0; } }
+        .viz-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+        .metric { background: #fff; padding: 10px 14px; }
+        .metric span { display: block; font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+        .metric strong { font: 600 .9rem var(--mono); color: var(--ink); white-space: nowrap; }
+        .metric strong.ok { color: var(--ok); }
+        .spectrum-wrap { padding: 12px 18px 30px; }
+        .spectrum-head, .spectrum-axis { display: flex; justify-content: space-between; font-size: .72rem; color: var(--muted); }
+        .spectrum-head { font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
+        .spectrum-head .muted { font-weight: 400; color: #94a3b8; }
+        .spectrum-axis { font-family: var(--mono); margin-top: 4px; font-size: .66rem; }
+        #spectrumCanvas { width: 100%; height: 110px; display: block; }
+        .float-chip { position: absolute; display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: .8rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow); animation: bob 6s ease-in-out infinite; }
+        .chip-a { left: 36px; top: -18px; } .chip-b { right: 36px; bottom: -18px; animation-delay: -3s; }
+        .chip-dot { width: 8px; height: 8px; border-radius: 50%; } .chip-dot.ok { background: var(--ok); } .chip-dot.info { background: var(--c4); }
+        @keyframes bob { 50% { transform: translateY(-8px); } }
+
+        .stats { list-style: none; padding: 0; margin: 64px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+        .stats li { background: rgba(255, 255, 255, .85); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 20px; box-shadow: var(--shadow-sm); position: relative; overflow: hidden; }
+        .stats li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--spectrum); opacity: .8; }
+        .stats strong { display: block; font-family: var(--display); font-size: 2.4rem; font-weight: 700; color: var(--ink); letter-spacing: -.03em; line-height: 1.1; }
+        .stats span { font-size: .92rem; color: var(--muted); }
+
+        /* sections */
+        section { position: relative; }
+        .section-head { text-align: center; max-width: 760px; margin: 0 auto 48px; }
+        .kicker { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 12px; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .section-title { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 700; margin-bottom: 14px; }
+        .section-title.left { text-align: left; font-size: clamp(1.7rem, 2.6vw, 2.2rem); }
+        .section-lede { color: var(--muted); font-size: 1.1rem; margin: 0; }
+
+        .seo-intro { padding: 72px 0 40px; }
+        .intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: start; }
+        .intro-grid h2 { font-size: clamp(1.7rem, 2.8vw, 2.3rem); }
+        .seo-intro-copy p { margin: 0 0 16px; color: var(--muted); }
+        .capability-list { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+        .capability-list li { padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: .9rem; font-weight: 600; color: var(--ink-2); box-shadow: var(--shadow-sm); transition: transform .2s, border-color .2s; }
+        .capability-list li:hover { transform: translateY(-2px); border-color: #bcd3ea; }
+
+        /* tabbed showcase */
+        .showcase { padding: 88px 0; }
+        .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+        .tab { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); font: 600 .95rem var(--font); padding: 12px 18px; border-radius: 14px; cursor: pointer; transition: background .2s, color .2s, border-color .2s, box-shadow .2s; }
+        .tab:hover { border-color: #c5d4e6; }
+        .tab .tab-num { font: 600 .72rem var(--mono); color: #94a3b8; }
+        .tab.is-active { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: var(--shadow); }
+        .tab.is-active .tab-num { color: #7dd3fc; }
+        .tab-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--spectrum); }
+        .tab.is-active.is-timing .tab-bar { animation: tabprogress var(--tab-ms, 7000ms) linear forwards; }
+        @keyframes tabprogress { to { width: 100%; } }
+        .tab-panel { display: grid; grid-template-columns: .82fr 1.18fr; gap: 48px; align-items: center; }
+        .tab-panel[hidden] { display: none; }
+        .tab-panel.is-active .panel-text > * { animation: rise .6s cubic-bezier(.2, .7, .2, 1) both; }
+        .tab-panel.is-active .panel-text > *:nth-child(2) { animation-delay: .06s; } .tab-panel.is-active .panel-text > *:nth-child(3) { animation-delay: .12s; }
+        .tab-panel.is-active .browser { animation: pop .7s cubic-bezier(.2, .7, .2, 1) both; }
+        @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+        @keyframes pop { from { opacity: 0; transform: translateY(18px) scale(.98); } }
+        .panel-text h3 { font-size: 1.6rem; margin-bottom: 14px; }
+        .panel-text p { color: var(--muted); margin: 0 0 18px; }
+        .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+        .ticks li { position: relative; padding-left: 30px; color: var(--ink-2); font-size: .98rem; }
+        .ticks li::before { content: ""; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 6px; background: #e0f2fe url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.2 4L19 7' fill='none' stroke='%230369a1' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 13px no-repeat; }
+        .browser { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-lg); transform: perspective(1600px) rotateY(-3deg) rotateX(1deg); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+        .browser:hover { transform: perspective(1600px) rotateY(0) rotateX(0) translateY(-4px); }
+        .browser img { cursor: zoom-in; }
+        .browser-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: var(--bg-2); border-bottom: 1px solid var(--line); }
+        .browser-bar i { width: 9px; height: 9px; border-radius: 50%; background: #cbd5e1; }
+        .browser-bar span { margin-left: 10px; font: 500 .74rem var(--mono); color: var(--muted); }
+
+        /* wavelength journey */
+        .wavelength { padding: 88px 0; background: linear-gradient(180deg, rgba(243, 246, 251, 0), var(--bg-2) 20%, var(--bg-2) 80%, rgba(243, 246, 251, 0)); }
+        .journey { position: relative; padding-top: 34px; }
+        .journey-track { position: absolute; left: 6%; right: 6%; top: 61px; height: 4px; border-radius: 4px; background: #e2e8f0; overflow: hidden; }
+        .journey-beam { position: absolute; inset: 0; transform: scaleX(0); transform-origin: left; background: var(--spectrum); transition: transform 3.2s cubic-bezier(.4, 0, .2, 1); }
+        .journey.is-on .journey-beam { transform: scaleX(1); }
+        .journey-track::after { content: ""; position: absolute; top: -6px; width: 60px; height: 16px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, .95), transparent); left: -60px; }
+        .journey.is-on .journey-track::after { animation: sweep 2.8s 3.2s ease-in-out infinite; }
+        @keyframes sweep { to { left: 100%; } }
+        .journey-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; position: relative; }
+        .step { text-align: center; padding: 0 6px; opacity: .35; transform: translateY(10px); transition: opacity .6s, transform .6s; }
+        .journey.is-on .step { opacity: 1; transform: none; }
+        .journey.is-on .step:nth-child(2) { transition-delay: .7s; } .journey.is-on .step:nth-child(3) { transition-delay: 1.4s; }
+        .journey.is-on .step:nth-child(4) { transition-delay: 2.1s; } .journey.is-on .step:nth-child(5) { transition-delay: 2.8s; }
+        .step-icon { display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto 16px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); font: 700 1rem var(--mono); color: var(--primary); position: relative; }
+        .step-icon::after { content: ""; position: absolute; inset: -5px; border-radius: 22px; border: 2px solid transparent; background: var(--spectrum) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; transition: opacity .6s; }
+        .journey.is-on .step-icon::after { opacity: .9; }
+        .step h3 { font-size: 1.08rem; margin-bottom: 8px; }
+        .step p { margin: 0; font-size: .92rem; color: var(--muted); }
+
+        /* bento */
+        .bento-section { padding: 88px 0; }
+        .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .bento-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 26px 26px 0; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s, border-color .35s; position: relative; }
+        .bento-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: var(--spectrum); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; transition: opacity .35s; pointer-events: none; }
+        .bento-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+        .bento-card:hover::before { opacity: 1; }
+        .bento-card.wide { grid-column: span 2; display: grid; grid-template-columns: .8fr 1.2fr; gap: 24px; align-items: end; padding-bottom: 0; }
+        .bento-card h3 { font-size: 1.18rem; margin-bottom: 10px; }
+        .bento-card p { margin: 0 0 20px; font-size: .95rem; color: var(--muted); }
+        .bento-card.wide:last-child { grid-column: span 3; grid-template-columns: .6fr 1.4fr; }
+        .bento-card.wide .bento-text { align-self: center; padding-bottom: 24px; }
+        .bento-card img { margin-top: auto; border-radius: 12px 12px 0 0; border: 1px solid var(--line); border-bottom: 0; box-shadow: 0 -6px 30px -12px rgba(15, 35, 70, .2); transition: transform .5s cubic-bezier(.2, .7, .2, 1); cursor: zoom-in; }
+        .bento-card:hover img { transform: translateY(-6px) scale(1.015); }
+
+        /* video */
+        .video-showcase { padding: 88px 0 56px; }
+        .video-frame { max-width: 1080px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); position: relative; }
+        .video-frame::before { content: ""; position: absolute; inset: -2px; z-index: -1; border-radius: 22px; background: var(--spectrum); filter: blur(28px); opacity: .35; }
+        .video-frame video { width: 100%; height: auto; display: block; background: #f1f5f9; aspect-ratio: 16 / 10; }
+
+        /* marquee */
+        .marquee-section { padding: 24px 0 72px; }
+        .marquee { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+        .marquee-track { display: flex; gap: 20px; width: max-content; animation: marquee 60s linear infinite; }
+        .marquee:hover .marquee-track { animation-play-state: paused; }
+        .marquee-track img { width: 360px; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); cursor: zoom-in; transition: transform .3s; }
+        .marquee-track img:hover { transform: translateY(-4px); }
+        @keyframes marquee { to { transform: translateX(calc(-50% - 10px)); } }
+
+        /* knowledge base (structure kept from earlier site) */
+        .knowledge-base { padding: 88px 0; background: linear-gradient(180deg, rgba(243, 246, 251, 0), var(--bg-2) 15%, var(--bg-2) 85%, rgba(243, 246, 251, 0)); }
+        .knowledge-shell { width: min(1200px, 100% - 48px); margin-inline: auto; }
+        .knowledge-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 32px; }
+        .knowledge-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 12px; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; }
+        .knowledge-intro h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); }
+        .knowledge-intro-copy p { margin: 0 0 10px; color: var(--muted); }
+        .knowledge-tools { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; }
+        .knowledge-search { flex: 1 1 280px; padding: 13px 16px 13px 44px; font: 500 1rem var(--font); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7' fill='none' stroke='%235d6b82' stroke-width='2'/%3E%3Cpath d='M20 20l-3.5-3.5' stroke='%235d6b82' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 15px center / 18px no-repeat; box-shadow: var(--shadow-sm); transition: border-color .2s, box-shadow .2s; }
+        .knowledge-search:focus { outline: none; border-color: #7dd3fc; box-shadow: 0 0 0 4px rgba(14, 165, 233, .15); }
+        .knowledge-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+        .knowledge-filter { font: 600 .9rem var(--font); padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); cursor: pointer; transition: all .2s; }
+        .knowledge-filter:hover { border-color: #bcd3ea; }
+        .knowledge-filter.is-active { background: var(--ink); color: #fff; border-color: var(--ink); }
+        .chapter-index { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 26px; font-size: .88rem; }
+        .chapter-index a { color: var(--muted); text-decoration: none; border-bottom: 1px dashed #cbd5e1; }
+        .chapter-index a:hover { color: var(--primary); border-color: var(--primary); }
+        .knowledge-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .concept-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: transform .3s, box-shadow .3s; scroll-margin-top: 96px; }
+        .concept-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
         .concept-card[hidden] { display: none; }
-
-        .concept-heading {
-            display: grid;
-            grid-template-columns: auto 1fr;
-            gap: 18px;
-            align-items: start;
-            padding: 28px 28px 20px;
-            border-bottom: 1px solid #d8ded8;
-        }
-
-        .concept-number {
-            display: grid;
-            place-items: center;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background: var(--accent-color);
-            color: #ffffff;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 1.12rem;
-            font-weight: 700;
-        }
-
-        .concept-category {
-            display: block;
-            margin-bottom: 5px;
-            color: var(--signal-color);
-            font-size: 0.7rem;
-            font-weight: 800;
-            letter-spacing: 0.13em;
-            text-transform: uppercase;
-        }
-
-        .concept-heading h3 {
-            margin: 0;
-            color: #173335;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(1.45rem, 3vw, 2.15rem);
-            line-height: 1.05;
-            letter-spacing: -0.035em;
-        }
-
-        .concept-body {
-            flex: 1;
-            padding: 24px 28px 8px;
-        }
-
-        .concept-body > p {
-            margin-top: 0;
-            color: #566765;
-        }
-
-        .concept-points {
-            display: grid;
-            gap: 12px;
-            padding: 0;
-            list-style: none;
-        }
-
-        .concept-points li {
-            position: relative;
-            padding: 13px 14px 13px 38px;
-            border-radius: 14px;
-            background: #e7ece7;
-            color: #344846;
-        }
-
-        .concept-points li::before {
-            content: "";
-            position: absolute;
-            top: 20px;
-            left: 17px;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--signal-color);
-            box-shadow: 0 0 0 4px rgba(213, 111, 66, 0.13);
-        }
-
-        .concept-action {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 18px;
-            margin: 18px 28px 28px;
-            padding-top: 20px;
-            border-top: 1px solid #d8ded8;
-        }
-
-        .concept-action p {
-            margin: 0;
-            color: #697875;
-            font-size: 0.83rem;
-            line-height: 1.4;
-        }
-
-        .concept-cta {
-            flex: 0 0 auto;
-            display: inline-flex;
-            align-items: center;
-            gap: 9px;
-            border-radius: 999px;
-            padding: 12px 17px;
-            background: var(--accent-color);
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 0.82rem;
-            font-weight: 800;
-            transition: transform 0.2s ease, background 0.2s ease;
-        }
-
-        .concept-cta::after { content: "→"; font-size: 1.05rem; }
-
-        .concept-cta:hover {
-            transform: translateX(3px);
-            background: var(--accent-hover);
-        }
-
-        .knowledge-empty {
-            display: none;
-            grid-column: 1 / -1;
-            padding: 48px;
-            text-align: center;
-            border: 1px dashed rgba(255, 255, 255, 0.28);
-            border-radius: 24px;
-            color: #c6d7d4;
-        }
-
+        .concept-heading { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 14px; }
+        .concept-number { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; font: 700 .95rem var(--mono); color: #fff; background: linear-gradient(135deg, var(--c1), var(--c4)); }
+        .concept-card:nth-child(2n) .concept-number { background: linear-gradient(135deg, var(--c2), var(--c5)); }
+        .concept-card:nth-child(3n) .concept-number { background: linear-gradient(135deg, var(--c4), var(--c6)); }
+        .concept-category { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+        .concept-heading h3 { font-size: 1.2rem; }
+        .concept-body p { margin: 0 0 12px; color: var(--ink-2); }
+        .concept-points { margin: 0 0 16px; padding-left: 20px; color: var(--muted); font-size: .94rem; }
+        .concept-points li { margin-bottom: 6px; }
+        .concept-points li::marker { color: var(--c2); }
+        .concept-action { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+        .concept-action p { margin: 0; font-size: .88rem; color: var(--muted); }
+        .concept-cta { flex: none; font-weight: 600; font-size: .9rem; text-decoration: none; color: var(--primary); display: inline-flex; align-items: center; gap: 6px; }
+        .concept-cta::after { content: "→"; transition: transform .2s; }
+        .concept-cta:hover::after { transform: translateX(4px); }
+        .knowledge-empty { display: none; grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--muted); background: #fff; border: 1px dashed var(--line); border-radius: 20px; }
         .knowledge-empty.is-visible { display: block; }
 
-        /* Content Sections */
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            margin: 60px 0 40px;
-            color: var(--text-main);
-            font-family: Georgia, "Times New Roman", serif;
-            letter-spacing: -0.04em;
+        /* specs */
+        .specs-section { padding: 88px 0; }
+        .specs-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 48px; align-items: start; }
+        .standards { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
+        .standards li { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px 12px 20px; box-shadow: var(--shadow-sm); position: relative; overflow: hidden; transition: transform .2s; }
+        .standards li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient(180deg, var(--c1), var(--c4)); }
+        .standards li:hover { transform: translateX(4px); }
+        .standards strong { color: var(--ink); font-size: .98rem; }
+        .standards span { font-size: .9rem; color: var(--muted); }
+        .fine { font-size: .82rem; color: var(--muted); margin-top: 14px; }
+        .spec-list { margin: 10px 0 0; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-sm); }
+        .spec-list > div { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 14px 22px; border-bottom: 1px solid var(--line); transition: background .2s; }
+        .spec-list > div:last-child { border-bottom: 0; }
+        .spec-list > div:hover { background: #f8fbff; }
+        .spec-list dt { font-weight: 600; color: var(--ink); font-size: .95rem; }
+        .spec-list dd { margin: 0; color: var(--muted); font-size: .95rem; }
+
+        /* faq */
+        .faq-section { padding: 88px 0; }
+        .faq-list { max-width: 880px; margin: 0 auto; display: grid; gap: 12px; }
+        .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-sm); transition: border-color .2s, box-shadow .2s; }
+        .faq-item[open] { border-color: #bfdbfe; box-shadow: var(--shadow); }
+        .faq-item summary { list-style: none; cursor: pointer; padding: 18px 56px 18px 22px; position: relative; }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item summary::after { content: ""; position: absolute; right: 20px; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%; background: var(--bg-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 6v12M6 12h12' stroke='%230369a1' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center / 14px no-repeat; transition: transform .3s; }
+        .faq-item[open] summary::after { transform: rotate(45deg); }
+        .faq-item h3 { font-size: 1.05rem; font-family: var(--font); font-weight: 600; letter-spacing: -.01em; }
+        .faq-item p { margin: 0; padding: 0 22px 20px; color: var(--muted); animation: rise .35s ease both; }
+
+        /* contact */
+        .contact-section { padding: 40px 0 100px; }
+        .contact-card { position: relative; overflow: hidden; text-align: center; padding: 64px 32px; border-radius: 28px; background: linear-gradient(135deg, #f0f9ff, #f5f3ff 55%, #fdf2f8); border: 1px solid var(--line); box-shadow: var(--shadow); }
+        .contact-rays { position: absolute; inset: -50%; background: conic-gradient(from 0deg, transparent 0 20deg, rgba(56, 189, 248, .14) 30deg, transparent 50deg 110deg, rgba(139, 92, 246, .12) 130deg, transparent 150deg 220deg, rgba(236, 72, 153, .1) 240deg, transparent 260deg); animation: spin 40s linear infinite; pointer-events: none; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .contact-card > * { position: relative; }
+        .contact-card .kicker { color: transparent; margin: 0 0 12px; font-size: .8rem; }
+        .contact-card h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 14px; }
+        .contact-card p { max-width: 620px; margin: 0 auto 28px; color: var(--ink-2); font-size: 1.1rem; }
+        .contact-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+        /* footer */
+        footer { border-top: 1px solid var(--line); background: #fff; position: relative; }
+        .footer-inner { padding: 40px 0 36px; display: grid; grid-template-columns: 1fr 2fr; gap: 24px; align-items: start; }
+        .footer-inner p { margin: 0 0 6px; color: var(--muted); font-size: .92rem; }
+        .footer-brand strong { color: var(--ink); }
+        .footer-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: flex-end; }
+        .footer-nav a { color: var(--ink-2); text-decoration: none; font-size: .92rem; }
+        .footer-nav a:hover { color: var(--primary); }
+        .copyright { grid-column: 1 / -1; font-size: .85rem !important; }
+        .footer-spectrum { height: 4px; background: var(--spectrum); }
+
+        /* modal */
+        .modal { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 40px; background: rgba(241, 245, 249, .86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); animation: fade .25s ease; }
+        .modal[hidden] { display: none; }
+        .modal-content { max-width: min(1300px, 100%); max-height: 82vh; width: auto; border-radius: 14px; box-shadow: var(--shadow-lg); border: 1px solid var(--line); animation: pop .35s cubic-bezier(.2, .7, .2, 1); }
+        #caption { margin-top: 14px; color: var(--ink-2); font-size: .95rem; text-align: center; }
+        .close-modal { position: absolute; top: 18px; right: 22px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 26px; line-height: 1; color: var(--ink); cursor: pointer; box-shadow: var(--shadow-sm); }
+        @keyframes fade { from { opacity: 0; } }
+
+        /* reveal on scroll */
+        .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1); }
+        .js .reveal.is-visible { opacity: 1; transform: none; }
+
+        @media (max-width: 1080px) {
+            .hero-grid, .intro-grid, .tab-panel, .specs-grid, .knowledge-intro { grid-template-columns: 1fr; }
+            .hero-grid { gap: 48px; }
+            .chip-a { left: 8px; top: -18px; } .chip-b { right: 8px; bottom: -18px; }
+            .bento { grid-template-columns: 1fr 1fr; }
+            .bento-card.wide, .bento-card.wide:last-child { grid-column: span 2; }
+            .journey-steps { grid-template-columns: repeat(5, minmax(150px, 1fr)); overflow-x: auto; }
         }
-
-        .seo-intro {
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 56px;
-            align-items: start;
-            padding: 72px 0 28px;
+        @media (max-width: 860px) {
+            .nav-toggle { display: block; }
+            .nav-links { position: absolute; top: 72px; left: 16px; right: 16px; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-lg); opacity: 0; transform: translateY(-8px); pointer-events: none; transition: opacity .2s, transform .2s; }
+            .nav-links.is-open { opacity: 1; transform: none; pointer-events: auto; }
+            .nav-links .nav-cta { margin: 6px 0 0; text-align: center; }
+            .site-nav { background: rgba(251, 252, 254, .9); backdrop-filter: blur(12px); }
+            .stats { grid-template-columns: 1fr 1fr; }
+            .knowledge-grid { grid-template-columns: 1fr; }
+            .journey-track { display: none; }
+            .journey-steps { grid-template-columns: 1fr; gap: 24px; overflow: visible; }
+            .step { display: grid; grid-template-columns: 58px 1fr; gap: 0 16px; text-align: left; }
+            .step-icon { margin: 0; grid-row: span 2; }
+            .footer-inner { grid-template-columns: 1fr; } .footer-nav { justify-content: flex-start; }
         }
-
-        .seo-intro h2 {
-            margin: 0;
-            color: var(--text-main);
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(2rem, 4vw, 3.3rem);
-            line-height: 1.05;
-            letter-spacing: -0.045em;
+        @media (max-width: 640px) {
+            body { font-size: 16px; }
+            .container, .knowledge-shell { width: calc(100% - 32px); }
+            .bento { grid-template-columns: 1fr; }
+            .bento-card.wide, .bento-card.wide:last-child { grid-column: auto; grid-template-columns: 1fr; }
+            .viz-metrics { grid-template-columns: 1fr 1fr; }
+            .spec-list > div { grid-template-columns: 1fr; gap: 2px; }
+            .float-chip { display: none; }
+            .browser { transform: none; }
+            .concept-action { flex-direction: column; align-items: flex-start; }
         }
-
-        .seo-intro-copy {
-            display: grid;
-            gap: 18px;
-            color: var(--text-muted);
-            font-size: 1.08rem;
-        }
-
-        .seo-intro-copy p { margin: 0; }
-
-        .capability-list {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 12px;
-            margin: 8px 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .capability-list li {
-            padding: 14px 16px;
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            background: var(--secondary-bg);
-            color: var(--text-main);
-            font-weight: 700;
-        }
-
-        .faq-section {
-            padding: 42px 0 64px;
-        }
-
-        .faq-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .faq-item {
-            padding: 26px;
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            background: #fff;
-            box-shadow: 0 12px 30px rgba(14, 47, 51, 0.06);
-        }
-
-        .faq-item h3 {
-            margin: 0 0 10px;
-            color: var(--accent-color);
-            font-size: 1.16rem;
-        }
-
-        .faq-item p {
-            margin: 0;
-            color: var(--text-muted);
-        }
-
-        .feature-section {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 60px 0;
-            gap: 40px;
-            border-bottom: 1px solid var(--border-color);
-            transition: opacity 0.65s ease, transform 0.65s ease;
-        }
-
-        .feature-section.reveal-ready {
-            opacity: 0;
-            transform: translateY(28px);
-        }
-
-        .feature-section.reveal-ready.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .feature-section:nth-child(even) {
-            flex-direction: row-reverse;
-            background-color: var(--secondary-bg);
-            /* Expanding background for alternating sections */
-            box-shadow: 0 0 0 100vmax var(--secondary-bg);
-            clip-path: inset(0 -100vmax);
-        }
-
-        .feature-text {
-            flex: 1;
-        }
-
-        .feature-text h3 {
-            font-size: 1.8rem;
-            color: var(--accent-color);
-            margin-bottom: 15px;
-        }
-
-        .feature-text ul {
-            padding-left: 20px;
-            color: var(--text-muted);
-        }
-
-        .feature-image {
-            flex: 1.2;
-            border: 1px solid rgba(7, 95, 104, 0.14);
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            background-color: #fff;
-        }
-
-        .feature-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-            border: 1px solid var(--border-color);
-            border-radius: 18px 18px 0 0;
-            cursor: pointer;
-            transition: opacity 0.3s ease;
-            
-            /* THIS BRIGHTENS THE DARK SCREENSHOTS */
-            filter: brightness(1.2) contrast(1.1); 
-        }
-
-        .feature-image img:hover {
-            opacity: 0.85;
-        }
-
-        /* Tables */
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-            background-color: #fff;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        th, td {
-            padding: 15px 20px;
-            text-align: left;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        th {
-            background-color: #f0f4f8;
-            color: var(--accent-color);
-            font-weight: 600;
-        }
-
-        .contact-card {
-            position: relative;
-            overflow: hidden;
-            max-width: 820px;
-            margin: 0 auto 70px;
-            padding: 44px;
-            text-align: center;
-            border: 1px solid rgba(7, 95, 104, 0.16);
-            border-radius: 24px;
-            background: linear-gradient(145deg, #eef6f3, #ffffff);
-            box-shadow: var(--shadow);
-        }
-
-        .contact-card::after {
-            content: "";
-            position: absolute;
-            right: -50px;
-            bottom: -70px;
-            width: 180px;
-            height: 180px;
-            border: 24px solid rgba(213, 111, 66, 0.1);
-            border-radius: 50%;
-        }
-
-        .contact-card p {
-            position: relative;
-            z-index: 1;
-        }
-
-        .contact-actions {
-            position: relative;
-            z-index: 1;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            background-color: var(--secondary-bg);
-            color: var(--text-muted);
-            border-top: 1px solid var(--border-color);
-            margin-top: 40px;
-        }
-
-        .footer-nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 8px 22px;
-            margin: 18px 0;
-        }
-
-        .footer-nav a {
-            color: var(--accent-color);
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .footer-nav a:hover { text-decoration: underline; }
-
-        /* --- LIGHTBOX MODAL STYLES --- */
-        .modal {
-            display: none; 
-            position: fixed; 
-            z-index: 9999; 
-            padding-top: 50px; 
-            left: 0;
-            top: 0;
-            width: 100%; 
-            height: 100%; 
-            overflow: auto; 
-            background-color: rgba(255,255,255,0.95); 
-        }
-
-        .modal-content {
-            margin: auto;
-            display: block;
-            width: 90%;
-            max-width: 1200px;
-            border-radius: 8px;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
-            animation-name: zoom;
-            animation-duration: 0.3s;
-            /* Keep images brightened even when expanded */
-            filter: brightness(1.2) contrast(1.1);
-        }
-
-        @keyframes zoom {
-            from {transform:scale(0.9); opacity:0} 
-            to {transform:scale(1); opacity:1}
-        }
-
-        .close-modal {
-            position: absolute;
-            top: 20px;
-            right: 40px;
-            color: #333;
-            font-size: 40px;
-            font-weight: bold;
-            transition: 0.3s;
-            cursor: pointer;
-        }
-
-        .close-modal:hover,
-        .close-modal:focus {
-            color: var(--accent-color);
-            text-decoration: none;
-        }
-
-        #caption {
-            margin: auto;
-            display: block;
-            width: 80%;
-            max-width: 900px;
-            text-align: center;
-            color: #333;
-            padding: 15px 0;
-            font-size: 1.1rem;
-            font-weight: 500;
-        }
-
-        @media (max-width: 768px) {
-            header {
-                padding: 72px 20px 68px;
-            }
-            .hero-grid,
-            .video-intro {
-                grid-template-columns: 1fr;
-                gap: 32px;
-            }
-            .route-canvas {
-                min-height: 285px;
-            }
-            .video-showcase {
-                padding-top: 52px;
-            }
-            .knowledge-base {
-                margin-top: 52px;
-                padding: 70px 20px;
-            }
-            .knowledge-intro,
-            .knowledge-tools,
-            .seo-intro {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-            .capability-list,
-            .faq-grid {
-                grid-template-columns: 1fr;
-            }
-            .knowledge-tools {
-                position: relative;
-                gap: 12px;
-            }
-            .chapter-index {
-                grid-template-columns: 1fr 1fr;
-            }
-            .concept-card {
-                grid-column: 1 / -1;
-            }
-            .concept-action {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-            .feature-section, .feature-section:nth-child(even) {
-                flex-direction: column;
-            }
-            .modal-content {
-                width: 95%;
-            }
-            header h1 {
-                font-size: 4.2rem;
-            }
-            .contact-card {
-                padding: 32px 20px;
-            }
-        }
-
         @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                scroll-behavior: auto !important;
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
+            *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+            html { scroll-behavior: auto; }
+            .marquee-track { animation: none; }
         }
     </style>
 </head>
@@ -1536,90 +828,325 @@
 
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
+    <div class="page-glow" aria-hidden="true">
+        <span class="glow glow-1"></span>
+        <span class="glow glow-2"></span>
+        <span class="glow glow-3"></span>
+    </div>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <div class="container nav-inner">
+            <a class="brand" href="#hero" aria-label="Lumina home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><path d="M9 8v15h14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="23" r="3" fill="#fff"/></svg>
+                </span>
+                <span class="brand-name">Lumina</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span></button>
+            <div class="nav-links" id="navLinks">
+                <a href="#overview">Features</a>
+                <a href="#wavelength">How it works</a>
+                <a href="#product-tour">Product tour</a>
+                <a href="#knowledge-base">Knowledge base</a>
+                <a href="#specifications">Specifications</a>
+                <a href="#faq">FAQ</a>
+                <a href="#pricing" class="nav-cta">Contact for pricing</a>
+            </div>
+        </div>
+    </nav>
+
     <header id="hero">
         <div class="container hero-grid">
             <div class="hero-copy">
-                <p class="eyebrow">Optical network planning software</p>
-                <h1><span class="hero-brand">Lumina</span><span class="hero-product">DWDM Simulator Software</span></h1>
-                <h2>Design, analyze, and validate optical networks before deployment</h2>
-                <p>Build Dense Wavelength Division Multiplexing networks on a visual canvas, then evaluate optical power, per-channel OSNR, engineering margin, and fault resilience with a physics-based simulation engine.</p>
-                <p class="hero-note"><em>From concept to commissioning — design optical networks with confidence.</em></p>
-                <a href="#product-tour" class="cta-button">Watch Product Tour</a>
-                <a href="#knowledge-base" class="cta-button secondary">Explore Knowledge Base</a>
-                <a href="#pricing" class="cta-button secondary">View Pricing</a>
-            </div>
-            <div class="optical-route" role="img" aria-label="Animated optical route showing a signal traveling from transmitter through ROADM and EDFA equipment to a receiver">
-                <div class="route-toolbar">
-                    <span class="route-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                    <span>Live optical path</span>
+                <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span>DWDM simulator · version 1.1.0</p>
+                <h1 class="reveal"><span class="hero-brand">Lumina</span><span class="hero-product">DWDM Simulator Software</span></h1>
+                <h2 class="hero-sub reveal">Design, simulate and operate optical networks, <span class="spectrum-text">wavelength by wavelength.</span></h2>
+                <p class="hero-lede reveal">Build networks from real shelves and cards, or let the Network Wizard design them. Lumina works out what every receiver really sees: power, OSNR, nonlinear noise, dispersion, pre-FEC and post-FEC BER and margin. Then cut a fibre and watch protection, alarms and the IP layer react.</p>
+                <div class="hero-actions reveal">
+                    <a href="#product-tour" class="btn btn-primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the product tour</a>
+                    <a href="#pricing" class="btn btn-ghost">Contact for pricing</a>
                 </div>
-                <div class="route-canvas">
-                    <svg viewBox="0 0 480 285" aria-hidden="true">
-                        <path class="route-base" pathLength="612" d="M45 215 C115 215 132 88 220 96 S345 220 435 82"></path>
-                        <path class="route-flow" pathLength="612" d="M45 215 C115 215 132 88 220 96 S345 220 435 82"></path>
-                        <g class="route-node">
-                            <circle class="route-node-ring" cx="45" cy="215" r="25"></circle>
-                            <circle class="route-node-core" cx="45" cy="215" r="13"></circle>
-                            <text x="45" y="255">TX</text>
-                        </g>
-                        <g class="route-node">
-                            <circle class="route-node-ring" cx="154" cy="113" r="25"></circle>
-                            <circle class="route-node-core" cx="154" cy="113" r="13"></circle>
-                            <text x="154" y="82">ROADM</text>
-                        </g>
-                        <g class="route-node">
-                            <circle class="route-node-ring" cx="316" cy="167" r="25"></circle>
-                            <circle class="route-node-core" cx="316" cy="167" r="13"></circle>
-                            <text x="316" y="207">EDFA</text>
-                        </g>
-                        <g class="route-node">
-                            <circle class="route-node-ring" cx="435" cy="82" r="25"></circle>
-                            <circle class="route-node-core" cx="435" cy="82" r="13"></circle>
-                            <text x="435" y="48">RX</text>
-                        </g>
+                <p class="hero-note reveal">From concept to commissioning: design optical networks with confidence.</p>
+            </div>
+
+            <div class="hero-visual reveal" role="img" aria-label="Animation of six wavelengths multiplexed onto one fibre, amplified by two EDFAs and demultiplexed to six receivers, with a live C-band spectrum below">
+                <div class="viz-card">
+                    <div class="viz-toolbar">
+                        <span class="viz-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="viz-title">Live optical path</span>
+                        <span class="viz-status"><span class="pulse-dot"></span>40 λ · all up</span>
+                    </div>
+                    <svg class="link-svg" viewBox="0 0 560 300" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="fiberGrad" x1="0" x2="1">
+                                <stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#ede9fe"/>
+                            </linearGradient>
+                            <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+                        </defs>
+                        <!-- lanes are generated by script for exact geometry -->
+                        <g id="lanes"></g>
+                        <!-- fibre trunk -->
+                        <rect x="168" y="141" width="234" height="18" rx="9" fill="url(#fiberGrad)" stroke="#dbe4f0"/>
+                        <!-- MUX / DEMUX -->
+                        <path d="M130 82 L170 120 L170 180 L130 218 Z" class="dev" />
+                        <text x="148" y="236" class="dev-label">MUX</text>
+                        <path d="M430 82 L390 120 L390 180 L430 218 Z" class="dev" />
+                        <text x="410" y="236" class="dev-label">DEMUX</text>
+                        <!-- amplifiers -->
+                        <g class="amp"><path d="M232 130 L262 150 L232 170 Z"/><text x="246" y="192" class="dev-label">EDFA</text></g>
+                        <g class="amp"><path d="M318 130 L348 150 L318 170 Z"/><text x="332" y="192" class="dev-label">EDFA</text></g>
+                        <text x="200" y="128" class="span-label">80 km</text>
+                        <text x="290" y="128" class="span-label">80 km</text>
+                        <text x="372" y="128" class="span-label">60 km</text>
+                        <g id="pulses"></g>
+                        <g id="ends"></g>
                     </svg>
-                    <div class="route-metric metric-power"><span>TX power</span><strong>+2.4 dBm</strong></div>
-                    <div class="route-metric metric-osnr"><span>OSNR</span><strong>31.8 dB</strong></div>
-                    <div class="route-metric metric-margin"><span>RX margin</span><strong>6.7 dB</strong></div>
+                    <div class="viz-metrics">
+                        <div class="metric"><span>Launch</span><strong>−3.0 dBm</strong></div>
+                        <div class="metric"><span>OSNR at RX</span><strong>30.4 dB</strong></div>
+                        <div class="metric"><span>OSNR margin</span><strong class="ok">17.9 dB</strong></div>
+                        <div class="metric"><span>Mode</span><strong>100G DP-QPSK</strong></div>
+                    </div>
+                    <div class="spectrum-wrap">
+                        <div class="spectrum-head"><span>C-band spectrum · 100 GHz grid</span><span class="muted">colours illustrative</span></div>
+                        <canvas id="spectrumCanvas" height="110" aria-hidden="true"></canvas>
+                        <div class="spectrum-axis"><span>191.7 THz · C1</span><span>193.85 THz</span><span>C44 · 196.0 THz</span></div>
+                    </div>
                 </div>
-                <div class="route-footer">
-                    <span class="route-status">Simulation healthy</span>
-                    <span>44 λ · C-band</span>
-                </div>
+                <div class="float-chip chip-a"><span class="chip-dot ok"></span>Protection ready · 1+1</div>
+                <div class="float-chip chip-b"><span class="chip-dot info"></span>GN-model NLI on</div>
             </div>
+        </div>
+
+        <div class="container">
+            <ul class="stats" aria-label="Lumina at a glance">
+                <li class="reveal"><strong data-count="19">19</strong><span>operational modes, 10G NRZ to 800G ZR+</span></li>
+                <li class="reveal"><strong data-count="12">12</strong><span>fault types that persist until repaired</span></li>
+                <li class="reveal"><strong>2–8</strong><span>degrees per multi-degree ROADM, with CDC add/drop</span></li>
+                <li class="reveal"><strong data-count="58">58</strong><span>built-in knowledge base articles</span></li>
+            </ul>
         </div>
     </header>
 
     <main id="main-content">
 
-    <div class="container">
-        <section class="seo-intro" aria-labelledby="dwdm-simulator-title">
-            <h2 id="dwdm-simulator-title">A practical DWDM simulator for end-to-end optical network engineering</h2>
-            <div class="seo-intro-copy">
-                <p>Lumina combines network topology design and optical-layer analysis in one desktop simulation environment. Engineers can model transmitters, receivers, fiber spans, amplifiers, multiplexers, and ROADMs as a complete route instead of calculating each element in isolation.</p>
-                <p>Use the simulator to explore design choices, identify weak margins, compare channel performance, and test failure scenarios before equipment is commissioned in the field.</p>
+    <section class="seo-intro container" aria-labelledby="dwdm-simulator-title">
+        <div class="intro-grid">
+            <h2 id="dwdm-simulator-title" class="reveal">A practical DWDM simulator for end-to-end optical network engineering</h2>
+            <div class="seo-intro-copy reveal">
+                <p>Lumina combines network design and optical-layer analysis in one environment. Every channel follows its own route through the cards it really crosses, so you see the network the way a receiver does, not as a row of isolated spreadsheet calculations.</p>
+                <p>Use it to compare design choices, find weak margins before the equipment is ordered, and rehearse failures before they happen in the field.</p>
                 <ul class="capability-list" aria-label="DWDM simulation capabilities">
-                    <li>Visual topology design</li>
-                    <li>Optical power budgets</li>
-                    <li>Per-channel OSNR analysis</li>
-                    <li>Fault and resilience testing</li>
+                    <li>Network Wizard</li>
+                    <li>Per-wavelength engine</li>
+                    <li>Services and protection</li>
+                    <li>Coherent pluggables</li>
+                    <li>Fault injection and alarms</li>
+                    <li>Routers and IPoDWDM</li>
                 </ul>
             </div>
-        </section>
-    </div>
-
-    <section class="video-showcase" id="product-tour" aria-labelledby="product-tour-title">
-        <div class="video-intro">
-            <span>See it in motion</span>
-            <h2 id="product-tour-title">Build, test, and inspect the entire optical path.</h2>
-        </div>
-        <div class="video-frame">
-            <video id="productVideo" muted playsinline controls preload="none" poster="dwdm-simulator-main-console.jpeg" aria-label="Lumina DWDM Simulator product tour">
-                <source src="assets/lumina-product-tour.webm" type="video/webm">
-                Your browser does not support WebM video playback.
-            </video>
         </div>
     </section>
+
+    <section class="showcase" id="overview" aria-labelledby="overview-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="kicker">Product overview</p>
+                <h2 id="overview-title" class="section-title">Everything between the transponder and the receiver</h2>
+                <p class="section-lede">Lumina is a vendor-neutral DWDM network simulator for transmission engineers, network planners, IP and IPoDWDM engineers, trainers and students.</p>
+            </div>
+
+            <div class="tabs reveal" role="tablist" aria-label="Lumina features">
+                <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-0" id="tab-0" data-index="0"><span class="tab-num">01</span>Design<i class="tab-bar"></i></button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="panel-1" id="tab-1" data-index="1" tabindex="-1"><span class="tab-num">02</span>Services<i class="tab-bar"></i></button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-index="2" tabindex="-1"><span class="tab-num">03</span>Spectrum<i class="tab-bar"></i></button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-index="3" tabindex="-1"><span class="tab-num">04</span>Power budget<i class="tab-bar"></i></button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-index="4" tabindex="-1"><span class="tab-num">05</span>Faults &amp; alarms<i class="tab-bar"></i></button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="panel-5" id="tab-5" data-index="5" tabindex="-1"><span class="tab-num">06</span>IP layer<i class="tab-bar"></i></button>
+            </div>
+
+            <div class="tab-panels">
+                <article class="tab-panel is-active" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+                    <div class="panel-text">
+                        <h3>Network Wizard: designed in seconds</h3>
+                        <p>Linear chains, rings, meshes and hub-and-spoke networks of multi-degree ROADMs, with routed, wavelength-assigned services.</p>
+                        <ul class="ticks">
+                            <li>Per-span length and loss, amplifier gains set from the losses</li>
+                            <li>Routing and wavelength assignment with wavelength continuity</li>
+                            <li>Optional 1+1 on a fibre-disjoint route, protect wavelength reserved</li>
+                            <li>Design report with span losses, channel plan and OSNR margin of every service</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Network Wizard · ring</span></div>
+                        <img src="assets/screens/dwdm-network-design-wizard.jpg" alt="Lumina Network Wizard designing a five-site ring of multi-degree ROADMs with a wavelength plan" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+                <article class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+                    <div class="panel-text">
+                        <h3>Services, protection and restoration</h3>
+                        <p>End-to-end wavelengths, one-way or both ways, with working and protect routes. A service is up only when every receiver on its route has enough power, OSNR and margin.</p>
+                        <ul class="ticks">
+                            <li>Automatic 1+1 protection switching and reversion</li>
+                            <li>Optional restoration over a new route when protection cannot cover a failure</li>
+                            <li>Spectrum conflicts detected on every fibre</li>
+                            <li>Coherent point-to-multipoint services with digital subcarriers</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Services</span></div>
+                        <img src="assets/screens/dwdm-services-protection.jpg" alt="Lumina Services panel listing protected wavelength services with OSNR margin" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+                <article class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+                    <div class="panel-text">
+                        <h3>An optical spectrum analyser on every port</h3>
+                        <p>See what an OSA would show at any node and port: the channels really there, their power, their noise and the nonlinear contribution, with faults included.</p>
+                        <ul class="ticks">
+                            <li>Per-channel power, OSNR, ASE and NLI table</li>
+                            <li>Total power, tilt and channel load at a glance</li>
+                            <li>Channel loading sweep on your own network (1, 2, 4 … N channels)</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Optical spectrum analyser</span></div>
+                        <img src="assets/screens/dwdm-optical-spectrum-analyzer.jpg" alt="Lumina optical spectrum analyser showing DWDM channels across the C-band with per-channel OSNR" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+                <article class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+                    <div class="panel-text">
+                        <h3>Power budget, element by element</h3>
+                        <p>Pick any service and follow it from transmitter to receiver exactly as the engine computed it: loss or gain, power after each element, OSNR and dispersion.</p>
+                        <ul class="ticks">
+                            <li>Launch, passive loss, amplifier gain, RX power and OSNR margin summary</li>
+                            <li>Power and OSNR plotted along the route against RX sensitivity</li>
+                            <li>Injected faults included, so the report shows the real state</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Power Budget Report</span></div>
+                        <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report plotting channel power and OSNR along a DWDM route" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+                <article class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+                    <div class="panel-text">
+                        <h3>Fault injection, correlated alarms and trail trace</h3>
+                        <p>Twelve fault types, from fibre cuts and bad splices to laser ageing and frequency drift. Faults stay active for every later simulation until you repair them.</p>
+                        <ul class="ticks">
+                            <li>One root alarm per fault, with its consequences folded under it</li>
+                            <li>Timestamped event log of alarms, service changes and protection switches</li>
+                            <li>G.709 trail trace (SAPI/DAPI) with trace-identifier mismatch detection</li>
+                            <li>Coherent telemetry counters with threshold crossings and a degradation ramp</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Alarms and events</span></div>
+                        <img src="assets/screens/dwdm-fault-alarms-correlation.jpg" alt="Lumina alarms panel with a fibre cut root alarm and its correlated consequences" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+                <article class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+                    <div class="panel-text">
+                        <h3>Routers that only ping when the light gets through</h3>
+                        <p>Router nodes with grey optics or coherent pluggables, OSPF and static routing. Ping and traceroute fail with the optical cause when the channel underneath goes down.</p>
+                        <ul class="ticks">
+                            <li>IPoDWDM with coherent pluggables in router ports</li>
+                            <li>With Docker, each router can run real FRRouting in its own container</li>
+                            <li>Simulated router model when Docker is not available</li>
+                        </ul>
+                    </div>
+                    <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Router · ping</span></div>
+                        <img src="assets/screens/ipodwdm-router-ping.jpg" alt="Lumina router dialog running ping across an IPoDWDM link" width="1440" height="900" loading="lazy" decoding="async"></figure>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="wavelength" id="wavelength" aria-labelledby="wavelength-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="kicker">How the engine thinks</p>
+                <h2 id="wavelength-title" class="section-title">Follow one wavelength</h2>
+                <p class="section-lede">Each channel is propagated through the cards it really crosses. These are the effects Lumina applies on the way, and how the receiver is judged at the end.</p>
+            </div>
+            <div class="journey" id="journey">
+                <div class="journey-track" aria-hidden="true"><span class="journey-beam"></span></div>
+                <ol class="journey-steps">
+                    <li class="step"><span class="step-icon">TX</span><h3>Transponder</h3><p>Launch power, operational mode, tuning range and host checks for pluggables.</p></li>
+                    <li class="step"><span class="step-icon">▶</span><h3>Amplifiers</h3><p>Gain on total power: saturation, tilt and ASE added at every stage.</p></li>
+                    <li class="step"><span class="step-icon">≈</span><h3>Fibre span</h3><p>Loss, dispersion with slope, PMD, stimulated Raman tilt and GN-model nonlinear noise.</p></li>
+                    <li class="step"><span class="step-icon">◇</span><h3>ROADM</h3><p>Per-channel levelling and filter narrowing through WSS and AWG cascades.</p></li>
+                    <li class="step"><span class="step-icon">RX</span><h3>Receiver</h3><p>Judged per mode: RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER and Q-margin.</p></li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section class="bento-section" aria-labelledby="bento-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="kicker">Built like real equipment</p>
+                <h2 id="bento-title" class="section-title">The details practitioners check first</h2>
+            </div>
+            <div class="bento">
+                <article class="bento-card wide reveal">
+                    <div class="bento-text">
+                        <h3>Coherent pluggables and mode advisor</h3>
+                        <p>Host checks for cage, power class and tuning range, then a list of every mode that would close on the route, so you can trade capacity for reach before ordering optics.</p>
+                    </div>
+                    <img src="assets/screens/coherent-pluggable-mode-advisor.jpg" alt="Lumina mode advisor ranking coherent operational modes by margin" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Real shelves, real cards</h3>
+                    <p>OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, colourless, directionless, contentionless), splitter and regenerator shelves with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA and lambda cards.</p>
+                    <img src="assets/screens/multi-degree-roadm-shelf.jpg" alt="Lumina multi-degree ROADM shelf editor showing degrees and add/drop" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Client side down to the faceplate</h3>
+                    <p>Transponder and muxponder models with client ports, pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+, and OTN tributary-slot mapping that refuses what does not fit.</p>
+                    <img src="assets/screens/transponder-faceplate-client-ports.jpg" alt="Lumina client card faceplate with pluggable optics in client ports" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Open line systems and alien wavelengths</h3>
+                    <p>Group the line side into a line system with its own grid, filters and alien-launch window, and see which alien wavelengths are admitted or refused.</p>
+                    <img src="assets/screens/open-line-system-alien-wavelengths.jpg" alt="Lumina open line system panel with native and alien wavelengths" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Coherent telemetry</h3>
+                    <p>Per-port counters for RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER and Q-margin, with threshold crossings and a degradation ramp.</p>
+                    <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+                <article class="bento-card wide reveal">
+                    <div class="bento-text">
+                        <h3>Point-to-multipoint coherent</h3>
+                        <p>One hub pluggable reaching several leaves over a splitter or ROADM, with digital subcarriers assigned per leaf and checked in both directions.</p>
+                    </div>
+                    <img src="assets/screens/coherent-point-to-multipoint.jpg" alt="Lumina point-to-multipoint coherent service with a hub and four leaves" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-showcase" id="product-tour" aria-labelledby="product-tour-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="kicker">See it in motion</p>
+                <h2 id="product-tour-title" class="section-title">Design a ring, simulate it, then cut a fibre.</h2>
+                <p class="section-lede">A one-minute tour of Lumina 1.1.0: the Network Wizard, services, the spectrum analyser, the power budget, a fibre cut with 1+1 protection, correlated alarms and the knowledge base.</p>
+            </div>
+            <div class="video-frame reveal">
+                <div class="browser-bar"><i></i><i></i><i></i><span>localhost:3000 · Lumina</span></div>
+                <video id="productVideo" muted playsinline controls preload="metadata" poster="assets/screens/dwdm-simulator-ring-network.jpg" aria-label="Lumina DWDM Simulator product tour" width="1440" height="900">
+                    <source src="assets/lumina-product-tour-v1-1.webm" type="video/webm">
+                    <source src="assets/lumina-product-tour-v1-1.mp4" type="video/mp4">
+                    Your browser does not support HTML video playback.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section class="marquee-section" aria-label="More Lumina screens">
+        <div class="marquee" id="marquee">
+            <div class="marquee-track">
+                <img src="assets/screens/dwdm-simulator-ring-network.jpg" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/otn-trail-trace-sapi-dapi.jpg" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/dwdm-channel-loading-sweep.jpg" alt="Lumina channel loading sweep on the network" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 58 articles across 5 categories" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+                <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry" width="1440" height="900" loading="lazy" decoding="async" class="zoomable">
+            </div>
+        </div>
+    </section>
+
 
     <section class="knowledge-base" id="knowledge-base" aria-labelledby="knowledge-title">
         <div class="knowledge-shell">
@@ -1840,366 +1367,381 @@
         </div>
     </section>
 
-    <div class="container">
-        
-        <h2 class="section-title" id="overview">Product Overview</h2>
-        <p style="text-align: center; font-size: 1.15rem; color: var(--text-muted); max-width: 900px; margin: 0 auto 60px;">
-            Lumina is a professional-grade DWDM (Dense Wavelength Division Multiplexing) network simulator built for telecom engineers, network planners, and optical networking students. It provides a visual drag-and-drop canvas where you design networks using real-world shelf-based equipment, then run physics-accurate simulations to validate power budgets, OSNR margins, and fault resilience — before deploying a single fiber.
-        </p>
 
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Main Console View</h3>
-                <p>Monitor your entire network operation from a centralized command center. The Main Console View gives you a comprehensive workspace to access system metrics, manage topology configurations, and oversee high-level network status in a unified dashboard.</p>
-            </div>
-            <div class="feature-image">
-                <img src="dwdm-simulator-main-console.jpeg" alt="Lumina DWDM Simulator main console with visual optical network workspace" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Centralized command center and main operations console.</p>
-            </div>
-        </section>
-
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Auto Network Provisioning</h3>
-                <p>Stop spending hours manually placing components. Lumina's auto-provisioning wizard generates complete, optimized DWDM networks from just a few parameters. Instantly configure the number of nodes, fiber spans, attenuation limits, and system capacity to deploy your topology in seconds.</p>
-            </div>
-            <div class="feature-image">
-                <img src="dwdm-network-provisioning-wizard.jpeg" alt="DWDM Network Wizard configuring nodes, fiber spans, and wavelength channels" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Automated network design and provisioning.</p>
-            </div>
-        </section>
-
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Physics-Based Simulation Engine</h3>
-                <p>Lumina's simulation engine processes signals through each card in sequence, modeling real physical effects:</p>
-                <ul>
-                    <li><strong>Optical Power:</strong> dBm at every node, accounting for fiber loss, connector/splice loss, EDFA gain, MUX/DEMUX insertion loss.</li>
-                    <li><strong>OSNR:</strong> Cumulative ASE noise tracking through every amplifier stage.</li>
-                    <li><strong>Per-Channel Analysis:</strong> OSNR per ITU-T C-band channel (C1-C44).</li>
+    <section class="specs-section" aria-label="Standards and specifications">
+        <div class="container specs-grid">
+            <div class="reveal">
+                <p class="kicker">Standards referenced</p>
+                <h2 class="section-title left" id="standards">Standards Compliance</h2>
+                <ul class="standards">
+                    <li><strong>ITU-T G.694.1</strong><span>DWDM frequency grid: 100 GHz, 50 GHz and 12.5 GHz flex-grid slots</span></li>
+                    <li><strong>ITU-T G.652</strong><span>Standard single-mode fibre parameters</span></li>
+                    <li><strong>ITU-T G.709</strong><span>OTN framing and SAPI/DAPI trail trace</span></li>
+                    <li><strong>ITU-T G.873.1 · G.841</strong><span>Linear and ring protection switching</span></li>
+                    <li><strong>ITU-T G.959.1 · G.957</strong><span>Optical interfaces</span></li>
+                    <li><strong>OIF 400ZR · OpenZR+</strong><span>Coherent pluggables</span></li>
+                    <li><strong>IEEE 802.3</strong><span>Ethernet optics</span></li>
                 </ul>
+                <p class="fine">Values in the optics catalogue are indicative, not vendor datasheets.</p>
             </div>
-            <div class="feature-image">
-                <img src="dwdm-per-channel-osnr-analysis.jpeg" alt="Per-channel OSNR analysis across the full DWDM C-band" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Per-channel OSNR across the full C-band.</p>
-            </div>
-        </section>
-
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Fault Injection & Resilience Testing</h3>
-                <p>Test your network before you build it. Inject faults and see exactly how your design holds up:</p>
-                <ul>
-                    <li><strong>Fiber Cut:</strong> Complete signal loss on a span.</li>
-                    <li><strong>Amplifier Failure:</strong> EDFA gain reduced or eliminated.</li>
-                    <li><strong>Power Degradation:</strong> Additional loss on a span (aging, bending).</li>
-                    <li><strong>High BER:</strong> Increased bit errors from noise/dispersion.</li>
-                </ul>
-            </div>
-            <div class="feature-image">
-                <img src="optical-network-fault-injection-testing.jpeg" alt="Optical network fault injection panel for fiber cuts and amplifier failures" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Fault Injection panel in action.</p>
-            </div>
-        </section>
-
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Power Budget Report</h3>
-                <p>Achieve waterfall analysis from TX to RX with margin calculations. VOA Recommendations provide automatic attenuation suggestions when margins are excessive.</p>
-            </div>
-            <div class="feature-image">
-                <img src="dwdm-optical-power-budget-calculator.jpeg" alt="DWDM power budget calculator with optical link margin analysis" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">End-to-end power level analysis.</p>
-            </div>
-        </section>
-
-        <section class="feature-section">
-            <div class="feature-text">
-                <h3>Built-In Knowledge Base</h3>
-                <p>Learn while you design with 50 searchable reference articles covering component specifications, optical physics, resilience protocols, and standard guidelines.</p>
-            </div>
-            <div class="feature-image">
-                <img src="dwdm-optical-networking-knowledge-base.jpeg" alt="Lumina optical networking knowledge base with searchable technical articles" width="1920" height="800" loading="lazy" decoding="async">
-                <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Built-in Knowledge Base with 50 articles.</p>
-            </div>
-        </section>
-
-        <h2 class="section-title" id="standards">Standards Compliance</h2>
-        <table>
-            <tr>
-                <th>Standard</th>
-                <th>Coverage</th>
-            </tr>
-            <tr>
-                <td>ITU-T G.694.1</td>
-                <td>DWDM frequency grid (C-band, 100/50 GHz spacing)</td>
-            </tr>
-            <tr>
-                <td>ITU-T G.652D</td>
-                <td>Standard single-mode fiber parameters</td>
-            </tr>
-            <tr>
-                <td>ITU-T G.709</td>
-                <td>OTN frame structure, SAPI/DAPI trace bytes</td>
-            </tr>
-            <tr>
-                <td>ITU-T G.841</td>
-                <td>Protection switching (50ms compliance target)</td>
-            </tr>
-            <tr>
-                <td>ITU-T G.873.1</td>
-                <td>Optical linear protection</td>
-            </tr>
-        </table>
-
-        <h2 class="section-title" id="specifications">Technical Specifications</h2>
-        <table>
-            <tr>
-                <th>Specification</th>
-                <th>Value</th>
-            </tr>
-            <tr>
-                <td>Maximum wavelengths</td>
-                <td>96 per system on the 100 GHz or 50 GHz grid</td>
-            </tr>
-            <tr>
-                <td>C-band channels</td>
-                <td>44 at 100 GHz spacing, 88 at 50 GHz spacing</td>
-            </tr>
-            <tr>
-                <td>Shelf types</td>
-                <td>4 — OTM terminal, OLA line amplifier, ROADM, regenerator</td>
-            </tr>
-            <tr>
-                <td>Card types</td>
-                <td>16, including transponder, muxponder, and cross-connect client cards</td>
-            </tr>
-            <tr>
-                <td>Client port types</td>
-                <td>11 — GbE, 10GbE, 100GbE, STM-1 to STM-64, OC-3 to OC-192</td>
-            </tr>
-            <tr>
-                <td>Simulated parameters</td>
-                <td>Optical power, OSNR, BER, chromatic dispersion, receiver margin</td>
-            </tr>
-            <tr>
-                <td>Alarm conditions</td>
-                <td>18 monitored conditions across power, OSNR, BER, equipment, and fiber</td>
-            </tr>
-            <tr>
-                <td>Protection schemes</td>
-                <td>6 — ASON, SNCP, MS-SPRING, 1+1, 1:1, and mesh restoration</td>
-            </tr>
-            <tr>
-                <td>Knowledge base</td>
-                <td>50 reference articles across 5 categories</td>
-            </tr>
-            <tr>
-                <td>Supported platforms</td>
-                <td>Windows 10 and 11, macOS on Intel and Apple Silicon, Linux (Ubuntu 20.04+)</td>
-            </tr>
-            <tr>
-                <td>Minimum system requirements</td>
-                <td>2 CPU cores, 4 GB RAM, 10 GB storage, 1280px display width</td>
-            </tr>
-        </table>
-
-        <section class="faq-section" id="faq" aria-labelledby="faq-title">
-            <h2 class="section-title" id="faq-title">DWDM Simulator Questions</h2>
-            <div class="faq-grid">
-                <article class="faq-item">
-                    <h3>What is a DWDM simulator?</h3>
-                    <p>A DWDM simulator models a dense wavelength division multiplexing network before deployment. It helps engineers evaluate optical paths, channel power, span loss, amplifier gain, OSNR, receiver margin, and fault behavior.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>What can Lumina analyze?</h3>
-                    <p>Lumina analyzes optical power budgets, per-channel OSNR, amplifier behavior, span loss, receiver margin, wavelength routing, and network response to injected faults.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Who is Lumina designed for?</h3>
-                    <p>Lumina is designed for telecom engineers, optical network planners, trainers, and students who need a visual environment for learning, planning, and validating DWDM networks.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Does Lumina calculate power budgets and OSNR?</h3>
-                    <p>Yes. Lumina includes optical power budget reporting and per-channel OSNR analysis so users can inspect signal quality and engineering margin across a designed route.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>How is an optical power budget calculated?</h3>
-                    <p>An optical power budget starts from transmitter output power and subtracts every loss along the path — fiber attenuation over distance, splice and connector loss, and multiplexer and demultiplexer insertion loss — then adds amplifier gain. The result is compared against receiver sensitivity, and the difference is the engineering margin. Lumina performs this as a waterfall calculation from transmitter to receiver and returns a pass or fail verdict with the remaining margin.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>How many DWDM channels does Lumina support?</h3>
-                    <p>Lumina supports up to 96 wavelengths per system on the ITU-T G.694.1 grid, which is 44 C-band channels at 100 GHz spacing or 88 channels at 50 GHz spacing.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Which ITU-T standards does Lumina implement?</h3>
-                    <p>Lumina calculates according to ITU-T G.694.1 for the DWDM frequency grid, G.652D for standard single-mode fiber parameters, G.709 for OTN framing and SAPI/DAPI trace bytes, G.841 for protection switching against the 50 ms target, and G.873.1 for optical linear protection.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Can Lumina simulate fiber cuts and amplifier failures?</h3>
-                    <p>Yes. Lumina injects four fault types — fiber cut, amplifier failure with adjustable severity, power degradation from ageing or bending, and elevated BER. The power budget report, signal analyzer, and topology view all update immediately so the impact on the design is visible before deployment.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>What protection and restoration schemes can Lumina analyze?</h3>
-                    <p>Lumina evaluates six schemes: ASON in optical and electrical forms, SNCP rings with east and west direction analysis, MS-SPRING on two-fiber and four-fiber rings, 1+1 and 1:1 linear protection, and mesh restoration. Restoration timing is broken down by phase and checked against the ITU-T G.841 target of 50 ms.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>What optical equipment does Lumina model?</h3>
-                    <p>Lumina uses a shelf and card architecture that mirrors real DWDM hardware. It provides four shelf types — OTM terminal, OLA line amplifier, ROADM, and regenerator — populated from sixteen card types covering fiber interface units, EDFA pre-amplifiers and boosters, AWG multiplexers and demultiplexers, WSS-based ROADMs, optical switches, transceivers, dispersion compensation, attenuators, splitters, regenerators, power meters, and client-side transponder, muxponder, and cross-connect cards.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>What should you look for in a DWDM simulator?</h3>
-                    <p>A useful DWDM simulator should model the physical layer rather than only draw diagrams. Look for cumulative OSNR tracking through every amplifier stage, power accounting that includes insertion and splice losses, chromatic dispersion with compensation, receiver sensitivity checks, standards-based channel plans, and the ability to inject faults and observe the result. Lumina provides each of these alongside a visual design canvas.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Does Lumina run on Windows, macOS, and Linux?</h3>
-                    <p>Yes. Lumina runs on Windows 10 and 11, on macOS for both Intel and Apple Silicon, and on Linux from Ubuntu 20.04 onward. The minimum requirements are two CPU cores, 4 GB of RAM, 10 GB of storage, and a display at least 1280 pixels wide.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Is Lumina free, and how is it licensed?</h3>
-                    <p>Lumina is commercial software rather than a free tool. Licensing is flexible and tailored to the buyer, whether an individual engineer, a university department, or a telecom operator, and pricing is quoted on request by email or WhatsApp.</p>
-                </article>
-                <article class="faq-item">
-                    <h3>Can Lumina be used for teaching optical networking?</h3>
-                    <p>Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 50 reference articles across components, physics and concepts, standards and protocols, protection and resilience, and product guides, so concepts can be read and then immediately tested in simulation.</p>
-                </article>
-            </div>
-        </section>
-
-        <h2 class="section-title" id="pricing">Pricing & Contact</h2>
-        <div class="contact-card">
-            <p style="font-size: 1.2rem; margin-bottom: 20px; color: var(--text-main);">Interested? Let's Talk.<br>Lumina is available with flexible licensing tailored to your needs.</p>
-            <p><strong>Call for Price</strong></p>
-            <div class="contact-actions">
-                <a href="https://wa.me/8801717363514" class="cta-button" aria-label="Contact Lumina on WhatsApp at +8801717363514">WhatsApp (+8801717363514)</a>
-                <a href="mailto:kzobair@gmail.com" class="cta-button secondary" aria-label="Email Lumina at kzobair@gmail.com">Email kzobair@gmail.com</a>
+            <div class="reveal">
+                <p class="kicker">At a glance</p>
+                <h2 class="section-title left" id="specifications">Technical Specifications</h2>
+                <dl class="spec-list">
+                    <div><dt>Wavelength grid</dt><dd>ITU-T C-band, 44 channels at 100 GHz (C1 191.7 THz to C44 196.0 THz); 50 GHz doubles the count; flex grid in 12.5 GHz slots</dd></div>
+                    <div><dt>Shelf types</dt><dd>OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, CDC add/drop), passive splitter, regenerator</dd></div>
+                    <div><dt>Card types</dt><dd>16, including FIU, EDFA pre-amp and booster, MUX/DEMUX, WSS, DCM, VOA, lambda cards, transponders and muxponders</dd></div>
+                    <div><dt>Optics and modes</dt><dd>Grey optics from SFP to QSFP-DD, coherent ZR/ZR+ pluggables, 19 operational modes from 10G to 800G</dd></div>
+                    <div><dt>Engine</dt><dd>Per-wavelength power, ASE, GN-model NLI, stimulated Raman scattering, dispersion with slope, PMD, filter narrowing</dd></div>
+                    <div><dt>Receiver checks</dt><dd>RX power, OSNR, ESNR, CD, DGD, pre-FEC and post-FEC BER, Q-margin</dd></div>
+                    <div><dt>Faults</dt><dd>12 types on spans, amplifiers, shelves, transmitters, cards, optics and client patches</dd></div>
+                    <div><dt>Protection</dt><dd>Automatic 1+1 switching with reversion, restoration over a new route, restoration timing analysis</dd></div>
+                    <div><dt>Operations</dt><dd>Correlated alarms, event log, G.709 trail trace with TIM, coherent telemetry</dd></div>
+                    <div><dt>IP layer</dt><dd>Router nodes with OSPF and static routing, ping and traceroute; optional real FRRouting in Docker</dd></div>
+                    <div><dt>Projects</dt><dd>Save to the database, or export and import <code>.lumina.json</code> files</dd></div>
+                    <div><dt>Platforms</dt><dd>Runs locally in your browser: Windows 10 22H2 or 11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose</dd></div>
+                    <div><dt>Hardware</dt><dd>2 CPU cores, 4 GB RAM, 5 GB free disk</dd></div>
+                </dl>
             </div>
         </div>
+    </section>
 
-    </div>
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="kicker">FAQ</p>
+                <h2 class="section-title" id="faq-title">DWDM Simulator Questions</h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item reveal"><summary><h3>What is a DWDM simulator?</h3></summary>
+                    <p>A DWDM simulator models a dense wavelength division multiplexing network before deployment. It helps engineers evaluate optical paths, channel power, span loss, amplifier gain, OSNR, receiver margin, and fault behavior.</p></details>
+                <details class="faq-item reveal"><summary><h3>What can Lumina analyze?</h3></summary>
+                    <p>Lumina analyzes every wavelength on its own route: power, OSNR, nonlinear noise, dispersion, PMD, pre-FEC and post-FEC BER and margin at each receiver. On top of that it shows power budgets per service, an optical spectrum analyser at every port, protection switching, correlated alarms, trail traces, coherent telemetry and IP reachability.</p></details>
+                <details class="faq-item reveal"><summary><h3>Who is Lumina designed for?</h3></summary>
+                    <p>Lumina is designed for transmission engineers, optical network planners, IP and IPoDWDM engineers, trainers, and students who need a visual environment for learning, planning, and validating DWDM networks.</p></details>
+                <details class="faq-item reveal"><summary><h3>Does Lumina calculate power budgets and OSNR?</h3></summary>
+                    <p>Yes. The power budget report follows any service element by element from transmitter to receiver, and every receiver is judged on power, OSNR, ESNR and BER for its operational mode.</p></details>
+                <details class="faq-item reveal"><summary><h3>How is an optical power budget calculated?</h3></summary>
+                    <p>An optical power budget starts from transmitter launch power and subtracts every loss along the path (fiber attenuation over distance, splice and connector loss, multiplexer, demultiplexer and ROADM insertion loss) and adds amplifier gain. The result is compared against receiver sensitivity, and the difference is the engineering margin. Lumina does this per wavelength and also tracks the noise added by each amplifier, so OSNR margin is reported alongside power margin.</p></details>
+                <details class="faq-item reveal"><summary><h3>How many DWDM channels does Lumina support?</h3></summary>
+                    <p>Lumina uses the ITU-T G.694.1 C-band grid: 44 channels at 100 GHz spacing (C1 at 191.7 THz to C44 at 196.0 THz). 50 GHz spacing doubles the channel count, and flex grid uses 12.5 GHz slots.</p></details>
+                <details class="faq-item reveal"><summary><h3>Which ITU-T standards does Lumina implement?</h3></summary>
+                    <p>Lumina references ITU-T G.694.1 for the DWDM grid, G.652 for single-mode fiber, G.709 for OTN and trail trace, G.873.1 and G.841 for protection, G.959.1 and G.957 for optical interfaces, OIF 400ZR and OpenZR+ for coherent pluggables, and IEEE 802.3 for Ethernet optics.</p></details>
+                <details class="faq-item reveal"><summary><h3>Can Lumina simulate fiber cuts and amplifier failures?</h3></summary>
+                    <p>Yes. Lumina injects twelve fault types: fiber cut, span loss increase, bad splice, excess noise, amplifier failure, amplifier noise figure increase, dirty connector, laser ageing, frequency drift, card failure, optic failure and client fiber cut. Faults stay active for every later simulation, ping and panel until you repair them.</p></details>
+                <details class="faq-item reveal"><summary><h3>What protection and restoration schemes can Lumina analyze?</h3></summary>
+                    <p>Services can carry working and protect routes with automatic 1+1 protection switching and reversion, and optional restoration over a new route for failures that protection cannot cover. A restoration timing tool breaks the switching time down by phase.</p></details>
+                <details class="faq-item reveal"><summary><h3>What optical equipment does Lumina model?</h3></summary>
+                    <p>Lumina uses a shelf and card architecture that mirrors real DWDM hardware: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees with colorless, directionless and contentionless add/drop), passive splitter and regenerator shelves, populated with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA and lambda cards, plus transponders and muxponders with pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+.</p></details>
+                <details class="faq-item reveal"><summary><h3>What should you look for in a DWDM simulator?</h3></summary>
+                    <p>A useful DWDM simulator should model the physical layer rather than only draw diagrams. Look for per-wavelength propagation, cumulative ASE through every amplifier, nonlinear noise, dispersion and PMD, receiver checks per operational mode, standards-based channel plans, and the ability to inject faults and watch protection and alarms respond. Lumina provides each of these alongside a visual design canvas.</p></details>
+                <details class="faq-item reveal"><summary><h3>Does Lumina run on Windows, macOS, and Linux?</h3></summary>
+                    <p>Yes. Lumina runs locally and you use it in your browser. On Windows it runs in WSL 2 with Docker Desktop (Windows 10 22H2 or Windows 11); it also runs on macOS and Linux, or with Docker Compose. Two CPU cores, 4 GB of RAM and 5 GB of free disk are enough.</p></details>
+                <details class="faq-item reveal"><summary><h3>Is Lumina free, and how is it licensed?</h3></summary>
+                    <p>Lumina is commercial software rather than a free tool. Licensing is flexible and tailored to the buyer, whether an individual engineer, a university department, or a telecom operator, and pricing is quoted on request by email or WhatsApp.</p></details>
+                <details class="faq-item reveal"><summary><h3>Can Lumina be used for teaching optical networking?</h3></summary>
+                    <p>Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 58 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, so concepts can be read and then immediately tested in simulation.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+            <div class="contact-card reveal">
+                <div class="contact-rays" aria-hidden="true"></div>
+                <p class="kicker">Pricing &amp; Contact</p>
+                <h2 id="pricing-title">Interested? Let's talk.</h2>
+                <p>Lumina is available with flexible licensing tailored to individual engineers, universities and operators. <strong>Call for price.</strong></p>
+                <div class="contact-actions">
+                    <a href="https://wa.me/8801717363514" class="btn btn-primary" aria-label="Contact Lumina on WhatsApp at +8801717363514">WhatsApp +8801717363514</a>
+                    <a href="mailto:kzobair@gmail.com" class="btn btn-ghost" aria-label="Email Lumina at kzobair@gmail.com">Email kzobair@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
     </main>
 
     <footer>
-        <div class="container">
-            <p><strong>Lumina DWDM Simulator v3.0</strong></p>
-            <p>Designed for network engineers who demand accuracy.</p>
+        <div class="container footer-inner">
+            <div>
+                <p class="footer-brand"><strong>Lumina DWDM Simulator v1.1.0</strong></p>
+                <p>Designed for network engineers who demand accuracy.</p>
+            </div>
             <nav class="footer-nav" aria-label="Site navigation">
                 <a href="#hero">DWDM Simulator</a>
+                <a href="#overview">Features</a>
                 <a href="#product-tour">Product Tour</a>
                 <a href="#knowledge-base">Knowledge Base</a>
-                <a href="#overview">Features</a>
                 <a href="#standards">Standards</a>
                 <a href="#specifications">Specifications</a>
                 <a href="#faq">FAQ</a>
-                <a href="#pricing">Pricing & Contact</a>
+                <a href="#pricing">Pricing &amp; Contact</a>
             </nav>
-            <p>Copyright 2026. All rights reserved.</p>
+            <p class="copyright">Copyright 2026. All rights reserved.</p>
         </div>
+        <div class="footer-spectrum" aria-hidden="true"></div>
     </footer>
 
-    <div id="imageModal" class="modal">
-        <span class="close-modal">&times;</span>
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="Expanded screenshot" hidden>
+        <button class="close-modal" type="button" aria-label="Close">&times;</button>
         <img class="modal-content" id="expandedImg" alt="Expanded Lumina product screenshot">
         <div id="caption"></div>
     </div>
 
     <script>
-        var productVideo = document.getElementById("productVideo");
-        var featureSections = document.querySelectorAll('.feature-section');
+    (function () {
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var SVGNS = 'http://www.w3.org/2000/svg';
+        var colors = ['#06b6d4', '#3b82f6', '#6366f1', '#8b5cf6', '#d946ef', '#f59e0b'];
+
+        /* ---------- nav ---------- */
+        var nav = document.getElementById('siteNav');
+        var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 8); };
+        window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+        var navToggle = document.getElementById('navToggle'), navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', function () {
+            var open = navLinks.classList.toggle('is-open');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        navLinks.addEventListener('click', function (e) {
+            if (e.target.tagName === 'A') { navLinks.classList.remove('is-open'); navToggle.setAttribute('aria-expanded', 'false'); }
+        });
+
+        /* ---------- hero link animation ---------- */
+        function el(name, attrs, parent) {
+            var n = document.createElementNS(SVGNS, name);
+            for (var k in attrs) n.setAttribute(k, attrs[k]);
+            if (parent) parent.appendChild(n);
+            return n;
+        }
+        var lanes = document.getElementById('lanes'), pulses = document.getElementById('pulses'), ends = document.getElementById('ends');
+        var DUR = 3.6;
+        colors.forEach(function (c, i) {
+            var y = 60 + i * 36, ty = 150 + (i - 2.5) * 2.2;
+            var d = 'M52 ' + y + ' C96 ' + y + ' 104 ' + ty + ' 150 ' + ty + ' L410 ' + ty + ' C456 ' + ty + ' 464 ' + y + ' 508 ' + y;
+            el('path', { id: 'lane' + i, d: d, class: 'lane', stroke: c }, lanes);
+            // transmitter and receiver
+            el('rect', { x: 18, y: y - 9, width: 34, height: 18, rx: 6, class: 'end', stroke: c }, ends);
+            var tl = el('text', { x: 35, y: y + 3.5, class: 'end-label', 'text-anchor': 'middle' }, ends); tl.textContent = 'λ' + (i + 1);
+            var glow = el('circle', { cx: 518, cy: y, r: 12, fill: c, class: 'rx-glow', filter: 'url(#soft)' }, ends);
+            el('circle', { cx: 518, cy: y, r: 8, class: 'end', stroke: c }, ends);
+            el('circle', { cx: 518, cy: y, r: 3, fill: c }, ends);
+            if (reduceMotion) return;
+            var begin = (i * 0.45) + 's';
+            [0, 1.8].forEach(function (off) {
+                var g = el('g', {}, pulses);
+                el('circle', { r: 7, fill: c, opacity: .35, filter: 'url(#soft)' }, g);
+                el('circle', { r: 3.6, fill: c }, g);
+                el('circle', { r: 1.4, fill: '#fff' }, g);
+                var am = el('animateMotion', { dur: DUR + 's', repeatCount: 'indefinite', begin: (i * 0.45 + off) + 's', calcMode: 'spline', keyTimes: '0;1', keySplines: '.45 0 .55 1' }, g);
+                el('mpath', { href: '#lane' + i }, am).setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#lane' + i);
+                el('animate', { attributeName: 'opacity', dur: DUR + 's', repeatCount: 'indefinite', begin: (i * 0.45 + off) + 's', values: '0;1;1;0', keyTimes: '0;.06;.94;1' }, g);
+            });
+            el('animate', { attributeName: 'opacity', dur: (DUR / 2) + 's', repeatCount: 'indefinite', begin: begin, values: '0;0;.9;0', keyTimes: '0;.86;.93;1' }, glow);
+        });
+
+        /* ---------- live spectrum ---------- */
+        var canvas = document.getElementById('spectrumCanvas');
+        if (canvas && canvas.getContext) {
+            var ctx = canvas.getContext('2d');
+            var F0 = 191.6, F1 = 196.1, NCH = 40, P_MIN = -42, P_MAX = 2;
+            var chans = [];
+            for (var n = 1; n <= NCH; n++) chans.push({ f: 191.7 + (n - 1) * 0.1, ph: Math.random() * 6.28, base: -3 + 0.9 * (196.0 - (191.7 + (n - 1) * 0.1)) / 4.3 - 0.45 });
+            var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+            var resize = function () {
+                var r = canvas.getBoundingClientRect(); W = r.width; H = r.height;
+                canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            };
+            var xOf = function (f) { return (f - F0) / (F1 - F0) * W; };
+            var yOf = function (p) { return H - (p - P_MIN) / (P_MAX - P_MIN) * H; };
+            var draw = function (t) {
+                if (!W) resize();
+                ctx.clearRect(0, 0, W, H);
+                // grid
+                ctx.strokeStyle = 'rgba(148,163,184,.18)'; ctx.lineWidth = 1;
+                for (var g = -40; g <= 0; g += 10) { ctx.beginPath(); ctx.moveTo(0, yOf(g) + .5); ctx.lineTo(W, yOf(g) + .5); ctx.stroke(); }
+                var grad = ctx.createLinearGradient(0, 0, W, 0);
+                grad.addColorStop(0, '#f59e0b'); grad.addColorStop(.25, '#d946ef'); grad.addColorStop(.5, '#8b5cf6'); grad.addColorStop(.75, '#3b82f6'); grad.addColorStop(1, '#06b6d4');
+                var steps = Math.max(240, Math.round(W * 1.6));
+                ctx.beginPath();
+                for (var s = 0; s <= steps; s++) {
+                    var f = F0 + (F1 - F0) * s / steps;
+                    // ASE floor with gentle ripple (amplified noise rises slightly mid-band)
+                    var floorDb = -33.5 + 0.8 * Math.sin((f - 191) * 3.1) + 0.35 * Math.sin(f * 90 + t * .0021);
+                    var lin = Math.pow(10, floorDb / 10);
+                    for (var c = 0; c < chans.length; c++) {
+                        var ch = chans[c], df = Math.abs(f - ch.f) * 1000; // GHz
+                        if (df > 30) continue;
+                        // raised-cosine-like channel, ~32 GBd, roll-off 0.2
+                        var a = df < 12.8 ? 1 : (df < 19.2 ? 0.5 * (1 + Math.cos(Math.PI * (df - 12.8) / 6.4)) : 0);
+                        var pk = ch.base + 0.25 * Math.sin(t * .0012 + ch.ph);
+                        lin += a * Math.pow(10, pk / 10) * 0.42;
+                    }
+                    var y = yOf(10 * Math.log10(lin));
+                    if (s === 0) ctx.moveTo(0, y); else ctx.lineTo(W * s / steps, y);
+                }
+                ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.closePath();
+                ctx.globalAlpha = .22; ctx.fillStyle = grad; ctx.fill();
+                ctx.globalAlpha = 1; ctx.strokeStyle = grad; ctx.lineWidth = 1.6; ctx.lineJoin = 'round';
+                ctx.beginPath();
+                // re-trace the top edge for a crisp line
+                for (var s2 = 0; s2 <= steps; s2++) {
+                    var f2 = F0 + (F1 - F0) * s2 / steps;
+                    var fl = -33.5 + 0.8 * Math.sin((f2 - 191) * 3.1) + 0.35 * Math.sin(f2 * 90 + t * .0021);
+                    var l2 = Math.pow(10, fl / 10);
+                    for (var c2 = 0; c2 < chans.length; c2++) {
+                        var h = chans[c2], d2 = Math.abs(f2 - h.f) * 1000;
+                        if (d2 > 30) continue;
+                        var a2 = d2 < 12.8 ? 1 : (d2 < 19.2 ? 0.5 * (1 + Math.cos(Math.PI * (d2 - 12.8) / 6.4)) : 0);
+                        l2 += a2 * Math.pow(10, (h.base + 0.25 * Math.sin(t * .0012 + h.ph)) / 10) * 0.42;
+                    }
+                    var y2 = yOf(10 * Math.log10(l2));
+                    if (s2 === 0) ctx.moveTo(0, y2); else ctx.lineTo(W * s2 / steps, y2);
+                }
+                ctx.stroke();
+            };
+            var running = false, visible = true;
+            var loop = function (t) { draw(t); if (running) requestAnimationFrame(loop); };
+            var start = function () { if (!running && !reduceMotion && visible) { running = true; requestAnimationFrame(loop); } };
+            window.addEventListener('resize', function () { resize(); draw(performance.now()); });
+            resize(); draw(0);
+            if ('IntersectionObserver' in window) {
+                new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) start(); else running = false; }).observe(canvas);
+            } else start();
+        }
+
+        /* ---------- reveal on scroll + counters ---------- */
+        var countUp = function (node) {
+            var target = parseInt(node.getAttribute('data-count'), 10), t0 = null;
+            if (reduceMotion || !target) return;
+            var step = function (ts) {
+                if (!t0) t0 = ts;
+                var k = Math.min(1, (ts - t0) / 1400), e = 1 - Math.pow(1 - k, 3);
+                node.textContent = Math.round(target * e);
+                if (k < 1) requestAnimationFrame(step);
+            };
+            node.textContent = '0'; requestAnimationFrame(step);
+        };
+        var reveals = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window && !reduceMotion) {
+            var ro = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    var t = entry.target;
+                    var sibs = t.parentElement ? Array.prototype.indexOf.call(t.parentElement.children, t) : 0;
+                    t.style.transitionDelay = Math.min(sibs, 6) * 70 + 'ms';
+                    t.classList.add('is-visible');
+                    t.querySelectorAll('[data-count]').forEach(countUp);
+                    ro.unobserve(t);
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+            reveals.forEach(function (r) { ro.observe(r); });
+        } else {
+            reveals.forEach(function (r) { r.classList.add('is-visible'); });
+        }
+
+        /* ---------- wavelength journey ---------- */
+        var journey = document.getElementById('journey');
+        if ('IntersectionObserver' in window && !reduceMotion) {
+            new IntersectionObserver(function (es, o) {
+                if (es[0].isIntersecting) { journey.classList.add('is-on'); o.disconnect(); }
+            }, { threshold: 0.35 }).observe(journey);
+        } else journey.classList.add('is-on');
+
+        /* ---------- feature tabs (auto-advance until the visitor picks one) ---------- */
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+        var panels = Array.prototype.slice.call(document.querySelectorAll('.tab-panel'));
+        var TAB_MS = 7000, timer = null, auto = !reduceMotion, tabsVisible = false, current = 0;
+        document.documentElement.style.setProperty('--tab-ms', TAB_MS + 'ms');
+        var show = function (i, focus) {
+            current = i;
+            tabs.forEach(function (t, k) {
+                var on = k === i;
+                t.classList.toggle('is-active', on); t.classList.remove('is-timing');
+                t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+            });
+            panels.forEach(function (p, k) { var on = k === i; p.hidden = !on; p.classList.toggle('is-active', on); });
+            if (focus) tabs[i].focus();
+            schedule();
+        };
+        var schedule = function () {
+            clearTimeout(timer);
+            if (!auto || !tabsVisible) return;
+            void tabs[current].offsetWidth; tabs[current].classList.add('is-timing');
+            timer = setTimeout(function () { show((current + 1) % tabs.length); }, TAB_MS);
+        };
+        tabs.forEach(function (t, i) {
+            t.addEventListener('click', function () { auto = false; show(i); });
+            t.addEventListener('keydown', function (e) {
+                var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                if (k) { e.preventDefault(); auto = false; show((i + k + tabs.length) % tabs.length, true); }
+            });
+        });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (es) { tabsVisible = es[0].isIntersecting; if (tabsVisible) schedule(); else { clearTimeout(timer); tabs[current].classList.remove('is-timing'); } }, { threshold: 0.3 }).observe(document.querySelector('.tab-panels'));
+        }
+
+        /* ---------- product video plays while on screen ---------- */
+        var productVideo = document.getElementById('productVideo');
+        if ('IntersectionObserver' in window && !reduceMotion) {
+            new IntersectionObserver(function (es) {
+                es.forEach(function (e) { if (e.isIntersecting) productVideo.play().catch(function () {}); else productVideo.pause(); });
+            }, { threshold: 0.45 }).observe(productVideo);
+        }
+
+        /* ---------- marquee: duplicate items for a seamless loop ---------- */
+        var track = document.querySelector('.marquee-track');
+        if (track) {
+            Array.prototype.slice.call(track.children).forEach(function (img) {
+                var c = img.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.alt = ''; track.appendChild(c);
+            });
+        }
+
+        /* ---------- knowledge base filter ---------- */
         var knowledgeSearch = document.getElementById('knowledgeSearch');
         var knowledgeFilters = document.querySelectorAll('.knowledge-filter');
         var conceptCards = document.querySelectorAll('.concept-card');
         var knowledgeEmpty = document.getElementById('knowledgeEmpty');
         var activeKnowledgeFilter = 'all';
-
-        function filterKnowledgeBase() {
-            var searchTerm = knowledgeSearch.value.trim().toLowerCase();
-            var visibleCount = 0;
-
-            conceptCards.forEach(function(card) {
+        var filterKnowledgeBase = function () {
+            var searchTerm = knowledgeSearch.value.trim().toLowerCase(), visibleCount = 0;
+            conceptCards.forEach(function (card) {
                 var matchesCategory = activeKnowledgeFilter === 'all' || card.dataset.category === activeKnowledgeFilter;
                 var searchableText = (card.textContent + ' ' + card.dataset.search).toLowerCase();
-                var matchesSearch = searchableText.indexOf(searchTerm) !== -1;
-                var isVisible = matchesCategory && matchesSearch;
-
+                var isVisible = matchesCategory && searchableText.indexOf(searchTerm) !== -1;
                 card.hidden = !isVisible;
                 if (isVisible) visibleCount += 1;
             });
-
             knowledgeEmpty.classList.toggle('is-visible', visibleCount === 0);
-        }
-
+        };
         knowledgeSearch.addEventListener('input', filterKnowledgeBase);
-
-        knowledgeFilters.forEach(function(filterButton) {
-            filterButton.addEventListener('click', function() {
+        knowledgeFilters.forEach(function (filterButton) {
+            filterButton.addEventListener('click', function () {
                 activeKnowledgeFilter = this.dataset.filter;
-                knowledgeFilters.forEach(function(button) {
-                    button.classList.toggle('is-active', button === filterButton);
-                });
+                knowledgeFilters.forEach(function (b) { b.classList.toggle('is-active', b === filterButton); });
                 filterKnowledgeBase();
             });
         });
 
-        if ('IntersectionObserver' in window) {
-            var videoObserver = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        productVideo.play().catch(function() {});
-                    } else {
-                        productVideo.pause();
-                    }
-                });
-            }, { threshold: 0.35 });
-
-            videoObserver.observe(productVideo);
-
-            var revealObserver = new IntersectionObserver(function(entries, observer) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.12 });
-
-            featureSections.forEach(function(section) {
-                section.classList.add('reveal-ready');
-                revealObserver.observe(section);
-            });
-        }
-
-        var modal = document.getElementById("imageModal");
-        var modalImg = document.getElementById("expandedImg");
-        var captionText = document.getElementById("caption");
-        var images = document.querySelectorAll('.feature-image img');
-        
-        images.forEach(function(img) {
-            img.onclick = function(){
-                modal.style.display = "block";
-                modalImg.src = this.src;
-                captionText.innerHTML = this.alt; 
-            }
+        /* ---------- screenshot lightbox ---------- */
+        var modal = document.getElementById('imageModal'), modalImg = document.getElementById('expandedImg'), caption = document.getElementById('caption');
+        var closeBtn = modal.querySelector('.close-modal'), lastFocus = null;
+        var openModal = function (img) {
+            lastFocus = document.activeElement;
+            modalImg.src = img.currentSrc || img.src; modalImg.alt = img.alt; caption.textContent = img.alt;
+            modal.hidden = false; closeBtn.focus();
+        };
+        var closeModal = function () { modal.hidden = true; if (lastFocus) lastFocus.focus(); };
+        document.addEventListener('click', function (e) {
+            var img = e.target.closest && e.target.closest('.browser img, img.zoomable');
+            if (img) openModal(img);
         });
-
-        var span = document.getElementsByClassName("close-modal")[0];
-
-        span.onclick = function() { 
-            modal.style.display = "none";
-        }
-        
-        modal.onclick = function(event) {
-            if (event.target == modal) {
-                modal.style.display = "none";
-            }
-        }
-        
-        document.addEventListener('keydown', function(event){
-            if(event.key === "Escape"){
-                modal.style.display = "none";
-            }
-        });
+        closeBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+    })();
     </script>
 
 </body>

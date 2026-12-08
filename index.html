@@ -113,7 +113,7 @@
         "@id": "https://dainty-bunny-b626c4.netlify.app/#product-tour-video"
       },
       "datePublished": "2026-08-09",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-08",
       "inLanguage": "en"
     },
     {
@@ -164,13 +164,16 @@
         "Coherent pluggable mode advisor",
         "Open line systems and alien wavelengths",
         "Coherent point-to-multipoint",
-        "Router nodes with OSPF, ping and traceroute; optional real FRRouting in Docker",
+        "Router nodes with OSPF, BGP, ping and traceroute; optional real FRRouting in Docker",
+        "Auto provision of services on every free line port",
+        "Channel inventory of every channel and direction",
+        "Automatic power control and Re-commission line",
         "Twelve fault types",
         "Correlated alarms and event log",
         "G.709 trail trace with TIM detection",
         "Coherent telemetry",
         "Power budget report, optical spectrum analyser and channel loading sweep",
-        "Built-in knowledge base"
+        "Built-in knowledge base and an in-app guide of 11 labs"
       ],
       "memoryRequirements": "4 GB",
       "storageRequirements": "5 GB",
@@ -289,10 +292,34 @@
         },
         {
           "@type": "Question",
+          "name": "Can Lumina provision services automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Auto provision finds every free transponder and muxponder line port, pairs them across the network, picks a channel free on both fibers and a mode both ends run, and creates bidirectional services in one click, with a preview first and Undo afterwards. The Network Wizard also creates routed, wavelength-assigned services when it designs a network."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lumina come with ready-made labs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The in-app Lab guide has 11 labs, from a point-to-point link built by hand to ROADM rings, mesh protection and restoration, ZR+ optics, open line systems with alien wavelengths, point-to-multipoint coherent, monitoring and trail trace, IP over DWDM with OSPF, and BGP between client routers. Each lab has a start file, a finished file, steps with screenshots and a table of readings to check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lumina simulate routers and IP over DWDM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Router nodes run OSPF, BGP and static routing over grey optics or coherent pluggables, and ping and traceroute fail with the optical cause when the wavelength under them goes down. With Docker, each router can run real FRRouting in its own container, linked to the optical state."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can Lumina be used for teaching optical networking?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 58 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, so concepts can be read and then immediately tested in simulation."
+            "text": "Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 60 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, and a Lab guide of 11 step-by-step labs, so concepts can be read and then immediately tested in simulation."
           }
         }
       ]
@@ -932,7 +959,7 @@
                 <li><strong data-count="19">19</strong><span>operational modes, 10G NRZ to 800G ZR+</span></li>
                 <li><strong data-count="12">12</strong><span>fault types that persist until repaired</span></li>
                 <li><strong>2–8</strong><span>degrees per multi-degree ROADM, with CDC add/drop</span></li>
-                <li><strong data-count="58">58</strong><span>built-in knowledge base articles</span></li>
+                <li><strong data-count="11">11</strong><span>step-by-step labs inside the app, with ready project files</span></li>
             </ul>
         </div>
     </header>
@@ -952,6 +979,9 @@
                     <li>Coherent pluggables</li>
                     <li>Fault injection and alarms</li>
                     <li>Routers and IPoDWDM</li>
+                    <li>Auto provision</li>
+                    <li>Automatic power control</li>
+                    <li>Guided labs</li>
                 </ul>
             </div>
         </div>
@@ -984,6 +1014,7 @@
                             <li>Routing and wavelength assignment with wavelength continuity</li>
                             <li>Optional 1+1 on a fibre-disjoint route, protect wavelength reserved</li>
                             <li>Design report with span losses, channel plan and OSNR margin of every service</li>
+                            <li>Linear designs can add client cards, the transceiver of your choice and a client router at every site</li>
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Network Wizard · ring</span></div>
@@ -998,6 +1029,8 @@
                             <li>Optional restoration over a new route when protection cannot cover a failure</li>
                             <li>Spectrum conflicts detected on every fibre</li>
                             <li>Coherent point-to-multipoint services with digital subcarriers</li>
+                            <li>Auto provision: one click pairs every free transponder line port into a bidirectional service, with a preview and Undo</li>
+                            <li>Channel inventory: every channel and direction with its route, power, OSNR, BER and trace, and the channels on each span</li>
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Services</span></div>
@@ -1038,6 +1071,7 @@
                             <li>Timestamped event log of alarms, service changes and protection switches</li>
                             <li>G.709 trail trace (SAPI/DAPI) with trace-identifier mismatch detection</li>
                             <li>Coherent telemetry counters with threshold crossings and a degradation ramp</li>
+                            <li>RX LOS and RX LOW shown on the shelves themselves, and the cut span named on every alarm</li>
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Alarms and events</span></div>
@@ -1046,10 +1080,12 @@
                 <article class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
                     <div class="panel-text">
                         <h3>Routers that only ping when the light gets through</h3>
-                        <p>Router nodes with grey optics or coherent pluggables, OSPF and static routing. Ping and traceroute fail with the optical cause when the channel underneath goes down.</p>
+                        <p>Router nodes with grey optics or coherent pluggables, OSPF, BGP and static routing. Ping and traceroute fail with the optical cause when the channel underneath goes down.</p>
                         <ul class="ticks">
                             <li>IPoDWDM with coherent pluggables in router ports</li>
                             <li>With Docker, each router can run real FRRouting in its own container</li>
+                            <li>Patch a router by dragging from it onto a shelf: Lumina picks the client port and the optic</li>
+                            <li>eBGP and iBGP sessions that drop when the wavelength under them is cut</li>
                             <li>Simulated router model when Docker is not available</li>
                         </ul>
                     </div>
@@ -1114,6 +1150,21 @@
                     <p>Per-port counters for RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER and Q-margin, with threshold crossings and a degradation ramp.</p>
                     <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" fetchpriority="low" class="zoomable">
                 </article>
+                <article class="bento-card reveal">
+                    <h3>Line control: APC and re-commissioning</h3>
+                    <p>Automatic power control holds each amplifier's commissioned output through slow drift. After a design change, Re-commission line previews new gains for a target launch power, then applies them with Undo.</p>
+                    <img src="assets/screens/SHOT-line-control.jpg" alt="Lumina Line control panel with automatic power control and Re-commission line" width="1440" height="900" fetchpriority="low" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Eleven labs, inside the app</h3>
+                    <p>The Lab guide walks from a two-site link built by hand to ROADM rings, protection, ZR+ optics, alien wavelengths, P2MP, monitoring and BGP over a wavelength, each with a start file and a table of readings to check.</p>
+                    <img src="assets/screens/SHOT-lab-guide.jpg" alt="Lumina Lab guide panel listing eleven step-by-step labs" width="1440" height="900" fetchpriority="low" class="zoomable">
+                </article>
+                <article class="bento-card reveal">
+                    <h3>Every tool one search away</h3>
+                    <p>The Tools menu lists every panel by name with a search box. Reset parameter values returns edited values to the design, Reference Data holds the ITU grid and G.709 rates, and every change can be undone.</p>
+                    <img src="assets/screens/SHOT-tools-menu.jpg" alt="Lumina Tools menu: a searchable list of every tool" width="1440" height="900" fetchpriority="low" class="zoomable">
+                </article>
                 <article class="bento-card wide reveal">
                     <div class="bento-text">
                         <h3>Point-to-multipoint coherent</h3>
@@ -1149,7 +1200,9 @@
                 <img src="assets/screens/dwdm-simulator-ring-network.jpg" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" fetchpriority="low" class="zoomable">
                 <img src="assets/screens/otn-trail-trace-sapi-dapi.jpg" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" fetchpriority="low" class="zoomable">
                 <img src="assets/screens/dwdm-channel-loading-sweep.jpg" alt="Lumina channel loading sweep on the network" width="1440" height="900" fetchpriority="low" class="zoomable">
-                <img src="assets/screens/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 58 articles across 5 categories" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/SHOT-channel-inventory.jpg" alt="Lumina channel inventory: every channel and direction with power, OSNR and trace" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/SHOT-auto-provision.jpg" alt="Lumina Auto provision preview pairing free transponder line ports into services" width="1440" height="900" fetchpriority="low" class="zoomable">
+                <img src="assets/screens/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 60 articles across 5 categories" width="1440" height="900" fetchpriority="low" class="zoomable">
                 <img src="assets/screens/dwdm-power-budget-report.jpg" alt="Lumina power budget report" width="1440" height="900" fetchpriority="low" class="zoomable">
                 <img src="assets/screens/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry" width="1440" height="900" fetchpriority="low" class="zoomable">
             </div>
@@ -1405,8 +1458,10 @@
                     <div><dt>Receiver checks</dt><dd>RX power, OSNR, ESNR, CD, DGD, pre-FEC and post-FEC BER, Q-margin</dd></div>
                     <div><dt>Faults</dt><dd>12 types on spans, amplifiers, shelves, transmitters, cards, optics and client patches</dd></div>
                     <div><dt>Protection</dt><dd>Automatic 1+1 switching with reversion, restoration over a new route, restoration timing analysis</dd></div>
-                    <div><dt>Operations</dt><dd>Correlated alarms, event log, G.709 trail trace with TIM, coherent telemetry</dd></div>
-                    <div><dt>IP layer</dt><dd>Router nodes with OSPF and static routing, ping and traceroute; optional real FRRouting in Docker</dd></div>
+                    <div><dt>Operations</dt><dd>Correlated alarms, event log, channel inventory, G.709 trail trace with TIM, coherent telemetry, automatic power control and Re-commission line</dd></div>
+                    <div><dt>Provisioning</dt><dd>Network Wizard, Auto provision of every free line port, Reset parameter values to the design, Undo</dd></div>
+                    <div><dt>IP layer</dt><dd>Router nodes with OSPF, BGP and static routing, ping and traceroute; optional real FRRouting in Docker</dd></div>
+                    <div><dt>Learning</dt><dd>60 knowledge base articles and 11 step-by-step labs with start and finished project files</dd></div>
                     <div><dt>Projects</dt><dd>Save to the database, or export and import <code>.lumina.json</code> files</dd></div>
                     <div><dt>Platforms</dt><dd>Runs locally in your browser: Windows 10 22H2 or 11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose</dd></div>
                     <div><dt>Hardware</dt><dd>2 CPU cores, 4 GB RAM, 5 GB free disk</dd></div>
@@ -1448,8 +1503,14 @@
                     <p>Yes. Lumina runs locally and you use it in your browser. On Windows it runs in WSL 2 with Docker Desktop (Windows 10 22H2 or Windows 11); it also runs on macOS and Linux, or with Docker Compose. Two CPU cores, 4 GB of RAM and 5 GB of free disk are enough.</p></details>
                 <details class="faq-item reveal"><summary><h3>Is Lumina free, and how is it licensed?</h3></summary>
                     <p>Lumina is commercial software rather than a free tool. Licensing is flexible and tailored to the buyer, whether an individual engineer, a university department, or a telecom operator, and pricing is quoted on request by email or WhatsApp.</p></details>
+                <details class="faq-item reveal"><summary><h3>Can Lumina provision services automatically?</h3></summary>
+                    <p>Yes. Auto provision finds every free transponder and muxponder line port, pairs them across the network, picks a channel free on both fibers and a mode both ends run, and creates bidirectional services in one click, with a preview first and Undo afterwards. The Network Wizard also creates routed, wavelength-assigned services when it designs a network.</p></details>
+                <details class="faq-item reveal"><summary><h3>Does Lumina come with ready-made labs?</h3></summary>
+                    <p>Yes. The in-app Lab guide has 11 labs, from a point-to-point link built by hand to ROADM rings, mesh protection and restoration, ZR+ optics, open line systems with alien wavelengths, point-to-multipoint coherent, monitoring and trail trace, IP over DWDM with OSPF, and BGP between client routers. Each lab has a start file, a finished file, steps with screenshots and a table of readings to check.</p></details>
+                <details class="faq-item reveal"><summary><h3>Does Lumina simulate routers and IP over DWDM?</h3></summary>
+                    <p>Yes. Router nodes run OSPF, BGP and static routing over grey optics or coherent pluggables, and ping and traceroute fail with the optical cause when the wavelength under them goes down. With Docker, each router can run real FRRouting in its own container, linked to the optical state.</p></details>
                 <details class="faq-item reveal"><summary><h3>Can Lumina be used for teaching optical networking?</h3></summary>
-                    <p>Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 58 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, so concepts can be read and then immediately tested in simulation.</p></details>
+                    <p>Yes. Lumina is used by trainers and students as well as practising engineers. It ships with a searchable knowledge base of 60 articles across components, physics and concepts, standards and protocols, protection and resilience, and Lumina features, and a Lab guide of 11 step-by-step labs, so concepts can be read and then immediately tested in simulation.</p></details>
             </div>
         </div>
     </section>

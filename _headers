@@ -28,10 +28,6 @@
   Content-Type: text/plain; charset=UTF-8
   Cache-Control: public, max-age=3600, must-revalidate
 
-/PRODUCT_BROCHURE.md
-  Content-Type: text/markdown; charset=UTF-8
-  Cache-Control: public, max-age=3600, must-revalidate
-
 /robots.txt
   Content-Type: text/plain; charset=UTF-8
   Cache-Control: public, max-age=3600, must-revalidate

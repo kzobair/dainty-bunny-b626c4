@@ -10,10 +10,13 @@ Product category: DWDM simulator and optical network planning software
 
 - Designs DWDM networks from real shelves and cards, or with the Network Wizard (linear, ring, mesh, hub-and-spoke).
 - Simulates every wavelength on its own route: power, ASE, nonlinear noise, dispersion, PMD, OSNR, ESNR, pre/post-FEC BER and margin.
-- Runs end-to-end services with 1+1 protection switching and restoration.
+- Runs end-to-end services with 1+1 protection switching and restoration; Auto provision creates bidirectional services on every free line port in one click.
+- Lists every channel and direction in a channel inventory (route, power, OSNR, BER, trace).
+- Holds amplifier output with automatic power control and re-commissions a line after a design change.
 - Models coherent pluggables (with a mode advisor), open line systems with alien wavelengths, and point-to-multipoint coherent.
 - Injects twelve fault types and shows correlated alarms, an event log, G.709 trail trace and coherent telemetry.
-- Adds routers with OSPF, ping and traceroute (optionally real FRRouting in Docker).
+- Adds routers with OSPF, BGP, ping and traceroute (optionally real FRRouting in Docker); routers patch onto a shelf by dragging.
+- Includes an in-app Lab guide of 11 step-by-step labs with start and finished project files.
 
 ## Intended users
 
@@ -23,7 +26,6 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 
 - Product page: https://dainty-bunny-b626c4.netlify.app/
 - Full reference for AI systems: https://dainty-bunny-b626c4.netlify.app/llms-full.txt
-- Product brochure: https://dainty-bunny-b626c4.netlify.app/PRODUCT_BROCHURE.md
 - Product tour video: https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm
 - Sitemap: https://dainty-bunny-b626c4.netlify.app/sitemap.xml
 
@@ -32,7 +34,7 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 - Version 1.1.0.
 - ITU-T C-band grid: 44 channels at 100 GHz (191.7 to 196.0 THz); 50 GHz doubles the count; 12.5 GHz flex-grid slots.
 - Shelves: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees), splitter, regenerator; 16 card types.
-- 19 operational modes from 10G to 800G; 12 fault types; 58 knowledge base articles.
+- 19 operational modes from 10G to 800G; 12 fault types; 60 knowledge base articles; 11 guided labs.
 - References ITU-T G.694.1, G.652, G.709, G.873.1, G.841, G.959.1, G.957, OIF 400ZR, OpenZR+ and IEEE 802.3.
 - Runs locally in the browser: Windows 10 22H2/11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose.
 - Commercial software; licensing is flexible and priced on request.

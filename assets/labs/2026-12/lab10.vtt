@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:23.457 --> 00:00:39.468
+Scenario: three routers at three ROADM sites, 90 km apart. R1–R2 through 100G transponders; R2–R3 with 400G ZR+ pluggables on channel 20 (alien wavelength).
+
+00:00:39.468 --> 00:00:50.764
+Step 1: Import lab10-start-three-sites.lumina.json and Simulate. Three sites, three services up.
+
+00:00:50.764 --> 00:01:05.050
+Step 2: Drag Router from the IP Equipment palette three times, one under each site. Lumina names them R1, R2, R3; each shows "No interfaces" until patched.
+
+00:01:05.050 --> 00:01:22.116
+Step 3: Drag from a blue dot on each router onto its site's shelf: R1 to Site-A, R2 to Site-B twice, R3 to Site-C. Lumina picks a grey optic or a coherent pluggable.
+
+00:01:22.116 --> 00:01:45.871
+Step 4: Open R2. Interfaces: Hu0/0/0/0 (QSFP28-100G-LR4, to the Site-B TP-100G C1) and FH0/0/0/0 (QSFP-DD-400G-ZR+, on the B-C service). No IP addresses yet.
+
+00:01:45.871 --> 00:02:07.088
+Step 5: Click Auto-address all routers: loopbacks 10.0.0.x/32 and a /31 per link (10.255.0.0/31 for R1–R2, 10.255.0.2/31 for R2–R3). Save.
+
+00:02:07.088 --> 00:02:13.947
+Step 6: Simulate. The R1–R2 link is up; the R2–R3 link is down.
+
+00:02:13.947 --> 00:02:30.577
+Step 7: Open R2 and click FH0/0/0/0: Optical path to the far end is down: rx_power_low at Site-C. A standard ZR+ launches only −10 to −6 dBm.
+
+00:02:30.577 --> 00:02:52.089
+Step 8: Change the Optic to QSFP-DD-400G-ZR+-HP (high power, about +1 dBm) and save. Do the same on R3 FH0/0/0/0.
+
+00:02:52.089 --> 00:02:58.783
+Step 9: Simulate: both IP links up.
+
+00:02:58.783 --> 00:03:10.912
+Step 10: Open R1 → Routing: OSPF area 0. R2's and R3's loopbacks learned by OSPF, and neighbour R2 in state Full.
+
+00:03:10.912 --> 00:03:24.854
+Step 11: Ping and traceroute → destination R3 → Ping: 5 of 5 replies, about 1.8 ms, path R1 → R2 → R3. The delay is the fiber.
+
+00:03:24.854 --> 00:03:38.540
+Step 12: Traceroute: reached 10.0.0.3 in 2 hops, 10.255.0.1 (R2) then 10.0.0.3 (R3).
+
+00:03:38.540 --> 00:03:52.439
+Step 13: Break it: in What-if fault choose Cut Site-B – Site-C (90 km) and ping again: 10.0.0.3 is not reachable from R1, with the reason per link.
+
+00:03:52.439 --> 00:04:14.893
+Verify: R1 routes 10.0.0.2/32 (cost 10) and 10.0.0.3/32 (cost 20) via 10.255.0.1; ZR+ HP service up at −8.0 dBm; ping 5/5; what-if cut B–C: R3 unreachable.

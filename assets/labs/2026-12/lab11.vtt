@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:24.459 --> 00:00:43.372
+Scenario: CE-A (AS 65001) at ROADM-1 and CE-B (AS 65002) at ROADM-2 plug grey 100GbE optics into the TP-100G client ports and peer eBGP over the /31 on that link.
+
+00:00:43.372 --> 00:01:08.526
+Step 1: Import the LAB-01 file. Drag two Router nodes, one under each ROADM, and draw a connection from each router to its ROADM. Lumina patches the 100G-LR4 into the TP-100G client port.
+
+00:01:08.526 --> 00:01:33.534
+Step 2: Open the first router, set Hostname to CE-A, click Auto-address all routers and save. The second becomes CE-B. Simulate: the IP link is up.
+
+00:01:33.534 --> 00:02:04.408
+Step 3: Open CE-A → Routing: Static routes only, BGP Enabled, local AS 65001, Add neighbour 10.255.0.1, remote AS 65002, description CE-B over 100G wavelength. Save.
+
+00:02:04.408 --> 00:02:34.048
+Step 4: Open CE-B and do the same with local AS 65002 and neighbour 10.255.0.0, remote AS 65001. Save.
+
+00:02:34.048 --> 00:02:54.881
+Step 5: Simulate and open CE-A → Routing: B 10.0.0.2/32 [20/1] via 10.255.0.1 (eBGP), and the BGP summary shows neighbour 10.255.0.1 up with 1 prefix.
+
+00:02:54.881 --> 00:03:05.452
+Step 6: The simulator already behaves like the real thing: a fiber cut puts the session in Active and withdraws the route. Next: real routers.
+
+00:03:05.452 --> 00:03:14.381
+Step 7: Click the Routers status in the bottom bar: Docker reachable and the FRR image. Click Start real routers.
+
+00:03:14.381 --> 00:03:40.132
+Step 8: After about a minute the panel shows running: one container per router, 1 of 1 links up. The router dialogs now carry the Real FRR router badge.
+
+00:03:40.132 --> 00:03:48.847
+Step 9: Simulate once more so the containers follow the optical state, and wait about 10 seconds for BGP to come up.
+
+00:03:48.847 --> 00:04:06.582
+Step 10: Open CE-A → Routing → FRR console → show bgp summary: neighbour 10.255.0.1, AS 65002, State/PfxRcd 1.
+
+00:04:06.582 --> 00:04:20.610
+Step 11: show ip route bgp: B>* 10.0.0.2/32 [20/0] via 10.255.0.1, Hu0-0-0-0.
+
+00:04:20.610 --> 00:04:34.830
+Step 12: show running-config: the configuration Lumina generated from the dialog.
+
+00:04:34.830 --> 00:04:50.308
+Step 13: Ping and traceroute → 10.0.0.2 → Ping: 5 of 5 replies from CE-B's loopback, run inside the CE-A container. Reachable only because BGP learned it.
+
+00:04:50.308 --> 00:05:09.977
+Step 14: Break it: Faults → Fiber cut → ROADM-1 ↔ ROADM-2, both fibers (80km) → Inject Fault, then Simulate: the wavelength and both router links turn red.
+
+00:05:09.977 --> 00:05:27.635
+Step 15: CE-A → FRR console → show bgp summary: the neighbour is Active, PfxSnt 0, the route is gone. BGP dropped at once when the client laser went off.
+
+00:05:27.635 --> 00:05:41.943
+Step 16: Ping 10.0.0.2 again: not reachable from CE-A, with the chain: router link down, loss of signal from the transponder, optical service down, fiber cut.
+
+00:05:41.943 --> 00:06:10.220
+Step 17: Faults → Repair all faults, Simulate, wait about 15 seconds and run show bgp summary again: Established, PfxRcd 1, timer restarted.
+
+00:06:10.220 --> 00:06:16.062
+Step 18: Click Stop lab in the Routers panel when you finish.

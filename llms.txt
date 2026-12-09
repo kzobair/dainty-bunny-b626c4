@@ -16,7 +16,7 @@ Product category: DWDM simulator and optical network planning software
 - Models coherent pluggables (with a mode advisor), open line systems with alien wavelengths, and point-to-multipoint coherent.
 - Injects twelve fault types and shows correlated alarms, an event log, G.709 trail trace and coherent telemetry.
 - Adds routers with OSPF, BGP, ping and traceroute (optionally real FRRouting in Docker); routers patch onto a shelf by dragging.
-- Includes an in-app Lab guide of 11 step-by-step labs with start and finished project files.
+- Includes an in-app Lab guide of 11 step-by-step labs with start and finished project files. Every lab also has a narrated video walkthrough with step captions at https://luminadwdmsim.net/labs.html.
 - Has a Help button: Help centre with a five-step Getting started walkthrough, Ask Lumina (offline answers from the manuals, no AI service), toolbar guide, manuals and help on every panel.
 
 ## Intended users

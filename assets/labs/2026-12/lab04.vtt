@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:18.123 --> 00:00:30.444
+Scenario: a metro hub at Site A and four sites around a ring (60, 80, 95, 45 and 70 km). Each site needs 2 × 100G to the hub.
+
+00:00:30.444 --> 00:00:48.760
+Step 1: Open Network Wizard and choose Ring. Name the five sites Site A to Site E.
+
+00:00:48.760 --> 00:01:02.574
+Keep the demands (Site A to each site, 2 wavelengths, 100G-DP-QPSK), 100 GHz and 40 channels. Set Protection to None and keep CDC add/drop on.
+
+00:01:02.574 --> 00:01:15.855
+Step 2: Click Generate Design: each 2-degree ROADM with its degrees and pre-amp gains, and the wavelength plan. Services up 8/8, worst margin 17.91 dB.
+
+00:01:15.855 --> 00:01:25.770
+Step 3: Click Apply to Canvas and press Simulate. The wizard uses the link lengths from the scenario.
+
+00:01:25.770 --> 00:01:37.472
+Step 4: Open Site A. A ROADM-MD shelf has one block of cards per degree and a degree table: South-West towards Site E and South-East towards Site B.
+
+00:01:37.472 --> 00:01:42.481
+Step 5: Open Services: 8 services, all up.
+
+00:01:42.481 --> 00:02:11.170
+Step 6: New service: name Site B – Site D 200G, A-end Site B, Z-end Site D, operational mode 200G-DP-16QAM. Leave the channel empty and click Find routes.
+
+00:02:11.170 --> 00:02:24.408
+First route: Site B → Site C → Site D, 175 km, 2 hops, 43 wavelengths free end to end. Click Use C1, select that route and Create service.
+
+00:02:24.408 --> 00:02:39.288
+Step 7: Simulate. The new service is up with 8.5 dB margin: 16QAM needs 19.5 dB OSNR instead of 12.5 dB for QPSK.
+
+00:02:39.288 --> 00:03:06.191
+Step 8: Break it: create another service Conflict test B–C, Site B to Site C, channel 3, already used by Site A – Site C C3 #1 on that fiber.
+
+00:03:06.191 --> 00:03:18.704
+Step 9: Simulate and open Services. Both channel-3 services are Down: Spectrum overlaps another service at Site B → Site C, and the margin goes negative.
+
+00:03:18.704 --> 00:03:30.753
+Delete the test service and simulate again.
+
+00:03:30.753 --> 00:03:50.306
+Verify: Wizard services 8/8 up (worst margin about 17.9 dB); Site B – Site D 200G on C1: OSNR 28.0 dB, margin 8.5 dB, CD 3,113 ps/nm.

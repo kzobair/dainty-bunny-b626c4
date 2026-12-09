@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:17.355 --> 00:00:32.428
+Scenario: the LAB-04 ring is run as Metro OLS (Vendor X), flex grid with flat-top WSS filters, accepting aliens at −10 to 0 dBm and levelling every channel.
+
+00:00:32.428 --> 00:00:46.736
+Step 1: Import the LAB-04 file. Open Open line systems and alien wavelengths and click New line system.
+
+00:00:46.736 --> 00:01:23.039
+Name Metro OLS (Vendor X), vendor Vendor X, ROADM line, Flex grid, 12.5 GHz steps, Flat-top (WSS), window -10 to 0 dBm, Any slot, Levelled by the WSS, members Site A to Site E.
+
+00:01:23.039 --> 00:02:08.029
+Step 2: New service: Router B–E 400G ZR+ (alien), Site B to Site E, line port Node (no specific port) (the light comes from a router), channel 30, 400G-ZR+, launch -8, ownership Alien.
+
+00:02:08.029 --> 00:02:51.160
+Step 3: Add Vendor Y 400G A–C (hot): Site A to Site C, channel 34, 400G-ZR+, launch 4, ownership Alien.
+
+00:02:51.160 --> 00:03:01.411
+Step 4: Simulate and open the line system panel: 11 channels, 9 native and 2 alien, 0 refused, with the occupied spectrum.
+
+00:03:01.411 --> 00:03:14.521
+Step 5: Scroll to the Channels table: admission result, power in and out of the line, and what the host optic sees at the far end (OSNR, Q margin, pre-FEC BER).
+
+00:03:14.521 --> 00:03:21.449
+Step 6: Services: 11 of 11 up, the two aliens marked "alien".
+
+00:03:21.449 --> 00:04:11.246
+Step 7: Break it: add Router A–B 800G ZR+ (alien, 75 GHz slot): Site A to Site B, channel 38, 800G-ZR+, launch -8, Alien, Slot width 75 GHz. 800G needs about 150 GHz.
+
+00:04:11.246 --> 00:04:23.439
+Step 8: Simulate and open the line system panel: 12 channels, 3 alien, 1 refused. The 800G row: Signal wider than its slot, the laser stays dark.
+
+00:04:23.439 --> 00:04:41.392
+Step 9: The Vendor Y row shows the levelling: in +4.0 dBm, out −7.0 dBm. The router alien at −8 dBm goes in at −8.0 and out at −8.1 dBm.
+
+00:04:41.392 --> 00:04:51.792
+Step 10: Alarms and events: one major root alarm, PROVISIONING_ERROR: signal is wider than the slot at Site A. Services 11/12.
+
+00:04:51.792 --> 00:05:10.513
+Verify: Router B–E up at −8.1 dBm, OSNR 29.7 dB; Vendor Y up and levelled at −7.0 dBm; 800G refused; line system 12 channels, 9 native, 3 alien, 1 refused.

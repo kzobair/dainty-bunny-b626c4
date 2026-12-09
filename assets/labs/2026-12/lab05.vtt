@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:20.299 --> 00:00:31.127
+Scenario: six sites in a mesh. The hub (Site A) has 2 × 100G to every site, each 1+1 protected on a fiber-disjoint route.
+
+00:00:31.127 --> 00:01:02.056
+Step 1: Network Wizard → Mesh. Name the sites Site A to Site F, keep the demands and set Protection to 1+1 on a fiber-disjoint route (same wavelength).
+
+00:01:02.056 --> 00:01:13.587
+Step 2: Generate Design. Every ROADM is 3-degree. For Site A – Site B C1 the protect route is Site A → Site D → Site E → Site B.
+
+00:01:13.587 --> 00:01:23.471
+Step 3: Apply to Canvas and Simulate: 10 services up.
+
+00:01:23.471 --> 00:02:00.763
+Step 4: Services → New service: Site C – Site E 100G (restorable), Site C to Site E, channel 11. Turn on Restoration and create it. Simulate: 11 up.
+
+00:02:00.763 --> 00:02:18.865
+Step 5: Open Timing, pick Site A – Site B C1 #1 · protected (working 60 km, protect 185 km). Keep SNCP: 10 ms detection, 5 ms signalling per hop, 20 ms switching.
+
+00:02:18.865 --> 00:02:31.463
+Step 6: Run the analysis: 35 ms total, inside the 50 ms carrier-grade target, broken down into detection, signalling, switching and stabilisation.
+
+00:02:31.463 --> 00:02:53.832
+Step 7: Open Protection (ASON), load Site A – Site B C1 #1 and run: working −7 dBm / OSNR 35.2 dB, protect −7 dBm / 29.4 dB, GMPLS rerouting 1,745.78 ms.
+
+00:02:53.832 --> 00:03:08.433
+Step 8: Break it: Faults → Fiber cut → Site A ↔ Site B, both fibers (60km) → Inject Fault. Nothing goes down; four services switch to protect.
+
+00:03:08.433 --> 00:03:17.468
+Recommendation: REPAIR. Traffic survived on the protect routes, but those four services have no protection against a second fault.
+
+00:03:17.468 --> 00:03:23.723
+Step 9: Simulate. The cut fiber turns red on the canvas.
+
+00:03:23.723 --> 00:03:36.662
+Step 10: Services: 11 of 11 still up. The four affected services say "on protect", margin 16.6 dB instead of 22.3 dB (longer route).
+
+00:03:36.662 --> 00:03:48.706
+Step 11: Alarms and events: 2 root alarms (fiber cut on each direction of Site A–Site B), 4 correlated alarms folded under them, 4 services on protect.
+
+00:03:48.706 --> 00:03:57.058
+Step 12: Click Event log. Each protection switch is logged ("switched working → protect") with the alarms raised.
+
+00:03:57.058 --> 00:04:06.776
+Step 13: Open Trail trace (SAPI/DAPI). Services on protect still show Match: the trace travels with the signal.
+
+00:04:06.776 --> 00:04:30.371
+Step 14: Faults → Repair all faults, then inject Fiber cut on Site B ↔ Site E, both fibers (85km). Only the restorable service uses that fiber.
+
+00:04:30.371 --> 00:04:41.241
+Step 15: Simulate and open Services. The restorable service is still Up (19.1 dB margin) and marked restored · rerouted.
+
+00:04:41.241 --> 00:04:51.663
+Step 16: Click the eye icon on that row: it now runs Site C → Site F → Site E instead of Site C → Site B → Site E.
+
+00:04:51.663 --> 00:05:00.603
+Step 17: The event log shows the cut and the loss of signal on Site B → Site E and Site E → Site B.
+
+00:05:00.603 --> 00:05:20.668
+Verify: Before faults 11/11 up; SNCP 35 ms; ASON 1,745.78 ms; A–B cut: 11/11 up, 4 on protect; B–E cut: restorable service up on C → F → E. Repair all faults when done.

@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:25.633 --> 00:00:38.977
+Scenario: the enterprise customer watches its wavelength Site A – Site C C3 #1 (Site A → Site B → Site C, 140 km) on the LAB-04 ring.
+
+00:00:38.977 --> 00:00:52.986
+Step 1: Import the LAB-04 file and Simulate. In the Signal Analyzer click OSNR (Per-Node): the OSNR each site launches and the worst it receives.
+
+00:00:52.986 --> 00:01:03.430
+OSNR (Per-Channel) shows one bar per channel with a red dash at the OSNR its mode needs; Warnings lists anything close to a limit.
+
+00:01:03.430 --> 00:01:16.390
+Step 2: Open Channel inventory: 18 channels (9 services, both directions), 18 up, 0 trace mismatches, 10 spans in use. One row per channel and direction.
+
+00:01:16.390 --> 00:01:36.754
+Step 3: Type Site C C3 and click the A to Z row: RX −7.0 dBm, OSNR 30.4 dB (needs 12.5), margin 17.9 dB, CD 2,478 ps/nm, trace Match.
+
+00:01:36.754 --> 00:01:43.474
+Click By span to see which channels ride each fiber: Site A–Site B carries C1 to C4.
+
+00:01:43.474 --> 00:01:59.216
+Step 4: Open Optical spectrum analyser, node Site C, port Line in from Site B: C3 and C4 (dropped here) and C1 (express to Site D), all at 0.0 dBm after the pre-amp.
+
+00:01:59.216 --> 00:02:09.936
+Step 5: The channel table under the trace lists each lambda: frequency, wavelength, service, mode, power, OSNR, ASE and NLI.
+
+00:02:09.936 --> 00:02:33.841
+Step 6: Open Coherent telemetry and pick Site C, Site A – Site C C3 #1. Counters: RX −7.00 dBm, OSNR 30.37 dB, CD 2,478 ps/nm, pre-FEC BER, Q-margin 12.38 dB, with thresholds.
+
+00:02:33.841 --> 00:02:41.255
+Step 7: CLI view shows the same values the way a router or transponder CLI prints them.
+
+00:02:41.255 --> 00:03:00.968
+Step 8: Watch a degradation: slow fault Excess noise on a fiber of the route, where Site A → Site B · Site A–Site B A, ramp 60 s, strength 3, then Run.
+
+00:03:00.968 --> 00:03:13.075
+OSNR, pre-FEC BER and Q-margin over the minute: degraded at 48 s, link down at 50 s, with the alarms in the order they were raised.
+
+00:03:13.075 --> 00:03:22.894
+Step 9: Open the trail trace monitor: Tools → type trace → Trail trace monitor. All 18 receivers say Match.
+
+00:03:22.894 --> 00:03:38.372
+Step 10: Click the row Site A – Site C C3 #1, A to Z: sent, received and expected SAPI and DAPI with raw bytes, detection mode and the action on mismatch (insert ODU-AIS).
+
+00:03:38.372 --> 00:03:46.368
+Step 11: Break it: in Settings, change Expected DAPI to SITE-X and click Save trace.
+
+00:03:46.368 --> 00:03:56.598
+Step 12: Simulate and open the trace monitor again. The row is Mismatch (TIM), with the expected DAPI SITE-X in red.
+
+00:03:56.598 --> 00:04:09.410
+Step 13: Alarms and events: one major root alarm ODU_TIM at Site C RX (DAPI differs; ODU-AIS inserted). Services 8/9.
+
+00:04:09.410 --> 00:04:22.690
+Step 14: Services: Site A – Site C C3 #1 is Down with cause "Trail trace mismatch (TIM)", although its optical margin is still 17.9 dB.
+
+00:04:22.690 --> 00:04:34.435
+Step 15: Channel inventory, filter Down: one row, C3 A to Z, with the TIM chip; RX, OSNR and margin unchanged. Z to A stays up.
+
+00:04:34.435 --> 00:04:54.056
+Step 16: Click the red TIM chip: the trace monitor opens on that trail. Set the expected DAPI back to Site C (or Expect what is received), Save trace and simulate.
+
+00:04:54.056 --> 00:05:14.867
+Verify: C3 #1: RX −7.0 dBm, OSNR 30.4 dB, margin 17.9 dB; ramp degraded at 48 s, down at 50 s; wrong expected DAPI gives ODU_TIM and a service down with good optics.

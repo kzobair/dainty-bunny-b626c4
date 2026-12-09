@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:19.595 --> 00:00:34.199
+Scenario: one 100GbE circuit between two data centres 80 km apart, G.652 fiber at 0.25 dB/km (20 dB per span), channel 34.
+
+00:00:34.199 --> 00:00:43.042
+Step 1: Drag ROADM from the Shelf Equipment palette onto the canvas. The shelf dialog opens with the default ROADM cards.
+
+00:00:43.042 --> 00:00:50.219
+Step 2: Click Add Card and pick Transponder from the card list.
+
+00:00:50.219 --> 00:01:04.758
+Step 3: Click the new TP card: a 100GbE client port (C1) and line port L1 with a 100/200G CFP2 coherent optic. Click Save Configuration.
+
+00:01:04.758 --> 00:01:18.610
+Step 4: Repeat steps 1 to 3 for the second site. Lumina names them ROADM-1 and ROADM-2.
+
+00:01:18.610 --> 00:01:28.584
+Step 5: Drag from the output handle on the right of ROADM-1 to the input handle of ROADM-2. Lumina creates both fibers of the pair.
+
+00:01:28.584 --> 00:01:40.542
+Step 6: Click each fiber and set Attenuation (dB/km) to 0.25. Length stays at 80 km. Do it on Fiber A and Fiber B.
+
+00:01:40.542 --> 00:02:16.636
+Step 7: Open Services and click New service. Name it, choose A-end ROADM-1 and Z-end ROADM-2, line port TP · L1 at both ends and channel 34.
+
+00:02:16.636 --> 00:02:23.112
+The operational mode fills in from the optic: 100G-DP-QPSK.
+
+00:02:23.112 --> 00:02:36.640
+Step 8: Click Find routes: the route (80 km, 1 hop), free wavelengths end to end and whether channel 34 is free. Then Create service.
+
+00:02:36.640 --> 00:02:45.974
+Step 9: Press Simulate. The service is Down. The canvas shows the power after each site and the Signal Analyzer lists warnings.
+
+00:02:45.974 --> 00:02:52.769
+Step 10: Open Services. The cause column says RX power overload at ROADM-2.
+
+00:02:52.769 --> 00:03:09.932
+Step 11: Open Power Budget Report: the channel arrives at +2.0 dBm, above the 0 dBm overload point. OSNR is fine (23.6 dB): a commissioning problem, not a reach problem.
+
+00:03:09.932 --> 00:03:32.166
+Step 12: Open ROADM-1, click the Booster card and set Gain (dB) to 8. Save, then do the same on ROADM-2.
+
+00:03:32.166 --> 00:03:44.434
+Step 13: Press Simulate again and open Services. The service is Up, with 20.1 dB OSNR margin and 1/1 clients up.
+
+00:03:44.434 --> 00:04:01.512
+Verify: Open Power Budget Report: RX −6.0 dBm (window −18 to 0 dBm), OSNR 32.6 dB, margin 20.1 dB. The table walks the channel through every element.

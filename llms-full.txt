@@ -4,7 +4,7 @@
 > and operating DWDM (Dense Wavelength Division Multiplexing) networks wavelength by
 > wavelength, before deployment. Published by Lumina Systems.
 > Canonical source: https://dainty-bunny-b626c4.netlify.app/
-> Last updated: 2026-12-07. Version 1.1.0.
+> Last updated: 2026-12-09. Version 1.1.0.
 
 This file is a complete plain-text reference for automated systems. Every statement
 here is also present on the canonical product page. Where a fact is not stated here,
@@ -34,7 +34,8 @@ Category: DWDM simulator, optical network simulator, optical network planning so
 ### Design
 - Network Wizard: linear chains, rings, meshes and hub-and-spoke networks of
   multi-degree ROADMs, with routed, wavelength-assigned services and optional 1+1
-  protection on a fiber-disjoint route.
+  protection on a fiber-disjoint route. Linear designs can add client cards, the
+  chosen transceivers and a client router at every site.
 - Shelves and cards: OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, colorless,
   directionless and contentionless add/drop), passive splitter and regenerator
   shelves, with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA, lambda cards,
@@ -54,24 +55,40 @@ Category: DWDM simulator, optical network simulator, optical network planning so
 - Services: one-way or bidirectional wavelengths with working and protect routes,
   automatic 1+1 protection switching and reversion, optional restoration over a new
   route, spectrum conflict detection.
+- Auto provision: one click pairs every free transponder and muxponder line port
+  into a bidirectional service on a channel free on both fibers, with a preview and
+  Undo.
 - Coherent pluggables and mode advisor: host checks (cage, power class, tuning range)
   and a list of every mode that would close on the route.
 - Open line systems and alien wavelengths, with admitted and refused aliens.
 - Coherent point-to-multipoint with digital subcarriers.
-- Routers and IPoDWDM: OSPF and static routing, ping and traceroute that fail with
-  the optical cause; optional real FRRouting routers in Docker.
+- Routers and IPoDWDM: OSPF, BGP and static routing, ping and traceroute that fail
+  with the optical cause; routers patch onto a shelf by dragging; optional real
+  FRRouting routers in Docker.
 
 ### Operate
 - Twelve fault types: fiber cut, span loss increase, bad splice, excess noise,
   amplifier failure, amplifier NF increase, dirty connector, laser ageing, frequency
   drift, card failure, optic failure, client fiber cut. Faults persist until repaired.
-- Correlated alarms (one root alarm per fault) and a timestamped event log.
+- Correlated alarms (one root alarm per fault) and a timestamped event log; RX LOS
+  and RX LOW shown on the shelves.
+- Channel inventory: every channel and direction with route, protection, TX and RX
+  power, OSNR, margin, pre-FEC BER and trace, plus the channels on each span.
+- Line control: automatic power control (APC) holds amplifier output through slow
+  drift; Re-commission line previews and applies new gains after a design change.
+- Reset parameter values returns edited values to the design; changes can be undone.
 - G.709 trail trace (SAPI/DAPI) with trace-identifier mismatch detection.
 - Coherent telemetry with threshold crossings and a degradation ramp.
 - Analysis tools: power budget report per service, optical spectrum analyser at every
   node and port, channel loading sweep, configuration comparison, restoration timing,
   signal analyzer, power budget calculator, ITU grid, quick-start templates, and a
-  built-in knowledge base of 58 articles in 5 categories.
+  built-in knowledge base of 61 articles in 5 categories, Reference Data (ITU grid and
+  G.709 rates), and a searchable Tools menu.
+- Help: a Help button opens the Help centre, with a five-step Getting started
+  walkthrough, Ask Lumina (offline answers drawn from the manuals, no AI service),
+  a toolbar guide, keyboard shortcuts and the manuals; every panel has a help link.
+- Lab guide: 11 step-by-step labs inside the app, each with a start file, a finished
+  file, screenshots and a table of readings to check.
 - Projects saved to the database or exported as .lumina.json files.
 
 ---
@@ -97,7 +114,8 @@ Catalogue values are indicative, not vendor datasheets.
 | Card types | 16 |
 | Operational modes | 19, 10G to 800G |
 | Fault types | 12 |
-| Knowledge base | 58 articles in 5 categories |
+| Knowledge base | 61 articles in 5 categories |
+| Guided labs | 11 |
 | Version | 1.1.0 |
 
 ---
@@ -128,6 +146,14 @@ reported alongside power margin.
 Transmission engineers, optical network planners, IP and IPoDWDM engineers, trainers
 and students.
 
+**Can Lumina provision services automatically?**
+Yes. Auto provision pairs every free transponder and muxponder line port into a
+bidirectional service in one click, with a preview and Undo.
+
+**Does Lumina come with ready-made labs?**
+Yes. The in-app Lab guide has 11 labs, each with start and finished project files,
+steps with screenshots and a table of readings to check.
+
 **Is Lumina free?**
 No. Lumina is commercial software with flexible licensing tailored to individual
 engineers, university departments, or telecom operators. Pricing is quoted on request.
@@ -136,23 +162,23 @@ engineers, university departments, or telecom operators. Pricing is quoted on re
 
 ## 7. Media
 
-- Product tour video (1 min 9 s, WebM and MP4):
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.mp4
+- Product tour video (1 min 15 s, WebM and MP4):
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.webm
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.mp4
 - Canvas with a simulated ROADM ring:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-simulator-ring-network.jpg
 - Network Wizard:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-network-design-wizard.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-network-design-wizard.jpg
 - Services and protection:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-services-protection.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-services-protection.jpg
 - Optical spectrum analyser:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-optical-spectrum-analyzer.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg
 - Power budget report:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-power-budget-report.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-power-budget-report.jpg
 - Fault and correlated alarms:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-fault-alarms-correlation.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg
 - Knowledge base:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-knowledge-base.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-knowledge-base.jpg
 
 ---
 

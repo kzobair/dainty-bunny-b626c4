@@ -26,14 +26,14 @@
   ],
   "screenshots": [
     {
-      "src": "/assets/screens/dwdm-simulator-ring-network.jpg",
+      "src": "/assets/screens/2026-12/dwdm-simulator-ring-network.jpg",
       "sizes": "1440x900",
       "type": "image/jpeg",
       "form_factor": "wide",
       "label": "Lumina canvas with a simulated five-site ROADM ring"
     },
     {
-      "src": "/assets/screens/dwdm-optical-spectrum-analyzer.jpg",
+      "src": "/assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg",
       "sizes": "1440x900",
       "type": "image/jpeg",
       "form_factor": "wide",

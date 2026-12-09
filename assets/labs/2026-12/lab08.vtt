@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:16.523 --> 00:00:31.084
+Scenario: one 400G hub signal made of 16 × 25G subcarriers, broadcast by a 1:4 splitter. Each leaf (Campus, Tower, Hospital, Factory) tunes to its own 4 subcarriers.
+
+00:00:31.084 --> 00:00:45.225
+Step 1: Import p2mp-demo.lumina.json and Simulate. The canvas shows the hub, the splitter and the four leaves with their received power.
+
+00:00:45.225 --> 00:00:57.380
+Step 2: Open Hub DC and click the HUB-MXP card: four 100GbE clients, each mapped to 4 of the 16 subcarriers.
+
+00:00:57.380 --> 00:01:06.927
+Step 3: Open Services. One row, Hub DC 400G to 4 leaves, point-to-multipoint, Up, 4/4 clients.
+
+00:01:06.927 --> 00:01:21.723
+Step 4: Click the pencil on that row. The P2MP editor shows the mode (16 subcarriers × 25G, 75 GHz slot), the channel and a colour bar of which leaf owns which subcarrier.
+
+00:01:21.723 --> 00:01:33.254
+Step 5: Scroll down to the leaves: node, line port, subcarriers, first subcarrier and launch power. Re-pack reassigns; Add leaf adds a site. Close without saving.
+
+00:01:33.254 --> 00:01:50.969
+Step 6: Break it: Faults → Fiber cut → Street cabinet splitter ↔ Leaf D (Factory), both fibers → Inject Fault. The hub raises P2MP_LEAF_LOS for subcarriers 12-15.
+
+00:01:50.969 --> 00:02:02.308
+Step 7: Simulate and open Services: Degraded, 3/4 clients up, cause "A point-to-multipoint leaf is down". Campus, Tower and Hospital keep running.
+
+00:02:02.308 --> 00:02:19.322
+Verify: Leaves A and D carry the edge subcarriers of the 75 GHz slot, so they pay a filter penalty (margin 5.3 and 4.7 dB) against B and C (9.1 and 8.9 dB). Repair all faults when done.

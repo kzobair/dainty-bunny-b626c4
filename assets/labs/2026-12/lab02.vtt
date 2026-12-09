@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:19.723 --> 00:00:32.108
+Scenario: 360 km between two cities, three in-line amplifier huts, 90 km spans, 40 × 100G on the 100 GHz grid.
+
+00:00:32.108 --> 00:00:45.661
+Step 1: Open Quick-start templates, choose Linear, set Sites to 5 and Span length (km) to 90.
+
+00:00:45.661 --> 00:00:56.232
+The preview shows 5 sites, 8 fibers, 40 services, 40 up, worst OSNR 24.14 dB. Click Apply to canvas.
+
+00:00:56.232 --> 00:01:02.921
+Step 2: Press Simulate. The Signal Analyzer at the bottom shows the power after each site.
+
+00:01:02.921 --> 00:01:13.770
+Step 3: Click the OSNR (Per-Channel) tab: all 40 channels are green, each above the red dash that marks the OSNR its mode needs.
+
+00:01:13.770 --> 00:01:26.631
+Step 4: Open Optical spectrum analyser. Pick node OTM-5, port Line in from OLA-4, 0.1 nm resolution bandwidth.
+
+00:01:26.631 --> 00:01:41.938
+40 lit channels, 16.19 dBm total, worst OSNR 24.1 dB and 1.5 dB tilt: stimulated Raman scattering moves power from the blue to the red channels.
+
+00:01:41.938 --> 00:02:03.639
+Step 5: Open Channel loading, tab On this network, and click Run sweep. Lumina lights 1, 2, 4 … 40 channels and simulates each step.
+
+00:02:03.639 --> 00:02:15.554
+Worst margin falls from 12.4 dB with one channel to 11.6 dB at full load, because nonlinear noise and SRS grow with total power.
+
+00:02:15.554 --> 00:02:25.815
+Step 6: Open Compare, type As commissioned (90 km spans) and click Add. This stores the current results.
+
+00:02:25.815 --> 00:02:45.462
+Step 7: Age span 2: click each fiber between OLA-2 and OLA-3 (Span 2A and Span 2B) and set Attenuation (dB/km) to 0.2533 (+3 dB). Press Simulate.
+
+00:02:45.462 --> 00:02:59.467
+Step 8: Open Compare again, add Span 2 end of life (+3 dB) and click Run comparison.
+
+00:02:59.467 --> 00:03:10.039
+Verify: The recommendation: As commissioned has the most margin. The table compares worst OSNR, margin and services up for both cases.

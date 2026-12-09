@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:22.667 --> 00:00:42.860
+Scenario: data centres at Site B and Site D of the LAB-04 ring. 400ZR was designed for 120 km unamplified links (CD limit 2,400 ps/nm); ZR+ adds stronger FEC and wider CD range.
+
+00:00:42.860 --> 00:00:53.181
+Step 1: Import the LAB-04 file (lab04-roadm-ring.lumina.json) and simulate.
+
+00:00:53.181 --> 00:01:07.811
+Step 2: Open Site B, Add Card → Muxponder, and choose Muxponder 4 × 100G, QSFP-DD line for ZR+. Save, and do the same at Site D.
+
+00:01:07.811 --> 00:01:30.193
+The faceplate shows four QSFP28 100GbE clients and a QSFP-DD line cage with a 400G ZR+ optic.
+
+00:01:30.193 --> 00:02:15.212
+Step 3: Services → New service: DC-B to DC-D 400G, Site B to Site D, line port MXP · L1 at both ends, channel 20, mode 400ZR. Create it.
+
+00:02:15.212 --> 00:02:33.229
+Step 4: Simulate and open Services. The service is Down: Chromatic dispersion beyond DSP limit at Site D: 2,960 ps/nm against 2,400. OSNR is not the problem.
+
+00:02:33.229 --> 00:02:44.477
+Step 5: Open the service (pencil icon) and click Check modes in the Mode advisor. Lumina simulates every mode the optic supports on this route.
+
+00:02:44.477 --> 00:03:04.712
+400G-ZR+ closes with 2.5 dB (recommended); 400ZR fails on CD; 300G DP-8QAM 5.5 dB; 200G DP-QPSK 10.5 dB; 100G 13.9 dB.
+
+00:03:04.712 --> 00:03:22.872
+Step 6: Click Use on the 400G-ZR+ row, save the service and simulate. Services: 10 of 10 up, 4/4 clients up.
+
+00:03:22.872 --> 00:03:39.267
+Step 7: Open the Site B MXP and click the line cage L1: optic 400G ZR+ QSFP-DD, TX range −10 to −6 dBm, power class and the operational mode.
+
+00:03:39.267 --> 00:03:51.823
+Step 8: Alarms and events: two minor TX_POWER_CLAMPED (the optic cannot reach the default 0 dBm launch) and two TCA_PRE_FEC_BER_HIGH warnings.
+
+00:03:51.823 --> 00:04:15.498
+Set Launch power to -6 in the service and simulate: the clamp alarms clear. The pre-FEC BER warnings are threshold crossings; the FEC corrects them.
+
+00:04:15.498 --> 00:04:34.197
+Verify: 400ZR down on CD; 400G-ZR+ up, OSNR 27.4 dB (needs 24 dB), about 2.5 dB margin; other services unchanged; two TCA_PRE_FEC_BER_HIGH warnings.

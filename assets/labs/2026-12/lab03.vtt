@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:19.787 --> 00:00:32.407
+Scenario: the LAB-01 customer also wants ten 10GbE circuits. A muxponder maps 10 × 10GbE (ODU2) into one OTU4 on channel 35.
+
+00:00:32.407 --> 00:00:42.761
+Step 1: Import the LAB-01 file (Project → Import JSON, lab01-point-to-point-100g.lumina.json) and press Simulate.
+
+00:00:42.761 --> 00:00:59.672
+Step 2: Open ROADM-1, Add Card → Muxponder, click the new MXP card and choose card model Muxponder 10 x 10G to 100G. Save, and do the same on ROADM-2.
+
+00:00:59.672 --> 00:01:20.972
+The faceplate shows ten SFP+ client cages (C1 to C10, 10GBASE-LR) and the line port L1.
+
+00:01:20.972 --> 00:01:55.803
+Step 3: Services → New service: name ROADM-1 to ROADM-2 10x10GbE MXP, A-end ROADM-1, Z-end ROADM-2, line port MXP · L1 at both ends, channel 35. Create it.
+
+00:01:55.803 --> 00:02:06.438
+Shortcut: Auto provision in Services creates the same bidirectional service in one click, with a preview and Undo. Here we do it by hand to see each field.
+
+00:02:06.438 --> 00:02:16.189
+Step 4: Simulate and open Services. Both services are up. The MXP row shows 10 / 10 clients up.
+
+00:02:16.189 --> 00:02:23.880
+Step 5: Open ROADM-1 and click the MXP card. Every client port has a green LED.
+
+00:02:23.880 --> 00:02:40.681
+Step 6: Click client cage C3: client signal (10GbE), optic (10GBASE-LR SFP+), patch loss, power received from the client (−4.85 dBm) and the ODU mapping (ODU2e).
+
+00:02:40.681 --> 00:02:52.417
+Step 7: Break it: open Faults, choose Client fiber cut, location ROADM-1 slot 7 MXP C3, and click Inject Fault.
+
+00:02:52.417 --> 00:03:01.580
+The impact summary shows one root alarm: loss of signal from the client equipment on that port. The wavelength itself is not affected.
+
+00:03:01.580 --> 00:03:15.245
+Step 8: Simulate, then open Alarms and events: one critical root alarm, CLIENT_LOS on ROADM-1 slot 7 MXP C3, with one correlated alarm folded under it.
+
+00:03:15.245 --> 00:03:28.440
+Step 9: Open ROADM-2 and click its MXP. Client C3 at the far end is red: ODU-AIS in that tributary makes the far-end card shut its client laser.
+
+00:03:28.440 --> 00:03:41.572
+Verify: Services 2/2 up, MXP clients 9/10, CLIENT_LOS at ROADM-1 C3, far-end C3 laser off. Repair all faults in the Faults panel when you are done.

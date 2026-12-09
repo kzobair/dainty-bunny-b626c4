@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab video walkthroughs | Lumina DWDM Simulator</title>
+    <meta name="description" content="Eleven video walkthroughs of the Lumina DWDM Simulator lab guide, from a point-to-point 100G link to ROADM rings, protection, ZR+ optics, alien wavelengths, P2MP, monitoring, IP over DWDM and client BGP on real FRR routers.">
+    <meta name="robots" content="index, follow, max-video-preview:-1">
+    <meta name="theme-color" content="#0369a1">
+    <link rel="canonical" href="https://luminadwdmsim.net/labs.html">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lumina lab video walkthroughs">
+    <meta property="og:description" content="Eleven hands-on DWDM labs, recorded step by step in the Lumina DWDM Simulator.">
+    <meta property="og:url" content="https://luminadwdmsim.net/labs.html">
+    <meta property="og:image" content="https://luminadwdmsim.net/assets/labs/2026-12/lab04.jpg">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Lumina lab video walkthroughs", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "VideoObject", "name": "Lumina LAB-01: Point-to-point 100G, built by hand", "description": "Two ROADM sites, one fiber pair and a 100G transponder at each end, built from an empty canvas. The first simulation shows a receiver overload; commissioning the boosters brings the service up with 20 dB of margin.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab01.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab01.mp4", "uploadDate": "2026-12-09", "duration": "PT4M22S"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "VideoObject", "name": "Lumina LAB-02: Long-haul line with in-line amplifiers", "description": "A 360 km, 40-channel line from a quick-start template: per-channel OSNR, the optical spectrum with Raman tilt, a channel loading sweep and a comparison with an aged span.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab02.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab02.mp4", "uploadDate": "2026-12-09", "duration": "PT3M34S"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "VideoObject", "name": "Lumina LAB-03: Client services over transponder and muxponder", "description": "A 10 × 10GbE muxponder on its own wavelength, client ports and optics, then a client fiber cut followed from the near-end port to the dark far-end client.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab03.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab03.mp4", "uploadDate": "2026-12-09", "duration": "PT4M1S"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "VideoObject", "name": "Lumina LAB-04: Metro ROADM ring", "description": "A five-site ROADM ring designed from demands with the Network Wizard, a look inside a multi-degree ROADM, a 200G service on a proposed route and channel, and a spectrum conflict.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab04.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab04.mp4", "uploadDate": "2026-12-09", "duration": "PT4M13S"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "VideoObject", "name": "Lumina LAB-05: Mesh with 1+1 protection and restoration", "description": "A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab05.mp4", "uploadDate": "2026-12-09", "duration": "PT5M44S"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "VideoObject", "name": "Lumina LAB-06: 400ZR vs 400G ZR+ and the mode advisor", "description": "4 × 100GbE on one 400G QSFP-DD pluggable: why 400ZR fails on chromatic dispersion over 175 km, and how the mode advisor picks a mode that closes.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab06.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab06.mp4", "uploadDate": "2026-12-09", "duration": "PT5M0S"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "VideoObject", "name": "Lumina LAB-07: Open line system and alien wavelengths", "description": "The ring as a vendor-owned open line system: one alien admitted, one hot alien levelled by the WSS, and an 800G signal refused because it is wider than its slot.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab07.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab07.mp4", "uploadDate": "2026-12-09", "duration": "PT5M32S"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "VideoObject", "name": "Lumina LAB-08: Coherent point-to-multipoint", "description": "One 400G hub optic with 16 digital subcarriers feeds four leaves over a passive splitter; a cut on one branch takes down only that leaf.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab08.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab08.mp4", "uploadDate": "2026-12-09", "duration": "PT2M37S"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "VideoObject", "name": "Lumina LAB-09: Monitoring: inventory, OSNR, lambda power, telemetry and SAPI/DAPI", "description": "The NOC views: channel inventory, OSNR per node and channel, the spectrum, coherent counters during a slow degradation, and a trail trace identifier mismatch.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab09.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab09.mp4", "uploadDate": "2026-12-09", "duration": "PT5M37S"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "VideoObject", "name": "Lumina LAB-10: IP over DWDM: routers, OSPF, ping and traceroute", "description": "Routers on a grey optic into a transponder and on ZR+ pluggables, auto-addressing, OSPF, ping and traceroute, and a what-if fiber cut.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab10.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab10.mp4", "uploadDate": "2026-12-09", "duration": "PT4M39S"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "VideoObject", "name": "Lumina LAB-11: Client eBGP over a DWDM wavelength on real FRR", "description": "Two customer routers peer eBGP over the LAB-01 wavelength on real FRRouting containers: Established, dropped by a fiber cut, back after repair.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab11.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab11.mp4", "uploadDate": "2026-12-09", "duration": "PT6M41S"}}]}</script>
+    <style>
+        :root { --bg:#fbfcfe; --bg-2:#f3f6fb; --card:#fff; --ink:#0b1b2e; --ink-2:#33445c; --muted:#5d6b82; --line:#e3e9f2; --primary:#0369a1;
+            --spectrum: linear-gradient(90deg,#06b6d4,#3b82f6 25%,#8b5cf6 55%,#d946ef 78%,#f59e0b);
+            --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --display:"Sora","Inter",ui-sans-serif,system-ui,sans-serif; }
+        *,*::before,*::after { box-sizing:border-box; }
+        html { scroll-behavior:smooth; scroll-padding-top:84px; }
+        body { margin:0; font-family:var(--font); color:var(--ink-2); background:var(--bg); line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
+        a { color:var(--primary); }
+        h1,h2 { color:var(--ink); font-family:var(--display); letter-spacing:-.02em; line-height:1.15; margin:0; }
+        .container { width:min(1200px,100% - 48px); margin-inline:auto; }
+        .site-nav { position:sticky; top:0; z-index:50; background:rgba(251,252,254,.9); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+        .nav-inner { display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
+        .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-family:var(--display); font-weight:700; font-size:1.3rem; }
+        .brand svg { width:34px; height:34px; }
+        .nav-links a { text-decoration:none; color:var(--ink-2); font-weight:500; padding:8px 12px; border-radius:10px; }
+        .nav-links a:hover { background:var(--bg-2); }
+        .nav-links .nav-cta { background:var(--ink); color:#fff; }
+        header { padding:64px 0 28px; }
+        .eyebrow { font-weight:600; color:var(--primary); letter-spacing:.08em; text-transform:uppercase; font-size:.85rem; margin:0 0 14px; }
+        header h1 { font-size:clamp(2.1rem,4vw,3.1rem); margin-bottom:18px; }
+        header p.lede { max-width:820px; font-size:1.12rem; margin:0 0 10px; }
+        .facts { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 0; padding:0; list-style:none; }
+        .facts li { background:#fff; border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:.92rem; }
+        .lab-index { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:8px 20px; margin:30px 0 8px; padding:20px 24px; background:#fff; border:1px solid var(--line); border-radius:18px; }
+        .lab-index a { text-decoration:none; color:var(--ink-2); font-size:.95rem; padding:4px 0; }
+        .lab-index a b { color:var(--primary); margin-right:6px; }
+        main { padding:20px 0 70px; }
+        .lab { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:34px; align-items:start; background:#fff; border:1px solid var(--line);
+            border-radius:22px; padding:22px; margin:0 0 28px; box-shadow:0 2px 6px rgba(15,35,70,.05),0 18px 48px -18px rgba(15,35,70,.16); }
+        .lab-video video { width:100%; height:auto; display:block; border-radius:14px; border:1px solid var(--line); background:#f3f6fb; }
+        .lab-body { padding:6px 4px; }
+        .lab-meta { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; font-size:.86rem; color:var(--muted); }
+        .lab-meta span { background:var(--bg-2); border-radius:8px; padding:2px 10px; }
+        .lab-meta .lab-code { background:var(--primary); color:#fff; font-weight:600; }
+        .lab h2 { font-size:1.5rem; margin:0 0 12px; }
+        .lab-links { display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.93rem; color:var(--muted); }
+        .note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--primary); border-radius:14px; padding:16px 20px; margin:0 0 30px; }
+        footer { border-top:1px solid var(--line); padding:30px 0; color:var(--muted); font-size:.92rem; }
+        .spectrum { height:4px; background:var(--spectrum); }
+        @media (max-width:900px) { .lab { grid-template-columns:1fr; gap:16px; } .nav-links a:not(.nav-cta) { display:none; } }
+    </style>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Primary">
+        <div class="container nav-inner">
+            <a class="brand" href="/" aria-label="Lumina home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><path d="M9 8v15h14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="23" r="3" fill="#fff"/></svg>Lumina</a>
+            <div class="nav-links">
+                <a href="/#overview">Features</a>
+                <a href="/#product-tour">Product tour</a>
+                <a href="/#faq">FAQ</a>
+                <a href="/#pricing" class="nav-cta">Contact for pricing</a>
+            </div>
+        </div>
+    </nav>
+    <div class="spectrum" aria-hidden="true"></div>
+    <header>
+        <div class="container">
+            <p class="eyebrow">Lumina lab guide</p>
+            <h1>Lab video walkthroughs</h1>
+            <p class="lede">Every lab in Lumina's Lab guide, recorded on the real app step by step. A voice-over reads each step while you watch it happen, and the caption bar under each video shows the step number and the instruction from the written lab, so you can follow along in the app or present a lab without preparing it.</p>
+            <p class="lede">Start and finished project files for each lab ship with Lumina in the in-app <strong>Lab guide</strong>.</p>
+            <ul class="facts"><li>11 labs</li><li>52:05 in total</li><li>Lumina v1.1.0</li><li>Voice-over and step captions</li><li>Real FRRouting routers in LAB-11</li></ul>
+            <nav class="lab-index" aria-label="Labs"><a href="#lab01"><b>LAB-01</b> Point-to-point 100G, built by hand</a>
+<a href="#lab02"><b>LAB-02</b> Long-haul line with in-line amplifiers</a>
+<a href="#lab03"><b>LAB-03</b> Client services over transponder and muxponder</a>
+<a href="#lab04"><b>LAB-04</b> Metro ROADM ring</a>
+<a href="#lab05"><b>LAB-05</b> Mesh with 1+1 protection and restoration</a>
+<a href="#lab06"><b>LAB-06</b> 400ZR vs 400G ZR+ and the mode advisor</a>
+<a href="#lab07"><b>LAB-07</b> Open line system and alien wavelengths</a>
+<a href="#lab08"><b>LAB-08</b> Coherent point-to-multipoint</a>
+<a href="#lab09"><b>LAB-09</b> Monitoring: inventory, OSNR, lambda power, telemetry and SAPI/DAPI</a>
+<a href="#lab10"><b>LAB-10</b> IP over DWDM: routers, OSPF, ping and traceroute</a>
+<a href="#lab11"><b>LAB-11</b> Client eBGP over a DWDM wavelength on real FRR</a></nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <article class="lab" id="lab01">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab01.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab01.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab01.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-01</span><span>Basic</span><span>4:23 min</span><span>13 steps</span></p>
+                    <h2>Point-to-point 100G, built by hand</h2>
+                    <p>Two ROADM sites, one fiber pair and a 100G transponder at each end, built from an empty canvas. The first simulation shows a receiver overload; commissioning the boosters brings the service up with 20 dB of margin.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab01.mp4" download>Download MP4 (10 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-01</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab02">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab02.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab02.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab02.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-02</span><span>Basic</span><span>3:34 min</span><span>8 steps</span></p>
+                    <h2>Long-haul line with in-line amplifiers</h2>
+                    <p>A 360 km, 40-channel line from a quick-start template: per-channel OSNR, the optical spectrum with Raman tilt, a channel loading sweep and a comparison with an aged span.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab02.mp4" download>Download MP4 (8 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-02</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab03">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab03.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab03.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab03.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-03</span><span>Basic</span><span>4:01 min</span><span>9 steps</span></p>
+                    <h2>Client services over transponder and muxponder</h2>
+                    <p>A 10 × 10GbE muxponder on its own wavelength, client ports and optics, then a client fiber cut followed from the near-end port to the dark far-end client.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab03.mp4" download>Download MP4 (9 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-03</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab04">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab04.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab04.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab04.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-04</span><span>Intermediate</span><span>4:13 min</span><span>9 steps</span></p>
+                    <h2>Metro ROADM ring</h2>
+                    <p>A five-site ROADM ring designed from demands with the Network Wizard, a look inside a multi-degree ROADM, a 200G service on a proposed route and channel, and a spectrum conflict.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab04.mp4" download>Download MP4 (10 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-04</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab05">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab05.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab05.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab05.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-05</span><span>Intermediate</span><span>5:44 min</span><span>17 steps</span></p>
+                    <h2>Mesh with 1+1 protection and restoration</h2>
+                    <p>A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab05.mp4" download>Download MP4 (15 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-05</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab06">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab06.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab06.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab06.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-06</span><span>Intermediate</span><span>5:01 min</span><span>8 steps</span></p>
+                    <h2>400ZR vs 400G ZR+ and the mode advisor</h2>
+                    <p>4 × 100GbE on one 400G QSFP-DD pluggable: why 400ZR fails on chromatic dispersion over 175 km, and how the mode advisor picks a mode that closes.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab06.mp4" download>Download MP4 (13 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-06</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab07">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab07.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab07.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab07.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-07</span><span>Advanced</span><span>5:33 min</span><span>10 steps</span></p>
+                    <h2>Open line system and alien wavelengths</h2>
+                    <p>The ring as a vendor-owned open line system: one alien admitted, one hot alien levelled by the WSS, and an 800G signal refused because it is wider than its slot.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab07.mp4" download>Download MP4 (13 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-07</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab08">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab08.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab08.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab08.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-08</span><span>Advanced</span><span>2:38 min</span><span>7 steps</span></p>
+                    <h2>Coherent point-to-multipoint</h2>
+                    <p>One 400G hub optic with 16 digital subcarriers feeds four leaves over a passive splitter; a cut on one branch takes down only that leaf.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab08.mp4" download>Download MP4 (7 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-08</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab09">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab09.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab09.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab09.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-09</span><span>Intermediate</span><span>5:37 min</span><span>16 steps</span></p>
+                    <h2>Monitoring: inventory, OSNR, lambda power, telemetry and SAPI/DAPI</h2>
+                    <p>The NOC views: channel inventory, OSNR per node and channel, the spectrum, coherent counters during a slow degradation, and a trail trace identifier mismatch.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab09.mp4" download>Download MP4 (15 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-09</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab10">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab10.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab10.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab10.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-10</span><span>Advanced</span><span>4:39 min</span><span>13 steps</span></p>
+                    <h2>IP over DWDM: routers, OSPF, ping and traceroute</h2>
+                    <p>Routers on a grey optic into a transponder and on ZR+ pluggables, auto-addressing, OSPF, ping and traceroute, and a what-if fiber cut.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab10.mp4" download>Download MP4 (10 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-10</span></p>
+                </div>
+            </article>
+            <article class="lab" id="lab11">
+                <div class="lab-video">
+                    <video controls preload="none" playsinline poster="assets/labs/2026-12/lab11.jpg" width="1440" height="1012">
+                        <source src="assets/labs/2026-12/lab11.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/labs/2026-12/lab11.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+                <div class="lab-body">
+                    <p class="lab-meta"><span class="lab-code">LAB-11</span><span>Advanced</span><span>6:42 min</span><span>18 steps</span></p>
+                    <h2>Client eBGP over a DWDM wavelength on real FRR</h2>
+                    <p>Two customer routers peer eBGP over the LAB-01 wavelength on real FRRouting containers: Established, dropped by a fiber cut, back after repair.</p>
+                    <p class="lab-links"><a href="assets/labs/2026-12/lab11.mp4" download>Download MP4 (15 MB)</a><span>In the app: <strong>Lab guide</strong> → LAB-11</span></p>
+                </div>
+            </article>
+            <p class="note">Waiting periods (real routers starting, BGP converging) are played at 6× speed and marked in the caption bar. Where the narration of a step runs longer than the action, the picture holds on that step until the voice finishes.</p>
+        </div>
+    </main>
+    <footer><div class="container">Lumina DWDM Simulator v1.1.0 · <a href="/">Home</a> · <a href="/#product-tour">Product tour</a> · <a href="/#pricing">Pricing &amp; contact</a></div></footer>
+</body>
+</html>

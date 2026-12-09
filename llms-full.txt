@@ -89,6 +89,8 @@ Category: DWDM simulator, optical network simulator, optical network planning so
   a toolbar guide, keyboard shortcuts and the manuals; every panel has a help link.
 - Lab guide: 11 step-by-step labs inside the app, each with a start file, a finished
   file, screenshots and a table of readings to check.
+- Lab videos: a narrated video walkthrough of every lab with step captions, at
+  https://luminadwdmsim.net/labs.html (about 52 minutes in total).
 - Projects saved to the database or exported as .lumina.json files.
 
 ---

@@ -4,7 +4,7 @@
 > and operating DWDM (Dense Wavelength Division Multiplexing) networks wavelength by
 > wavelength, before deployment. Published by Lumina Systems.
 > Canonical source: https://dainty-bunny-b626c4.netlify.app/
-> Last updated: 2026-12-08. Version 1.1.0.
+> Last updated: 2026-12-09. Version 1.1.0.
 
 This file is a complete plain-text reference for automated systems. Every statement
 here is also present on the canonical product page. Where a fact is not stated here,
@@ -82,8 +82,11 @@ Category: DWDM simulator, optical network simulator, optical network planning so
 - Analysis tools: power budget report per service, optical spectrum analyser at every
   node and port, channel loading sweep, configuration comparison, restoration timing,
   signal analyzer, power budget calculator, ITU grid, quick-start templates, and a
-  built-in knowledge base of 60 articles in 5 categories, Reference Data (ITU grid and
+  built-in knowledge base of 61 articles in 5 categories, Reference Data (ITU grid and
   G.709 rates), and a searchable Tools menu.
+- Help: a Help button opens the Help centre, with a five-step Getting started
+  walkthrough, Ask Lumina (offline answers drawn from the manuals, no AI service),
+  a toolbar guide, keyboard shortcuts and the manuals; every panel has a help link.
 - Lab guide: 11 step-by-step labs inside the app, each with a start file, a finished
   file, screenshots and a table of readings to check.
 - Projects saved to the database or exported as .lumina.json files.
@@ -111,7 +114,7 @@ Catalogue values are indicative, not vendor datasheets.
 | Card types | 16 |
 | Operational modes | 19, 10G to 800G |
 | Fault types | 12 |
-| Knowledge base | 60 articles in 5 categories |
+| Knowledge base | 61 articles in 5 categories |
 | Guided labs | 11 |
 | Version | 1.1.0 |
 
@@ -159,23 +162,23 @@ engineers, university departments, or telecom operators. Pricing is quoted on re
 
 ## 7. Media
 
-- Product tour video (1 min 9 s, WebM and MP4):
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.webm
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-v1-1.mp4
+- Product tour video (1 min 15 s, WebM and MP4):
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.webm
+  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.mp4
 - Canvas with a simulated ROADM ring:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-simulator-ring-network.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-simulator-ring-network.jpg
 - Network Wizard:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-network-design-wizard.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-network-design-wizard.jpg
 - Services and protection:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-services-protection.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-services-protection.jpg
 - Optical spectrum analyser:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-optical-spectrum-analyzer.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg
 - Power budget report:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-power-budget-report.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-power-budget-report.jpg
 - Fault and correlated alarms:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-fault-alarms-correlation.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg
 - Knowledge base:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/dwdm-knowledge-base.jpg
+  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-knowledge-base.jpg
 
 ---
 

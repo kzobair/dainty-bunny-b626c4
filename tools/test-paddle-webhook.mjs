@@ -29,6 +29,7 @@ ok(crypto.verify(null, payloadBuf, publicKey, Buffer.from(s, 'base64url')), 'sig
 const pl = JSON.parse(payloadBuf); console.log(pl);
 ok(pl.expires === '2027-12-13' && pl.issued === '2026-12-13' && pl.plan === 'engineer' && pl.seats === 1, 'payload fields');
 ok(!sent[0].body.html.includes('<Buyer>'), 'html escaped');
+ok(mod.licenceEmail({ name: 'TEST - a@b.com', seats: 1, expires: 'x' }, 'K', { downloadUrl: 'u', supportEmail: 's' }).text.startsWith('Hello,\n'), 'no name: plain Hello');
 ok(!/=/.test(p + s), 'no padding');
 r = await mod.default(req({ event_type: 'transaction.completed', data: txn }, undefined, 'wrong')); ok(r.status === 401, 'bad sig 401');
 r = await mod.default(req({ event_type: 'transaction.completed', data: txn }, Math.floor(Date.now()/1000) - 1000)); ok(r.status === 401, 'old ts 401');

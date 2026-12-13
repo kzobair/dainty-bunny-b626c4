@@ -27,7 +27,7 @@ const [, p, s] = key.split('.');
 const payloadBuf = Buffer.from(p, 'base64url');
 ok(crypto.verify(null, payloadBuf, publicKey, Buffer.from(s, 'base64url')), 'signature verifies');
 const pl = JSON.parse(payloadBuf); console.log(pl);
-ok(pl.expires === '2027-12-27' && pl.issued === '2026-12-13' && pl.plan === 'engineer' && pl.seats === 1, 'payload fields');
+ok(pl.expires === '2027-12-13' && pl.issued === '2026-12-13' && pl.plan === 'engineer' && pl.seats === 1, 'payload fields');
 ok(!sent[0].body.html.includes('<Buyer>'), 'html escaped');
 ok(!/=/.test(p + s), 'no padding');
 r = await mod.default(req({ event_type: 'transaction.completed', data: txn }, undefined, 'wrong')); ok(r.status === 401, 'bad sig 401');
@@ -36,6 +36,6 @@ r = await mod.default(req({ event_type: 'transaction.created', data: txn })); ok
 r = await mod.default(req({ event_type: 'transaction.completed', data: { ...txn, items: [{ price: { id: 'pri_other' }, quantity: 1 }] } })); ok(r.status === 200 && sent.length === 1, 'other product no key');
 const t2 = { ...txn, billing_period: undefined, subscription_id: undefined, items: [{ price: { id: 'pri_eng' }, quantity: 3 }] };
 r = await mod.default(req({ event_type: 'transaction.completed', data: t2 })); const pl2 = JSON.parse(Buffer.from(sent[1].body.text.match(/LUM1\.([^.]+)\./)[1], 'base64url'));
-ok(pl2.expires === '2027-12-27' && pl2.seats === 3 && !('sub' in pl2), 'one-time purchase fallback ' + JSON.stringify(pl2));
+ok(pl2.expires === '2027-12-13' && pl2.seats === 3 && !('sub' in pl2), 'one-time purchase fallback ' + JSON.stringify(pl2));
 globalThis.fetch = async (url) => url.includes('/customers/') ? new Response(JSON.stringify({ data: { email: 'a@b' } })) : new Response('err', { status: 500 });
 r = await mod.default(req({ event_type: 'transaction.completed', data: txn })); ok(r.status === 500, 'email failure -> 500 so Paddle retries');

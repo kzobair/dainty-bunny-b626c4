@@ -68,6 +68,6 @@ In `pricing.html`, near the top, fill in `clientToken` and `engineerPriceId` (bo
 
 ## How the automatic step works
 
-`netlify/functions/paddle-webhook.mjs` runs on Netlify each time Paddle reports a completed payment, including every yearly renewal. It checks Paddle's signature, finds the Engineer price in the order, looks up the buyer's name and email, signs a `LUM1.` licence key valid until the end of the paid year plus 14 days of grace, and emails it with the download link. If anything fails it answers with an error, so Paddle tries again later; the email is sent at most once per payment.
+`netlify/functions/paddle-webhook.mjs` runs on Netlify each time Paddle reports a completed payment, including every yearly renewal. It checks Paddle's signature, finds the Engineer price in the order, looks up the buyer's name and email, signs a `LUM1.` licence key valid until the end of the paid year (the app itself keeps working 7 more days, so a late renewal payment does not lock anyone out), and emails it with the download link. If anything fails it answers with an error, so Paddle tries again later; the email is sent at most once per payment.
 
 Run its offline test with `node tools/test-paddle-webhook.mjs`.

@@ -20,7 +20,7 @@
 //   DOWNLOAD_URL            page or link where the installers can be downloaded
 //   SUPPORT_EMAIL           reply-to and support address
 //   SELLER_COPY_EMAIL       optional: also send a copy of every licence email here
-//   GRACE_DAYS              optional: days added after the paid period (default 14)
+//   GRACE_DAYS              optional: extra days after the paid period (default 0; the app already allows 7 days after expiry)
 
 import crypto from 'node:crypto';
 
@@ -169,7 +169,7 @@ export default async (req) => {
         const customer = await paddleCustomer(txn.customer_id);
         const payload = licenceFromTransaction(txn, customer, {
             engineerPriceIds: env('ENGINEER_PRICE_IDS').split(',').map((s) => s.trim()).filter(Boolean),
-            graceDays: Number(env('GRACE_DAYS', '14')) || 0,
+            graceDays: Number(env('GRACE_DAYS', '0')) || 0,
         });
         if (!payload) {
             console.log(`transaction ${txn.id}: no Lumina licence price in it, nothing to send`);

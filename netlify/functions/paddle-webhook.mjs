@@ -48,9 +48,18 @@ export function verifyPaddleSignature(rawBody, header, secret, nowSec = Math.flo
     });
 }
 
+// Accept the private key however it was pasted: real line breaks, "\n" text, or all on one line with spaces.
+export function normalisePem(text) {
+    const t = String(text || '').replace(/\\n/g, '\n').trim();
+    const m = t.match(/-----BEGIN ([A-Z ]+)-----([\s\S]*?)-----END \1-----/);
+    if (!m) return t;
+    const body = m[2].replace(/\s+/g, '');
+    return `-----BEGIN ${m[1]}-----\n${body.match(/.{1,64}/g).join('\n')}\n-----END ${m[1]}-----\n`;
+}
+
 export function signLicence(payload, privateKeyPem) {
     const payloadBuf = Buffer.from(JSON.stringify(payload), 'utf8');
-    const key = crypto.createPrivateKey(privateKeyPem.replace(/\\n/g, '\n'));
+    const key = crypto.createPrivateKey(normalisePem(privateKeyPem));
     const sig = crypto.sign(null, payloadBuf, key);
     return `LUM1.${b64url(payloadBuf)}.${b64url(sig)}`;
 }
@@ -159,10 +168,33 @@ async function sendEmail({ to, bcc, subject, text, html, idempotencyKey }) {
     if (!res.ok) throw new Error(`Email send failed: ${res.status} ${await res.text()}`);
 }
 
+// GET /api/paddle-webhook shows which settings are present and working, never their values.
+async function healthCheck() {
+    const names = ['PADDLE_ENV', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_API_KEY', 'ENGINEER_PRICE_IDS', 'LICENCE_PRIVATE_KEY',
+        'RESEND_API_KEY', 'MAIL_FROM', 'DOWNLOAD_URL', 'SUPPORT_EMAIL'];
+    const out = { settings: {}, checks: {} };
+    for (const n of names) out.settings[n] = env(n) ? 'set' : 'MISSING';
+    out.checks.paddle_env = env('PADDLE_ENV') || 'MISSING';
+    out.checks.webhook_secret_looks_right = /^pdl_ntfset_/.test(env('PADDLE_WEBHOOK_SECRET'));
+    out.checks.api_key_matches_env = env('PADDLE_ENV') === 'production'
+        ? /^pdl_live_apikey_/.test(env('PADDLE_API_KEY')) : /^pdl_sdbx_apikey_/.test(env('PADDLE_API_KEY'));
+    try { signLicence({ v: 1, test: true }, env('LICENCE_PRIVATE_KEY')); out.checks.private_key = 'ok'; }
+    catch (e) { out.checks.private_key = 'cannot read: ' + e.message; }
+    try {
+        const base = env('PADDLE_ENV') === 'production' ? 'https://api.paddle.com' : 'https://sandbox-api.paddle.com';
+        const r = await fetch(`${base}/customers?per_page=1`, { headers: { Authorization: `Bearer ${env('PADDLE_API_KEY')}` } });
+        out.checks.paddle_api_read_customers = r.ok ? 'ok' : `refused (${r.status})`;
+    } catch (e) { out.checks.paddle_api_read_customers = 'error: ' + e.message; }
+    out.checks.resend_key_looks_right = /^re_/.test(env('RESEND_API_KEY'));
+    return new Response(JSON.stringify(out, null, 2), { status: 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+}
+
 export default async (req) => {
+    if (req.method === 'GET') return healthCheck();
     if (req.method !== 'POST') return new Response('Method not allowed', { status: 405 });
     const raw = await req.text();
     if (!verifyPaddleSignature(raw, req.headers.get('paddle-signature'), env('PADDLE_WEBHOOK_SECRET'))) {
+        console.error('Paddle signature check failed: check PADDLE_WEBHOOK_SECRET matches the destination secret');
         return new Response('Invalid signature', { status: 401 });
     }
     let event;
@@ -190,6 +222,6 @@ export default async (req) => {
     } catch (err) {
         // A non-2xx answer makes Paddle retry later.
         console.error(err);
-        return new Response('Could not issue licence', { status: 500 });
+        return new Response('Could not issue licence: ' + String(err.message).slice(0, 300), { status: 500 });
     }
 };

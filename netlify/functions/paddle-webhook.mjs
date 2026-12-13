@@ -56,7 +56,7 @@ export function signLicence(payload, privateKeyPem) {
 }
 
 // Build the licence payload from a Paddle transaction. Returns null if nothing in it is a Lumina licence.
-export function licenceFromTransaction(txn, customer, { engineerPriceIds, graceDays }) {
+export function licenceFromTransaction(txn, customer, { engineerPriceIds, graceDays, sandbox = false }) {
     const items = Array.isArray(txn.items) ? txn.items : [];
     const seats = items
         .filter((it) => engineerPriceIds.includes(it?.price?.id ?? it?.price_id))
@@ -69,12 +69,17 @@ export function licenceFromTransaction(txn, customer, { engineerPriceIds, graceD
         end.setUTCFullYear(end.getUTCFullYear() + 1);
     }
     end.setUTCDate(end.getUTCDate() + graceDays);
+    if (sandbox) {
+        // Test payments must never produce a usable licence: the key works for 2 days only.
+        end = new Date(paidAt);
+        end.setUTCDate(end.getUTCDate() + 1);
+    }
     const email = customer?.email || '';
     return {
         v: 1,
         id: txn.id,
         plan: 'engineer',
-        name: (customer?.name || '').trim() || email,
+        name: (sandbox ? 'TEST - ' : '') + ((customer?.name || '').trim() || email),
         email,
         seats,
         issued: day(paidAt),
@@ -170,6 +175,7 @@ export default async (req) => {
         const payload = licenceFromTransaction(txn, customer, {
             engineerPriceIds: env('ENGINEER_PRICE_IDS').split(',').map((s) => s.trim()).filter(Boolean),
             graceDays: Number(env('GRACE_DAYS', '0')) || 0,
+            sandbox: env('PADDLE_ENV') !== 'production',
         });
         if (!payload) {
             console.log(`transaction ${txn.id}: no Lumina licence price in it, nothing to send`);

@@ -2,7 +2,7 @@
 import crypto from 'node:crypto';
 const { publicKey, privateKey } = crypto.generateKeyPairSync('ed25519');
 const pem = privateKey.export({ type: 'pkcs8', format: 'pem' });
-Object.assign(process.env, { PADDLE_WEBHOOK_SECRET: 'pdl_ntfset_test', PADDLE_API_KEY: 'k', PADDLE_ENV: 'sandbox', ENGINEER_PRICE_IDS: 'pri_eng',
+Object.assign(process.env, { PADDLE_WEBHOOK_SECRET: 'pdl_ntfset_test', PADDLE_API_KEY: 'k', PADDLE_ENV: 'production', ENGINEER_PRICE_IDS: 'pri_eng',
   LICENCE_PRIVATE_KEY: pem.replace(/\n/g, '\\n'), RESEND_API_KEY: 'r', MAIL_FROM: 'Lumina <l@x>', DOWNLOAD_URL: 'https://example/dl', SUPPORT_EMAIL: 's@x' });
 const mod = await import(new URL('../netlify/functions/paddle-webhook.mjs', import.meta.url).href);
 const sent = [];
@@ -39,3 +39,5 @@ r = await mod.default(req({ event_type: 'transaction.completed', data: t2 })); c
 ok(pl2.expires === '2027-12-13' && pl2.seats === 3 && !('sub' in pl2), 'one-time purchase fallback ' + JSON.stringify(pl2));
 globalThis.fetch = async (url) => url.includes('/customers/') ? new Response(JSON.stringify({ data: { email: 'a@b' } })) : new Response('err', { status: 500 });
 r = await mod.default(req({ event_type: 'transaction.completed', data: txn })); ok(r.status === 500, 'email failure -> 500 so Paddle retries');
+const sb = mod.licenceFromTransaction(txn, { email: 'a@b', name: 'X' }, { engineerPriceIds: ['pri_eng'], graceDays: 0, sandbox: true });
+ok(sb.expires === '2026-12-14' && sb.name === 'TEST - X', 'sandbox keys last 2 days and say TEST ' + JSON.stringify(sb));

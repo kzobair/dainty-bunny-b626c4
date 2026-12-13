@@ -110,9 +110,12 @@ async function paddleCustomer(customerId) {
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 export function licenceEmail(payload, key, { downloadUrl, supportEmail }) {
+    // Greet by name only when the buyer gave one (the licensee falls back to the email address).
+    const person = payload.name.replace(/^TEST - /, '');
+    const hello = person && !person.includes('@') ? `Hello ${person},` : 'Hello,';
     const subject = 'Your Lumina licence key and download';
     const text = [
-        `Hello ${payload.name},`,
+        hello,
         '',
         'Thank you for buying Lumina DWDM Simulator. Here is everything you need to start.',
         '',
@@ -137,7 +140,7 @@ export function licenceEmail(payload, key, { downloadUrl, supportEmail }) {
  <div style="background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:32px">
   <div style="height:4px;border-radius:4px;background:linear-gradient(90deg,#06b6d4,#3b82f6,#8b5cf6,#d946ef,#f59e0b);margin-bottom:24px"></div>
   <h1 style="font-size:22px;color:#0b1b2e;margin:0 0 12px">Your Lumina licence is ready</h1>
-  <p>Hello ${esc(payload.name)},</p>
+  <p>${esc(hello)}</p>
   <p>Thank you for buying Lumina DWDM Simulator. Here is everything you need to start.</p>
   <p style="margin:24px 0"><a href="${esc(downloadUrl)}" style="background:#0369a1;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;display:inline-block">Download Lumina</a></p>
   <p>Install it, start Lumina, and paste this licence key when it asks for one:</p>

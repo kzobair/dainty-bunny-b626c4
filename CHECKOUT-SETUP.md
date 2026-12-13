@@ -51,7 +51,11 @@ Netlify → the site → **Site configuration → Environment variables → Add 
 | `DOWNLOAD_URL` | the download link for the installers |
 | `SELLER_COPY_EMAIL` | optional: your own address, to get a copy of every licence email |
 
+For a secret (tick **Contains secret values**), Netlify asks for a value per deploy context: fill in **Production** only and leave the others empty. For the other rows choose **Same value for all deploy contexts**.
+
 Then **Deploys → Trigger deploy → Deploy site** so the function picks them up.
+
+**Check the settings:** open `https://luminadwdmsim.net/api/paddle-webhook` in a browser. It lists each setting as `set` or `MISSING` and checks that the private key can be read and that the Paddle API key may read customers. It never shows the values.
 
 The private licence key never goes into GitHub or any page; it lives only in this Netlify setting and on your own computer.
 
@@ -66,7 +70,7 @@ While `environment` is `'sandbox'`, the Buy button opens the test checkout only 
 1. Open `pricing.html?test=1`, click **Buy now**, pay with card `4242 4242 4242 4242`, any future expiry date, CVC `100`.
 2. You land on the thank-you page. Within a minute the licence email arrives.
 3. Paste the key into Lumina and check it shows your name and the expiry date.
-4. If no email arrives: Paddle → Developer tools → Notifications → the destination → **Logs** shows the answer from the website; Netlify → Logs → Functions → `paddle-webhook` shows the reason.
+4. If no email arrives: open the settings check above first. Then Paddle → Developer tools → Notifications → the destination → **Logs** shows the answer from the website; Netlify → Logs → Functions → `paddle-webhook` shows the reason. After fixing, use **Replay** on that notification in Paddle to send it again.
 
 ## How the automatic step works
 

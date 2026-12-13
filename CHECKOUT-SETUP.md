@@ -19,9 +19,9 @@ Do everything in **Paddle Sandbox** first (test money, no real cards). When a te
 
 ## 3. Get the keys from Paddle
 
-1. **Developer tools → Authentication → Client-side tokens → New**. Copy it (starts with `test_` in sandbox, `live_` in live).
-2. **Developer tools → Authentication → API keys → New API key**, with permission to **read customers**. Copy it.
-3. **Developer tools → Notifications → New destination**:
+1. **My account → Settings → Authentication → Client-side tokens tab → New client-side token**. Copy it (starts with `test_` in sandbox, `live_` in live).
+2. Same page, **API keys tab → New API key**. Give it only the permission to **read customers**, set the expiry to the longest allowed (one year) and copy it (starts with `pdl_sdbx_apikey_` in sandbox). Put a reminder in your calendar to make a new one before it expires.
+3. **Events → Notifications → New destination**:
    - URL: `https://luminadwdmsim.net/api/paddle-webhook`
    - Events: tick only **transaction.completed**
    - Save, then open it and copy the **secret key** (starts with `pdl_ntfset_`).

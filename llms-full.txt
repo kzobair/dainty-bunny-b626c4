@@ -157,8 +157,9 @@ Yes. The in-app Lab guide has 11 labs, each with start and finished project file
 steps with screenshots and a table of readings to check.
 
 **Is Lumina free?**
-No. Lumina is commercial software with flexible licensing tailored to individual
-engineers, university departments, or telecom operators. Pricing is quoted on request.
+No. Lumina is commercial software. An Engineer licence for one person costs $129
+per year and is bought online at https://luminadwdmsim.net/pricing.html. Classroom and
+Campus licences for training courses, universities and operators are quoted on request.
 
 ---
 
@@ -189,4 +190,4 @@ engineers, university departments, or telecom operators. Pricing is quoted on re
 - Publisher: Lumina Systems
 - Email: kzobair@gmail.com
 - WhatsApp: +8801717363514
-- Licensing: flexible, tailored to the buyer. Price on request.
+- Licensing: Engineer $129 per year online (pricing page); Classroom and Campus by quote.

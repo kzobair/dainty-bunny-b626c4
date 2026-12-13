@@ -38,13 +38,13 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 - 19 operational modes from 10G to 800G; 12 fault types; 61 knowledge base articles; 11 guided labs.
 - References ITU-T G.694.1, G.652, G.709, G.873.1, G.841, G.959.1, G.957, OIF 400ZR, OpenZR+ and IEEE 802.3.
 - Runs locally in the browser: Windows 10 22H2/11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose.
-- Commercial software; licensing is flexible and priced on request.
+- Commercial software. Engineer licence (one person): $129 per year, bought online at https://luminadwdmsim.net/pricing.html. Classroom and Campus licences: quoted on request.
 
 ## Contact
 
 - Email: kzobair@gmail.com
 - WhatsApp: +8801717363514
-- Licensing: flexible licensing, price on request.
+- Licensing: Engineer $129 per year online; Classroom and Campus by quote.
 
 ## Product terminology
 

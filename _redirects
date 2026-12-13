@@ -1,0 +1,4 @@
+# Keep setup notes and source files out of the public site.
+/CHECKOUT-SETUP.md  /404.html  404
+/tools/*            /404.html  404
+/netlify/*          /404.html  404

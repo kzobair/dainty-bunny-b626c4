@@ -61,7 +61,9 @@ In `pricing.html`, near the top, fill in `clientToken` and `engineerPriceId` (bo
 
 ## 7. Test purchase (sandbox)
 
-1. Open the pricing page, click **Buy now**, pay with card `4242 4242 4242 4242`, any future expiry date, CVC `100`.
+While `environment` is `'sandbox'`, the Buy button opens the test checkout only on `https://luminadwdmsim.net/pricing.html?test=1`; other visitors still get the email button. Keys from test payments say "TEST" and work for 2 days only.
+
+1. Open `pricing.html?test=1`, click **Buy now**, pay with card `4242 4242 4242 4242`, any future expiry date, CVC `100`.
 2. You land on the thank-you page. Within a minute the licence email arrives.
 3. Paste the key into Lumina and check it shows your name and the expiry date.
 4. If no email arrives: Paddle → Developer tools → Notifications → the destination → **Logs** shows the answer from the website; Netlify → Logs → Functions → `paddle-webhook` shows the reason.

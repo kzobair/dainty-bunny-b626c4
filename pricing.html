@@ -20,8 +20,8 @@
        While either is empty, the Buy button opens an email instead of the checkout. */
     window.LUMINA_CHECKOUT = {
         environment: 'sandbox',     /* 'sandbox' for test payments, 'production' when going live */
-        clientToken: '',            /* test_... or live_... */
-        engineerPriceId: ''         /* pri_... */
+        clientToken: 'test_19af2b9a411db4cf253568f41a5',            /* test_... or live_... */
+        engineerPriceId: 'pri_01m9qe7yyje7gy0ss64gswrvbx'         /* pri_... */
     };
     </script>
 </head>
@@ -127,6 +127,8 @@
         var cfg = window.LUMINA_CHECKOUT || {};
         var btn = document.getElementById('buyEngineer');
         var ready = !!(window.Paddle && cfg.clientToken && cfg.engineerPriceId);
+        /* Sandbox (test money) checkout opens only for pricing.html?test=1, so ordinary visitors keep the email button. */
+        if (cfg.environment === 'sandbox' && !/[?&]test=1\b/.test(window.location.search)) ready = false;
         if (ready) {
             if (cfg.environment === 'sandbox') Paddle.Environment.set('sandbox');
             Paddle.Initialize({ token: cfg.clientToken });

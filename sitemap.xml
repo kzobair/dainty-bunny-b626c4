@@ -49,10 +49,16 @@
         </video:video>
     </url>
     <url>
-        <loc>https://luminadwdmsim.net/labs.html</loc>
+        <loc>https://luminadwdmsim.net/labs</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab01-point-to-point-100g-built-by-hand</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab01.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-01: Point-to-point 100G, built by hand</video:title>
@@ -63,6 +69,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab02-long-haul-line-with-in-line-amplifiers</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab02.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-02: Long-haul line with in-line amplifiers</video:title>
@@ -73,6 +85,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab03-client-services-over-transponder-and-muxponder</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab03.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-03: Client services over transponder and muxponder</video:title>
@@ -83,6 +101,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab04-metro-roadm-ring</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab04.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-04: Metro ROADM ring</video:title>
@@ -93,6 +117,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-05: Mesh with 1+1 protection and restoration</video:title>
@@ -103,6 +133,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab06-400zr-vs-400g-zr-plus-and-the-mode-advisor</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab06.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-06: 400ZR vs 400G ZR+ and the mode advisor</video:title>
@@ -113,6 +149,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab07-open-line-system-and-alien-wavelengths</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab07.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-07: Open line system and alien wavelengths</video:title>
@@ -123,6 +165,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab08-coherent-point-to-multipoint</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab08.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-08: Coherent point-to-multipoint</video:title>
@@ -133,6 +181,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab09-monitoring-osnr-telemetry-and-sapi-dapi-trace</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab09.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-09: Monitoring: inventory, OSNR, lambda power, telemetry and SAPI/DAPI</video:title>
@@ -143,6 +197,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab10-ip-over-dwdm-routers-ospf-ping-and-traceroute</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab10.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-10: IP over DWDM: routers, OSPF, ping and traceroute</video:title>
@@ -153,6 +213,12 @@
             <video:family_friendly>yes</video:family_friendly>
             <video:live>no</video:live>
         </video:video>
+    </url>
+    <url>
+        <loc>https://luminadwdmsim.net/lab/lab11-client-ebgp-over-a-dwdm-wavelength-on-real-frr</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
         <video:video>
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab11.jpg</video:thumbnail_loc>
             <video:title>Lumina LAB-11: Client eBGP over a DWDM wavelength on real FRR</video:title>
@@ -165,26 +231,26 @@
         </video:video>
     </url>
     <url>
-        <loc>https://luminadwdmsim.net/pricing.html</loc>
+        <loc>https://luminadwdmsim.net/pricing</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://luminadwdmsim.net/terms.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <loc>https://luminadwdmsim.net/terms</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>
     <url>
-        <loc>https://luminadwdmsim.net/refund.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <loc>https://luminadwdmsim.net/refund</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>
     <url>
-        <loc>https://luminadwdmsim.net/privacy.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <loc>https://luminadwdmsim.net/privacy</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>

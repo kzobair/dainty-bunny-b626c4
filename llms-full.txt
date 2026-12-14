@@ -90,7 +90,7 @@ Category: DWDM simulator, optical network simulator, optical network planning so
 - Lab guide: 11 step-by-step labs inside the app, each with a start file, a finished
   file, screenshots and a table of readings to check.
 - Lab videos: a narrated video walkthrough of every lab with step captions, at
-  https://luminadwdmsim.net/labs.html (about 52 minutes in total).
+  https://luminadwdmsim.net/labs (about 52 minutes in total).
 - Projects saved to the database or exported as .lumina.json files.
 
 ---
@@ -158,7 +158,7 @@ steps with screenshots and a table of readings to check.
 
 **Is Lumina free?**
 No. Lumina is commercial software. An Engineer licence for one person costs $129
-per year and is bought online at https://luminadwdmsim.net/pricing.html. Classroom and
+per year and is bought online at https://luminadwdmsim.net/pricing. Classroom and
 Campus licences for training courses, universities and operators are quoted on request.
 
 ---

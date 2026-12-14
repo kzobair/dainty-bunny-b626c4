@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB-05: Mesh with 1+1 protection and restoration | DWDM Lab Video | Lumina</title>
+    <meta name="description" content="LAB-05 DWDM lab video (Intermediate, 5:44 min): A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms…">
+    <meta name="robots" content="index, follow, max-video-preview:-1, max-image-preview:large">
+    <meta name="theme-color" content="#0369a1">
+    <link rel="canonical" href="https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="video.other">
+    <meta property="og:site_name" content="Lumina DWDM Simulator">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="LAB-05: Mesh with 1+1 protection and restoration">
+    <meta property="og:description" content="A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.">
+    <meta property="og:url" content="https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration">
+    <meta property="og:image" content="https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="843">
+    <meta property="og:video" content="https://luminadwdmsim.net/assets/labs/2026-12/lab05.mp4">
+    <meta property="og:video:type" content="video/mp4">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LAB-05: Mesh with 1+1 protection and restoration">
+    <meta name="twitter:description" content="A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.">
+    <meta name="twitter:image" content="https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration#webpage", "url": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration", "name": "LAB-05: Mesh with 1+1 protection and restoration", "description": "A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.", "inLanguage": "en", "isPartOf": {"@id": "https://luminadwdmsim.net/#website"}, "about": {"@id": "https://luminadwdmsim.net/#software"}, "breadcrumb": {"@id": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration#breadcrumb"}, "primaryImageOfPage": "https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg", "mainEntity": {"@id": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration#video"}, "dateModified": "2026-12-14"}, {"@type": "BreadcrumbList", "@id": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumina DWDM Simulator", "item": "https://luminadwdmsim.net/"}, {"@type": "ListItem", "position": 2, "name": "Lab videos", "item": "https://luminadwdmsim.net/labs"}, {"@type": "ListItem", "position": 3, "name": "LAB-05", "item": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration"}]}, {"@type": "VideoObject", "name": "Lumina LAB-05: Mesh with 1+1 protection and restoration", "description": "A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.", "thumbnailUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg", "contentUrl": "https://luminadwdmsim.net/assets/labs/2026-12/lab05.mp4", "uploadDate": "2026-12-09T00:00:00+00:00", "duration": "PT5M44S", "@id": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration#video", "url": "https://luminadwdmsim.net/lab/lab05-mesh-1-plus-1-protection-and-restoration", "inLanguage": "en", "isFamilyFriendly": true, "encodingFormat": "video/mp4", "publisher": {"@id": "https://luminadwdmsim.net/#organization"}, "about": {"@id": "https://luminadwdmsim.net/#software"}, "transcript": "Scenario: six sites in a mesh. The hub (Site A) has 2 \u00d7 100G to every site, each 1+1 protected on a fiber-disjoint route. Step 1: Network Wizard \u2192 Mesh. Name the sites Site A to Site F, keep the demands and set Protection to 1+1 on a fiber-disjoint route (same wavelength). Step 2: Generate Design. Every ROADM is 3-degree. For Site A \u2013 Site B C1 the protect route is Site A \u2192 Site D \u2192 Site E \u2192 Site B. Step 3: Apply to Canvas and Simulate: 10 services up. Step 4: Services \u2192 New service: Site C \u2013 Site E 100G (restorable), Site C to Site E, channel 11. Turn on Restoration and create it. Simulate: 11 up. Step 5: Open Timing, pick Site A \u2013 Site B C1 #1 \u00b7 protected (working 60 km, protect 185 km). Keep SNCP: 10 ms detection, 5 ms signalling per hop, 20 ms switching. Step 6: Run the analysis: 35 ms total, inside the 50 ms carrier-grade target, broken down into detection, signalling, switching and stabilisation. Step 7: Open Protection (ASON), load Site A \u2013 Site B C1 #1 and run: working \u22127 dBm / OSNR 35.2 dB, protect \u22127 dBm / 29.4 dB, GMPLS rerouting 1,745.78 ms. Step 8: Break it: Faults \u2192 Fiber cut \u2192 Site A \u2194 Site B, both fibers (60km) \u2192 Inject Fault. Nothing goes down; four services switch to protect. Recommendation: REPAIR. Traffic survived on the protect routes, but those four services have no protection against a second fault. Step 9: Simulate. The cut fiber turns red on the canvas. Step 10: Services: 11 of 11 still up. The four affected services say \"on protect\", margin 16.6 dB instead of 22.3 dB (longer route). Step 11: Alarms and events: 2 root alarms (fiber cut on each direction of Site A\u2013Site B), 4 correlated alarms folded under them, 4 services on protect. Step 12: Click Event log. Each protection switch is logged (\"switched working \u2192 protect\") with the alarms raised. Step 13: Open Trail trace (SAPI/DAPI). Services on protect still show Match: the trace travels with the signal. Step 14: Faults \u2192 Repair all faults, then inject Fiber cut on Site B \u2194 Site E, both fibers (85km). Only the restorable service uses that fiber. Step 15: Simulate and open Services. The restorable service is still Up (19.1 dB margin) and marked restored \u00b7 rerouted. Step 16: Click the eye icon on that row: it now runs Site C \u2192 Site F \u2192 Site E instead of Site C \u2192 Site B \u2192 Site E. Step 17: The event log shows the cut and the loss of signal on Site B \u2192 Site E and Site E \u2192 Site B. Verify: Before faults 11/11 up; SNCP 35 ms; ASON 1,745.78 ms; A\u2013B cut: 11/11 up, 4 on protect; B\u2013E cut: restorable service up on C \u2192 F \u2192 E. Repair all faults when done."}]}</script>
+    <style>
+        :root { --bg:#fbfcfe; --bg-2:#f3f6fb; --card:#fff; --ink:#0b1b2e; --ink-2:#33445c; --muted:#5d6b82; --line:#e3e9f2; --primary:#0369a1;
+            --spectrum: linear-gradient(90deg,#06b6d4,#3b82f6 25%,#8b5cf6 55%,#d946ef 78%,#f59e0b);
+            --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --display:"Sora","Inter",ui-sans-serif,system-ui,sans-serif; }
+        *,*::before,*::after { box-sizing:border-box; }
+        html { scroll-behavior:smooth; scroll-padding-top:84px; }
+        body { margin:0; font-family:var(--font); color:var(--ink-2); background:var(--bg); line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
+        a { color:var(--primary); }
+        h1,h2 { color:var(--ink); font-family:var(--display); letter-spacing:-.02em; line-height:1.15; margin:0; }
+        .container { width:min(1200px,100% - 48px); margin-inline:auto; }
+        .site-nav { position:sticky; top:0; z-index:50; background:rgba(251,252,254,.9); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+        .nav-inner { display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
+        .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-family:var(--display); font-weight:700; font-size:1.3rem; }
+        .brand svg { width:34px; height:34px; }
+        .nav-links a { text-decoration:none; color:var(--ink-2); font-weight:500; padding:8px 12px; border-radius:10px; }
+        .nav-links a:hover { background:var(--bg-2); }
+        .nav-links .nav-cta { background:var(--ink); color:#fff; }
+        header { padding:64px 0 28px; }
+        .eyebrow { font-weight:600; color:var(--primary); letter-spacing:.08em; text-transform:uppercase; font-size:.85rem; margin:0 0 14px; }
+        header h1 { font-size:clamp(2.1rem,4vw,3.1rem); margin-bottom:18px; }
+        header p.lede { max-width:820px; font-size:1.12rem; margin:0 0 10px; }
+        .facts { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 0; padding:0; list-style:none; }
+        .facts li { background:#fff; border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:.92rem; }
+        .lab-index { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:8px 20px; margin:30px 0 8px; padding:20px 24px; background:#fff; border:1px solid var(--line); border-radius:18px; }
+        .lab-index a { text-decoration:none; color:var(--ink-2); font-size:.95rem; padding:4px 0; }
+        .lab-index a b { color:var(--primary); margin-right:6px; }
+        main { padding:20px 0 70px; }
+        .lab { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:34px; align-items:start; background:#fff; border:1px solid var(--line);
+            border-radius:22px; padding:22px; margin:0 0 28px; box-shadow:0 2px 6px rgba(15,35,70,.05),0 18px 48px -18px rgba(15,35,70,.16); }
+        .lab-video video { width:100%; height:auto; display:block; border-radius:14px; border:1px solid var(--line); background:#f3f6fb; }
+        .lab-body { padding:6px 4px; }
+        .lab-meta { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; font-size:.86rem; color:var(--muted); }
+        .lab-meta span { background:var(--bg-2); border-radius:8px; padding:2px 10px; }
+        .lab-meta .lab-code { background:var(--primary); color:#fff; font-weight:600; }
+        .lab h2 { font-size:1.5rem; margin:0 0 12px; }
+        .lab-links { display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.93rem; color:var(--muted); }
+        .note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--primary); border-radius:14px; padding:16px 20px; margin:0 0 30px; }
+        footer { border-top:1px solid var(--line); padding:30px 0; color:var(--muted); font-size:.92rem; }
+        .spectrum { height:4px; background:var(--spectrum); }
+        @media (max-width:900px) { .lab { grid-template-columns:1fr; gap:16px; } .nav-links a:not(.nav-cta) { display:none; } }
+    
+        .crumbs { font-size:.92rem; color:var(--muted); margin:0 0 14px; }
+        .crumbs a { text-decoration:none; }
+        .watch { display:block; }
+        .watch .lab-video { margin:0 0 24px; }
+        .steps { background:#fff; border:1px solid var(--line); border-radius:22px; padding:26px 30px; margin:0 0 28px; }
+        .steps h2 { font-size:1.5rem; margin:0 0 6px; }
+        .steps ol { margin:14px 0 0; padding-left:0; list-style:none; }
+        .steps li { padding:9px 0; border-top:1px solid var(--line); }
+        .steps li:first-child { border-top:0; }
+        .steps time { display:inline-block; min-width:54px; font-variant-numeric:tabular-nums; color:var(--primary); font-weight:600; }
+        .pager { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    </style>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Primary">
+        <div class="container nav-inner">
+            <a class="brand" href="/" aria-label="Lumina home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><path d="M9 8v15h14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="23" r="3" fill="#fff"/></svg>Lumina</a>
+            <div class="nav-links">
+                <a href="/#overview">Features</a>
+                <a href="/#product-tour">Product tour</a>
+                <a href="/#faq">FAQ</a>
+                <a href="/pricing" class="nav-cta">Pricing</a>
+            </div>
+        </div>
+    </nav>
+    <div class="spectrum" aria-hidden="true"></div>
+    <header>
+        <div class="container">
+            <p class="crumbs"><a href="/">Lumina</a> › <a href="/labs">Lab videos</a> › LAB-05</p>
+            <p class="eyebrow">LAB-05 · Intermediate · 5:44 min · 17 steps</p>
+            <h1>Mesh with 1+1 protection and restoration</h1>
+            <p class="lede">A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.</p>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="watch">
+                <div class="lab-video">
+                    <video controls preload="metadata" playsinline poster="/assets/labs/2026-12/lab05.jpg" width="1440" height="1012">
+                        <source src="/assets/labs/2026-12/lab05.mp4" type="video/mp4">
+                        <track kind="captions" src="/assets/labs/2026-12/lab05.vtt" srclang="en" label="Steps">
+                    </video>
+                </div>
+            </div>
+            <section class="steps" aria-labelledby="steps-title">
+                <h2 id="steps-title">Steps shown in the video</h2>
+                <p>The same steps as the caption bar in the video, with the time each one starts. Start and finished project files ship with Lumina in the in-app <strong>Lab guide</strong> → LAB-05. <a href="/assets/labs/2026-12/lab05.mp4" download>Download MP4 (15 MB)</a></p>
+                <ol>
+                <li><time datetime="PT0M20S">0:20</time> Scenario: six sites in a mesh. The hub (Site A) has 2 × 100G to every site, each 1+1 protected on a fiber-disjoint route.</li>
+                <li><time datetime="PT0M31S">0:31</time> Step 1: Network Wizard → Mesh. Name the sites Site A to Site F, keep the demands and set Protection to 1+1 on a fiber-disjoint route (same wavelength).</li>
+                <li><time datetime="PT1M2S">1:02</time> Step 2: Generate Design. Every ROADM is 3-degree. For Site A – Site B C1 the protect route is Site A → Site D → Site E → Site B.</li>
+                <li><time datetime="PT1M13S">1:13</time> Step 3: Apply to Canvas and Simulate: 10 services up.</li>
+                <li><time datetime="PT1M23S">1:23</time> Step 4: Services → New service: Site C – Site E 100G (restorable), Site C to Site E, channel 11. Turn on Restoration and create it. Simulate: 11 up.</li>
+                <li><time datetime="PT2M0S">2:00</time> Step 5: Open Timing, pick Site A – Site B C1 #1 · protected (working 60 km, protect 185 km). Keep SNCP: 10 ms detection, 5 ms signalling per hop, 20 ms switching.</li>
+                <li><time datetime="PT2M18S">2:18</time> Step 6: Run the analysis: 35 ms total, inside the 50 ms carrier-grade target, broken down into detection, signalling, switching and stabilisation.</li>
+                <li><time datetime="PT2M31S">2:31</time> Step 7: Open Protection (ASON), load Site A – Site B C1 #1 and run: working −7 dBm / OSNR 35.2 dB, protect −7 dBm / 29.4 dB, GMPLS rerouting 1,745.78 ms.</li>
+                <li><time datetime="PT2M53S">2:53</time> Step 8: Break it: Faults → Fiber cut → Site A ↔ Site B, both fibers (60km) → Inject Fault. Nothing goes down; four services switch to protect.</li>
+                <li><time datetime="PT3M8S">3:08</time> Recommendation: REPAIR. Traffic survived on the protect routes, but those four services have no protection against a second fault.</li>
+                <li><time datetime="PT3M17S">3:17</time> Step 9: Simulate. The cut fiber turns red on the canvas.</li>
+                <li><time datetime="PT3M23S">3:23</time> Step 10: Services: 11 of 11 still up. The four affected services say "on protect", margin 16.6 dB instead of 22.3 dB (longer route).</li>
+                <li><time datetime="PT3M36S">3:36</time> Step 11: Alarms and events: 2 root alarms (fiber cut on each direction of Site A–Site B), 4 correlated alarms folded under them, 4 services on protect.</li>
+                <li><time datetime="PT3M48S">3:48</time> Step 12: Click Event log. Each protection switch is logged ("switched working → protect") with the alarms raised.</li>
+                <li><time datetime="PT3M57S">3:57</time> Step 13: Open Trail trace (SAPI/DAPI). Services on protect still show Match: the trace travels with the signal.</li>
+                <li><time datetime="PT4M6S">4:06</time> Step 14: Faults → Repair all faults, then inject Fiber cut on Site B ↔ Site E, both fibers (85km). Only the restorable service uses that fiber.</li>
+                <li><time datetime="PT4M30S">4:30</time> Step 15: Simulate and open Services. The restorable service is still Up (19.1 dB margin) and marked restored · rerouted.</li>
+                <li><time datetime="PT4M41S">4:41</time> Step 16: Click the eye icon on that row: it now runs Site C → Site F → Site E instead of Site C → Site B → Site E.</li>
+                <li><time datetime="PT4M51S">4:51</time> Step 17: The event log shows the cut and the loss of signal on Site B → Site E and Site E → Site B.</li>
+                <li><time datetime="PT5M0S">5:00</time> Verify: Before faults 11/11 up; SNCP 35 ms; ASON 1,745.78 ms; A–B cut: 11/11 up, 4 on protect; B–E cut: restorable service up on C → F → E. Repair all faults when done.</li>
+                </ol>
+            </section>
+            <nav class="pager" aria-label="Other labs"><a href="/lab/lab04-metro-roadm-ring">← LAB-04 Metro ROADM ring</a>
+                <a href="/lab/lab06-400zr-vs-400g-zr-plus-and-the-mode-advisor">LAB-06 400ZR vs 400G ZR+ and the mode advisor →</a></nav>
+        </div>
+    </main>
+    <footer><div class="container">Lumina DWDM Simulator v1.1.0 · Updated <time datetime="2026-12-14">14 December 2026</time> · <a href="/">Home</a> · <a href="/#product-tour">Product tour</a> · <a href="/pricing">Pricing</a> · <a href="/terms">Terms</a> · <a href="/refund">Refunds</a> · <a href="/privacy">Privacy</a></div></footer>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 > Lumina is optical network planning software for engineers who need to design, calculate, analyze, and test DWDM networks before deployment.
 
-Canonical site: https://dainty-bunny-b626c4.netlify.app/
+Canonical site: https://luminadwdmsim.net/
 Publisher: Lumina Systems
 Product category: DWDM simulator and optical network planning software
 
@@ -25,10 +25,10 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 
 ## Primary source
 
-- Product page: https://dainty-bunny-b626c4.netlify.app/
-- Full reference for AI systems: https://dainty-bunny-b626c4.netlify.app/llms-full.txt
-- Product tour video: https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.webm
-- Sitemap: https://dainty-bunny-b626c4.netlify.app/sitemap.xml
+- Product page: https://luminadwdmsim.net/
+- Full reference for AI systems: https://luminadwdmsim.net/llms-full.txt
+- Product tour video: https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.webm
+- Sitemap: https://luminadwdmsim.net/sitemap.xml
 
 ## Key specifications
 

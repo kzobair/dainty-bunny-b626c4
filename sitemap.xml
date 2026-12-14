@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://luminadwdmsim.net/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -41,7 +41,7 @@
             <video:thumbnail_loc>https://luminadwdmsim.net/assets/screens/2026-12/dwdm-simulator-ring-network.jpg</video:thumbnail_loc>
             <video:title>Lumina DWDM Simulator Product Tour</video:title>
             <video:description>A 75-second tour of Lumina 1.1.0: the Help centre, designing a ROADM ring with the Network Wizard, services, the channel inventory, the optical spectrum analyser, the power budget report, a fibre cut with 1+1 protection, correlated alarms, the Lab guide and the knowledge base.</video:description>
-            <video:content_loc>https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.webm</video:content_loc>
+            <video:content_loc>https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.mp4</video:content_loc>
             <video:duration>75</video:duration>
             <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
             <video:family_friendly>yes</video:family_friendly>
@@ -50,13 +50,123 @@
     </url>
     <url>
         <loc>https://luminadwdmsim.net/labs.html</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab01.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-01: Point-to-point 100G, built by hand</video:title>
+            <video:description>Two ROADM sites, one fiber pair and a 100G transponder at each end, built from an empty canvas. The first simulation shows a receiver overload; commissioning the boosters brings the service up with 20 dB of margin.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab01.mp4</video:content_loc>
+            <video:duration>262</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab02.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-02: Long-haul line with in-line amplifiers</video:title>
+            <video:description>A 360 km, 40-channel line from a quick-start template: per-channel OSNR, the optical spectrum with Raman tilt, a channel loading sweep and a comparison with an aged span.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab02.mp4</video:content_loc>
+            <video:duration>214</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab03.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-03: Client services over transponder and muxponder</video:title>
+            <video:description>A 10 × 10GbE muxponder on its own wavelength, client ports and optics, then a client fiber cut followed from the near-end port to the dark far-end client.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab03.mp4</video:content_loc>
+            <video:duration>241</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab04.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-04: Metro ROADM ring</video:title>
+            <video:description>A five-site ROADM ring designed from demands with the Network Wizard, a look inside a multi-degree ROADM, a 200G service on a proposed route and channel, and a spectrum conflict.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab04.mp4</video:content_loc>
+            <video:duration>253</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab05.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-05: Mesh with 1+1 protection and restoration</video:title>
+            <video:description>A protected six-site mesh: switching time, a fiber cut with four services on protect, correlated alarms, the event log and trail trace, then restoration of an unprotected service.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab05.mp4</video:content_loc>
+            <video:duration>344</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab06.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-06: 400ZR vs 400G ZR+ and the mode advisor</video:title>
+            <video:description>4 × 100GbE on one 400G QSFP-DD pluggable: why 400ZR fails on chromatic dispersion over 175 km, and how the mode advisor picks a mode that closes.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab06.mp4</video:content_loc>
+            <video:duration>300</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab07.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-07: Open line system and alien wavelengths</video:title>
+            <video:description>The ring as a vendor-owned open line system: one alien admitted, one hot alien levelled by the WSS, and an 800G signal refused because it is wider than its slot.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab07.mp4</video:content_loc>
+            <video:duration>332</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab08.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-08: Coherent point-to-multipoint</video:title>
+            <video:description>One 400G hub optic with 16 digital subcarriers feeds four leaves over a passive splitter; a cut on one branch takes down only that leaf.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab08.mp4</video:content_loc>
+            <video:duration>157</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab09.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-09: Monitoring: inventory, OSNR, lambda power, telemetry and SAPI/DAPI</video:title>
+            <video:description>The NOC views: channel inventory, OSNR per node and channel, the spectrum, coherent counters during a slow degradation, and a trail trace identifier mismatch.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab09.mp4</video:content_loc>
+            <video:duration>337</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab10.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-10: IP over DWDM: routers, OSPF, ping and traceroute</video:title>
+            <video:description>Routers on a grey optic into a transponder and on ZR+ pluggables, auto-addressing, OSPF, ping and traceroute, and a what-if fiber cut.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab10.mp4</video:content_loc>
+            <video:duration>279</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab11.jpg</video:thumbnail_loc>
+            <video:title>Lumina LAB-11: Client eBGP over a DWDM wavelength on real FRR</video:title>
+            <video:description>Two customer routers peer eBGP over the LAB-01 wavelength on real FRRouting containers: Established, dropped by a fiber cut, back after repair.</video:description>
+            <video:content_loc>https://luminadwdmsim.net/assets/labs/2026-12/lab11.mp4</video:content_loc>
+            <video:duration>401</video:duration>
+            <video:publication_date>2026-12-09T00:00:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:live>no</video:live>
+        </video:video>
     </url>
     <url>
         <loc>https://luminadwdmsim.net/pricing.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>

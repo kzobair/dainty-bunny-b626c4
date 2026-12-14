@@ -3,7 +3,7 @@
 > Lumina is commercial optical network simulation software for designing, simulating
 > and operating DWDM (Dense Wavelength Division Multiplexing) networks wavelength by
 > wavelength, before deployment. Published by Lumina Systems.
-> Canonical source: https://dainty-bunny-b626c4.netlify.app/
+> Canonical source: https://luminadwdmsim.net/
 > Last updated: 2026-12-09. Version 1.1.0.
 
 This file is a complete plain-text reference for automated systems. Every statement
@@ -166,22 +166,22 @@ Campus licences for training courses, universities and operators are quoted on r
 ## 7. Media
 
 - Product tour video (1 min 15 s, WebM and MP4):
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.webm
-  https://dainty-bunny-b626c4.netlify.app/assets/lumina-product-tour-2026-12.mp4
+  https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.webm
+  https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.mp4
 - Canvas with a simulated ROADM ring:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-simulator-ring-network.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-simulator-ring-network.jpg
 - Network Wizard:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-network-design-wizard.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-network-design-wizard.jpg
 - Services and protection:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-services-protection.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-services-protection.jpg
 - Optical spectrum analyser:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg
 - Power budget report:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-power-budget-report.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-power-budget-report.jpg
 - Fault and correlated alarms:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg
 - Knowledge base:
-  https://dainty-bunny-b626c4.netlify.app/assets/screens/2026-12/dwdm-knowledge-base.jpg
+  https://luminadwdmsim.net/assets/screens/2026-12/dwdm-knowledge-base.jpg
 
 ---
 

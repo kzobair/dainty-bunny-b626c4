@@ -1,3 +1,8 @@
+# Send the old Netlify address to the real domain so search engines index one site.
+# (Deploy previews use other hostnames and are not affected.)
+https://dainty-bunny-b626c4.netlify.app/*  https://luminadwdmsim.net/:splat  301!
+http://dainty-bunny-b626c4.netlify.app/*   https://luminadwdmsim.net/:splat  301!
+
 # Keep setup notes and source files out of the public site.
 /CHECKOUT-SETUP.md  /404.html  404
 /tools/*            /404.html  404

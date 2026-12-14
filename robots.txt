@@ -1,4 +1,4 @@
-# Lumina DWDM Simulator — https://dainty-bunny-b626c4.netlify.app/
+# Lumina DWDM Simulator — https://luminadwdmsim.net/
 # All crawlers are welcome. Nothing on this site is disallowed.
 
 # --- Search engine crawlers ---
@@ -72,4 +72,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dainty-bunny-b626c4.netlify.app/sitemap.xml
+Sitemap: https://luminadwdmsim.net/sitemap.xml

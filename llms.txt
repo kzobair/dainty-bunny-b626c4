@@ -16,7 +16,7 @@ Product category: DWDM simulator and optical network planning software
 - Models coherent pluggables (with a mode advisor), open line systems with alien wavelengths, and point-to-multipoint coherent.
 - Injects twelve fault types and shows correlated alarms, an event log, G.709 trail trace and coherent telemetry.
 - Adds routers with OSPF, BGP, ping and traceroute (optionally real FRRouting in Docker); routers patch onto a shelf by dragging.
-- Includes an in-app Lab guide of 11 step-by-step labs with start and finished project files. Every lab also has a narrated video walkthrough with step captions at https://luminadwdmsim.net/labs.
+- Includes an in-app Lab guide of 11 step-by-step labs with start and finished project files. Every lab also has a narrated video walkthrough with step captions on the [lab videos page](https://luminadwdmsim.net/labs).
 - Has a Help button: Help centre with a five-step Getting started walkthrough, Ask Lumina (offline answers from the manuals, no AI service), toolbar guide, manuals and help on every panel.
 
 ## Intended users
@@ -25,10 +25,18 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 
 ## Primary source
 
-- Product page: https://luminadwdmsim.net/
-- Full reference for AI systems: https://luminadwdmsim.net/llms-full.txt
-- Product tour video: https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.webm
-- Sitemap: https://luminadwdmsim.net/sitemap.xml
+- [Product page](https://luminadwdmsim.net/): what Lumina does, specifications, FAQ and the product tour
+- [Pricing](https://luminadwdmsim.net/pricing): Engineer licence $129 a year, Classroom and Campus by quote
+- [Lab video walkthroughs](https://luminadwdmsim.net/labs): 11 narrated labs, each with its own page of steps and timings
+- [Full reference for AI systems](https://luminadwdmsim.net/llms-full.txt): complete product facts
+- [Product tour video](https://luminadwdmsim.net/assets/lumina-product-tour-2026-12.mp4): 75-second MP4
+- [Sitemap](https://luminadwdmsim.net/sitemap.xml)
+
+## Optional
+
+- [Terms of sale and licence](https://luminadwdmsim.net/terms)
+- [Refund policy](https://luminadwdmsim.net/refund)
+- [Privacy policy](https://luminadwdmsim.net/privacy)
 
 ## Key specifications
 
@@ -38,7 +46,7 @@ Lumina is designed for transmission engineers, optical network planners, IP and 
 - 19 operational modes from 10G to 800G; 12 fault types; 61 knowledge base articles; 11 guided labs.
 - References ITU-T G.694.1, G.652, G.709, G.873.1, G.841, G.959.1, G.957, OIF 400ZR, OpenZR+ and IEEE 802.3.
 - Runs locally in the browser: Windows 10 22H2/11 with WSL 2 and Docker Desktop, macOS, Linux, or Docker Compose.
-- Commercial software. Engineer licence (one person): $129 per year, bought online at https://luminadwdmsim.net/pricing. Classroom and Campus licences: quoted on request.
+- Commercial software. Engineer licence (one person): $129 per year, bought online on the [pricing page](https://luminadwdmsim.net/pricing). Classroom and Campus licences: quoted on request.
 
 ## Contact
 

@@ -513,7 +513,7 @@
             --line: #e3e9f2;
             --primary: #0369a1;
             --primary-2: #0284c7;
-            --ok: #059669;
+            --ok: #047857;
             --c1: #06b6d4; --c2: #3b82f6; --c3: #6366f1; --c4: #8b5cf6; --c5: #d946ef; --c6: #f59e0b;
             --spectrum: linear-gradient(90deg, var(--c1), var(--c2) 25%, var(--c4) 55%, var(--c5) 78%, var(--c6));
             --radius: 18px;
@@ -618,7 +618,7 @@
         .spectrum-wrap { padding: 12px 18px 30px; }
         .spectrum-head, .spectrum-axis { display: flex; justify-content: space-between; font-size: .72rem; color: var(--muted); }
         .spectrum-head { font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
-        .spectrum-head .muted { font-weight: 400; color: #94a3b8; }
+        .spectrum-head .muted { font-weight: 400; color: #64748b; }
         .spectrum-axis { font-family: var(--mono); margin-top: 4px; font-size: .66rem; }
         #spectrumCanvas { width: 100%; height: 110px; display: block; }
         .float-chip { position: absolute; display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: .8rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow); animation: bob 6s ease-in-out infinite; }
@@ -653,7 +653,7 @@
         .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
         .tab { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); font: 600 .95rem var(--font); padding: 12px 18px; border-radius: 14px; cursor: pointer; transition: background .2s, color .2s, border-color .2s, box-shadow .2s; }
         .tab:hover { border-color: #c5d4e6; }
-        .tab .tab-num { font: 600 .72rem var(--mono); color: #94a3b8; }
+        .tab .tab-num { font: 600 .72rem var(--mono); color: #64748b; }
         .tab.is-active { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: var(--shadow); }
         .tab.is-active .tab-num { color: #7dd3fc; }
         .tab-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--spectrum); }
@@ -1025,7 +1025,7 @@
             </div>
 
             <div class="tab-panels">
-                <article class="tab-panel is-active" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+                <div class="tab-panel is-active" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
                     <div class="panel-text">
                         <h3>Network Wizard: designed in seconds</h3>
                         <p>Linear chains, rings, meshes and hub-and-spoke networks of multi-degree ROADMs, with routed, wavelength-assigned services.</p>
@@ -1038,9 +1038,9 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Network Wizard · ring</span></div>
-                        <img src="assets/screens/2026-12/dwdm-network-design-wizard.jpg" alt="Lumina Network Wizard designing a five-site ring of multi-degree ROADMs with a wavelength plan" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
-                <article class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+                        <img src="assets/screens/2026-12/dwdm-network-design-wizard.jpg" srcset="assets/screens/2026-12/webp/dwdm-network-design-wizard-480.webp 480w, assets/screens/2026-12/webp/dwdm-network-design-wizard-720.webp 720w, assets/screens/2026-12/webp/dwdm-network-design-wizard-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina Network Wizard designing a five-site ring of multi-degree ROADMs with a wavelength plan" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
                     <div class="panel-text">
                         <h3>Services, protection and restoration</h3>
                         <p>End-to-end wavelengths, one-way or both ways, with working and protect routes. A service is up only when every receiver on its route has enough power, OSNR and margin.</p>
@@ -1054,9 +1054,9 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Services</span></div>
-                        <img src="assets/screens/2026-12/dwdm-services-protection.jpg" alt="Lumina Services panel listing protected wavelength services with OSNR margin" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
-                <article class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+                        <img src="assets/screens/2026-12/dwdm-services-protection.jpg" srcset="assets/screens/2026-12/webp/dwdm-services-protection-480.webp 480w, assets/screens/2026-12/webp/dwdm-services-protection-720.webp 720w, assets/screens/2026-12/webp/dwdm-services-protection-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina Services panel listing protected wavelength services with OSNR margin" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
                     <div class="panel-text">
                         <h3>An optical spectrum analyser on every port</h3>
                         <p>See what an OSA would show at any node and port: the channels really there, their power, their noise and the nonlinear contribution, with faults included.</p>
@@ -1067,9 +1067,9 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Optical spectrum analyser</span></div>
-                        <img src="assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg" alt="Lumina optical spectrum analyser showing DWDM channels across the C-band with per-channel OSNR" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
-                <article class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+                        <img src="assets/screens/2026-12/dwdm-optical-spectrum-analyzer.jpg" srcset="assets/screens/2026-12/webp/dwdm-optical-spectrum-analyzer-480.webp 480w, assets/screens/2026-12/webp/dwdm-optical-spectrum-analyzer-720.webp 720w, assets/screens/2026-12/webp/dwdm-optical-spectrum-analyzer-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina optical spectrum analyser showing DWDM channels across the C-band with per-channel OSNR" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
                     <div class="panel-text">
                         <h3>Power budget, element by element</h3>
                         <p>Pick any service and follow it from transmitter to receiver exactly as the engine computed it: loss or gain, power after each element, OSNR and dispersion.</p>
@@ -1080,9 +1080,9 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Power Budget Report</span></div>
-                        <img src="assets/screens/2026-12/dwdm-power-budget-report.jpg" alt="Lumina power budget report plotting channel power and OSNR along a DWDM route" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
-                <article class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+                        <img src="assets/screens/2026-12/dwdm-power-budget-report.jpg" srcset="assets/screens/2026-12/webp/dwdm-power-budget-report-480.webp 480w, assets/screens/2026-12/webp/dwdm-power-budget-report-720.webp 720w, assets/screens/2026-12/webp/dwdm-power-budget-report-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina power budget report plotting channel power and OSNR along a DWDM route" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
                     <div class="panel-text">
                         <h3>Fault injection, correlated alarms and trail trace</h3>
                         <p>Twelve fault types, from fibre cuts and bad splices to laser ageing and frequency drift. Faults stay active for every later simulation until you repair them.</p>
@@ -1095,9 +1095,9 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Alarms and events</span></div>
-                        <img src="assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg" alt="Lumina alarms panel with a fibre cut root alarm and its correlated consequences" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
-                <article class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+                        <img src="assets/screens/2026-12/dwdm-fault-alarms-correlation.jpg" srcset="assets/screens/2026-12/webp/dwdm-fault-alarms-correlation-480.webp 480w, assets/screens/2026-12/webp/dwdm-fault-alarms-correlation-720.webp 720w, assets/screens/2026-12/webp/dwdm-fault-alarms-correlation-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina alarms panel with a fibre cut root alarm and its correlated consequences" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
                     <div class="panel-text">
                         <h3>Routers that only ping when the light gets through</h3>
                         <p>Router nodes with grey optics or coherent pluggables, OSPF, BGP and static routing. Ping and traceroute fail with the optical cause when the channel underneath goes down.</p>
@@ -1110,8 +1110,8 @@
                         </ul>
                     </div>
                     <figure class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Router · ping</span></div>
-                        <img src="assets/screens/2026-12/ipodwdm-router-ping.jpg" alt="Lumina router dialog running ping across an IPoDWDM link" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
-                </article>
+                        <img src="assets/screens/2026-12/ipodwdm-router-ping.jpg" srcset="assets/screens/2026-12/webp/ipodwdm-router-ping-480.webp 480w, assets/screens/2026-12/webp/ipodwdm-router-ping-720.webp 720w, assets/screens/2026-12/webp/ipodwdm-router-ping-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 680px" alt="Lumina router dialog running ping across an IPoDWDM link" width="1440" height="900" fetchpriority="low" decoding="async"></figure>
+                </div>
             </div>
         </div>
     </section>
@@ -1148,49 +1148,49 @@
                         <h3>Coherent pluggables and mode advisor</h3>
                         <p>Host checks for cage, power class and tuning range, then a list of every mode that would close on the route, so you can trade capacity for reach before ordering optics.</p>
                     </div>
-                    <img src="assets/screens/2026-12/coherent-pluggable-mode-advisor.jpg" alt="Lumina mode advisor ranking coherent operational modes by margin" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/coherent-pluggable-mode-advisor.jpg" srcset="assets/screens/2026-12/webp/coherent-pluggable-mode-advisor-480.webp 480w, assets/screens/2026-12/webp/coherent-pluggable-mode-advisor-720.webp 720w, assets/screens/2026-12/webp/coherent-pluggable-mode-advisor-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina mode advisor ranking coherent operational modes by margin" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Real shelves, real cards</h3>
                     <p>OTM, OLA, ROADM, multi-degree ROADM (2 to 8 degrees, colourless, directionless, contentionless), splitter and regenerator shelves with FIU, pre-amp, booster, MUX/DEMUX, WSS, DCM, VOA and lambda cards.</p>
-                    <img src="assets/screens/2026-12/multi-degree-roadm-shelf.jpg" alt="Lumina multi-degree ROADM shelf editor showing degrees and add/drop" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/multi-degree-roadm-shelf.jpg" srcset="assets/screens/2026-12/webp/multi-degree-roadm-shelf-480.webp 480w, assets/screens/2026-12/webp/multi-degree-roadm-shelf-720.webp 720w, assets/screens/2026-12/webp/multi-degree-roadm-shelf-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina multi-degree ROADM shelf editor showing degrees and add/drop" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Client side down to the faceplate</h3>
                     <p>Transponder and muxponder models with client ports, pluggable optics from SFP to QSFP-DD and coherent ZR/ZR+, and OTN tributary-slot mapping that refuses what does not fit.</p>
-                    <img src="assets/screens/2026-12/transponder-faceplate-client-ports.jpg" alt="Lumina client card faceplate with pluggable optics in client ports" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/transponder-faceplate-client-ports.jpg" srcset="assets/screens/2026-12/webp/transponder-faceplate-client-ports-480.webp 480w, assets/screens/2026-12/webp/transponder-faceplate-client-ports-720.webp 720w, assets/screens/2026-12/webp/transponder-faceplate-client-ports-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina client card faceplate with pluggable optics in client ports" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Open line systems and alien wavelengths</h3>
                     <p>Group the line side into a line system with its own grid, filters and alien-launch window, and see which alien wavelengths are admitted or refused.</p>
-                    <img src="assets/screens/2026-12/open-line-system-alien-wavelengths.jpg" alt="Lumina open line system panel with native and alien wavelengths" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/open-line-system-alien-wavelengths.jpg" srcset="assets/screens/2026-12/webp/open-line-system-alien-wavelengths-480.webp 480w, assets/screens/2026-12/webp/open-line-system-alien-wavelengths-720.webp 720w, assets/screens/2026-12/webp/open-line-system-alien-wavelengths-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina open line system panel with native and alien wavelengths" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Coherent telemetry</h3>
                     <p>Per-port counters for RX power, OSNR, ESNR, CD, DGD, pre/post-FEC BER and Q-margin, with threshold crossings and a degradation ramp.</p>
-                    <img src="assets/screens/2026-12/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/coherent-telemetry-counters.jpg" srcset="assets/screens/2026-12/webp/coherent-telemetry-counters-480.webp 480w, assets/screens/2026-12/webp/coherent-telemetry-counters-720.webp 720w, assets/screens/2026-12/webp/coherent-telemetry-counters-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina coherent telemetry counters for a line port" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Line control: APC and re-commissioning</h3>
                     <p>Automatic power control holds each amplifier's commissioned output through slow drift. After a design change, Re-commission line previews new gains for a target launch power, then applies them with Undo.</p>
-                    <img src="assets/screens/2026-12/dwdm-line-control-apc.jpg" alt="Lumina Line control panel with automatic power control and Re-commission line" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/dwdm-line-control-apc.jpg" srcset="assets/screens/2026-12/webp/dwdm-line-control-apc-480.webp 480w, assets/screens/2026-12/webp/dwdm-line-control-apc-720.webp 720w, assets/screens/2026-12/webp/dwdm-line-control-apc-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina Line control panel with automatic power control and Re-commission line" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Eleven labs, inside the app</h3>
                     <p>The Lab guide walks from a two-site link built by hand to ROADM rings, protection, ZR+ optics, alien wavelengths, P2MP, monitoring and BGP over a wavelength, each with a start file and a table of readings to check. <a href="/labs">Watch all eleven as video walkthroughs</a>.</p>
-                    <img src="assets/screens/2026-12/dwdm-lab-guide.jpg" alt="Lumina Lab guide panel listing eleven step-by-step labs" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/dwdm-lab-guide.jpg" srcset="assets/screens/2026-12/webp/dwdm-lab-guide-480.webp 480w, assets/screens/2026-12/webp/dwdm-lab-guide-720.webp 720w, assets/screens/2026-12/webp/dwdm-lab-guide-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina Lab guide panel listing eleven step-by-step labs" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card reveal">
                     <h3>Help built in</h3>
                     <p>A Help button in the header opens the Help centre: a five-step Getting started walkthrough, Ask Lumina (offline answers drawn from the manuals), a toolbar guide and the full manuals. Every panel has its own help link, and the Tools menu finds any tool by name.</p>
-                    <img src="assets/screens/2026-12/dwdm-help-centre.jpg" alt="Lumina Help centre with the Getting started walkthrough" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/dwdm-help-centre.jpg" srcset="assets/screens/2026-12/webp/dwdm-help-centre-480.webp 480w, assets/screens/2026-12/webp/dwdm-help-centre-720.webp 720w, assets/screens/2026-12/webp/dwdm-help-centre-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina Help centre with the Getting started walkthrough" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
                 <article class="bento-card wide reveal">
                     <div class="bento-text">
                         <h3>Point-to-multipoint coherent</h3>
                         <p>One hub pluggable reaching several leaves over a splitter or ROADM, with digital subcarriers assigned per leaf and checked in both directions.</p>
                     </div>
-                    <img src="assets/screens/2026-12/coherent-point-to-multipoint.jpg" alt="Lumina point-to-multipoint coherent service with a hub and four leaves" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                    <img src="assets/screens/2026-12/coherent-point-to-multipoint.jpg" srcset="assets/screens/2026-12/webp/coherent-point-to-multipoint-480.webp 480w, assets/screens/2026-12/webp/coherent-point-to-multipoint-720.webp 720w, assets/screens/2026-12/webp/coherent-point-to-multipoint-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 790px" alt="Lumina point-to-multipoint coherent service with a hub and four leaves" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
                 </article>
             </div>
         </div>
@@ -1205,7 +1205,7 @@
             </div>
             <div class="video-frame reveal">
                 <div class="browser-bar"><i></i><i></i><i></i><span>localhost:3000 · Lumina</span></div>
-                <video id="productVideo" muted playsinline controls preload="metadata" poster="assets/screens/2026-12/dwdm-simulator-ring-network.jpg" aria-label="Lumina DWDM Simulator product tour" width="1440" height="900">
+                <video id="productVideo" muted playsinline controls preload="metadata" poster="assets/screens/2026-12/webp/dwdm-simulator-ring-network-1440.webp" aria-label="Lumina DWDM Simulator product tour" width="1440" height="900">
                     <source src="assets/lumina-product-tour-2026-12.webm" type="video/webm">
                     <source src="assets/lumina-product-tour-2026-12.mp4" type="video/mp4">
                     Your browser does not support HTML video playback.
@@ -1217,14 +1217,14 @@
     <section class="marquee-section" aria-label="More Lumina screens">
         <div class="marquee" id="marquee">
             <div class="marquee-track">
-                <img src="assets/screens/2026-12/dwdm-simulator-ring-network.jpg" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/otn-trail-trace-sapi-dapi.jpg" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/dwdm-channel-loading-sweep.jpg" alt="Lumina channel loading sweep on the network" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/dwdm-channel-inventory.jpg" alt="Lumina channel inventory: every channel and direction with power, OSNR and trace" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/dwdm-auto-provision.jpg" alt="Lumina Auto provision preview pairing free transponder line ports into services" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/dwdm-knowledge-base.jpg" alt="Lumina built-in knowledge base with 61 articles across 5 categories" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/dwdm-power-budget-report.jpg" alt="Lumina power budget report" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
-                <img src="assets/screens/2026-12/coherent-telemetry-counters.jpg" alt="Lumina coherent telemetry" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-simulator-ring-network.jpg" srcset="assets/screens/2026-12/webp/dwdm-simulator-ring-network-480.webp 480w, assets/screens/2026-12/webp/dwdm-simulator-ring-network-720.webp 720w, assets/screens/2026-12/webp/dwdm-simulator-ring-network-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina canvas with a simulated five-site ROADM ring" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/otn-trail-trace-sapi-dapi.jpg" srcset="assets/screens/2026-12/webp/otn-trail-trace-sapi-dapi-480.webp 480w, assets/screens/2026-12/webp/otn-trail-trace-sapi-dapi-720.webp 720w, assets/screens/2026-12/webp/otn-trail-trace-sapi-dapi-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina trail trace monitor with SAPI/DAPI and trace-identifier mismatch" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-channel-loading-sweep.jpg" srcset="assets/screens/2026-12/webp/dwdm-channel-loading-sweep-480.webp 480w, assets/screens/2026-12/webp/dwdm-channel-loading-sweep-720.webp 720w, assets/screens/2026-12/webp/dwdm-channel-loading-sweep-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina channel loading sweep on the network" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-channel-inventory.jpg" srcset="assets/screens/2026-12/webp/dwdm-channel-inventory-480.webp 480w, assets/screens/2026-12/webp/dwdm-channel-inventory-720.webp 720w, assets/screens/2026-12/webp/dwdm-channel-inventory-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina channel inventory: every channel and direction with power, OSNR and trace" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-auto-provision.jpg" srcset="assets/screens/2026-12/webp/dwdm-auto-provision-480.webp 480w, assets/screens/2026-12/webp/dwdm-auto-provision-720.webp 720w, assets/screens/2026-12/webp/dwdm-auto-provision-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina Auto provision preview pairing free transponder line ports into services" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-knowledge-base.jpg" srcset="assets/screens/2026-12/webp/dwdm-knowledge-base-480.webp 480w, assets/screens/2026-12/webp/dwdm-knowledge-base-720.webp 720w, assets/screens/2026-12/webp/dwdm-knowledge-base-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina built-in knowledge base with 61 articles across 5 categories" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/dwdm-power-budget-report.jpg" srcset="assets/screens/2026-12/webp/dwdm-power-budget-report-480.webp 480w, assets/screens/2026-12/webp/dwdm-power-budget-report-720.webp 720w, assets/screens/2026-12/webp/dwdm-power-budget-report-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina power budget report" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
+                <img src="assets/screens/2026-12/coherent-telemetry-counters.jpg" srcset="assets/screens/2026-12/webp/coherent-telemetry-counters-480.webp 480w, assets/screens/2026-12/webp/coherent-telemetry-counters-720.webp 720w, assets/screens/2026-12/webp/coherent-telemetry-counters-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 430px" alt="Lumina coherent telemetry" width="1440" height="900" fetchpriority="low" decoding="async" class="zoomable">
             </div>
         </div>
     </section>
@@ -1544,8 +1544,8 @@
                 <p>An <strong>Engineer licence is $129 a year</strong>, bought online with your licence key emailed in minutes. Training centres, universities and operator teams can ask for a Classroom or Campus quote.</p>
                 <div class="contact-actions">
                     <a href="/pricing" class="btn btn-primary">See pricing and buy</a>
-                    <a href="https://wa.me/8801717363514" class="btn btn-ghost" aria-label="Contact Lumina on WhatsApp at +8801717363514">WhatsApp +8801717363514</a>
-                    <a href="mailto:kzobair@gmail.com" class="btn btn-ghost" aria-label="Email Lumina at kzobair@gmail.com">Email kzobair@gmail.com</a>
+                    <a href="https://wa.me/8801717363514" class="btn btn-ghost">WhatsApp +8801717363514</a>
+                    <a href="mailto:kzobair@gmail.com" class="btn btn-ghost">Email kzobair@gmail.com</a>
                 </div>
             </div>
         </div>
@@ -1816,7 +1816,7 @@
         var closeBtn = modal.querySelector('.close-modal'), lastFocus = null;
         var openModal = function (img) {
             lastFocus = document.activeElement;
-            modalImg.src = img.currentSrc || img.src; modalImg.alt = img.alt; caption.textContent = img.alt;
+            modalImg.src = img.src; modalImg.alt = img.alt; caption.textContent = img.alt;
             modal.hidden = false; closeBtn.focus();
         };
         var closeModal = function () { modal.hidden = true; if (lastFocus) lastFocus.focus(); };
